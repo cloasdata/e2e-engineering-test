@@ -1,0 +1,713 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1684pt" height="1190pt" viewBox="0 0 1684 1190">
+  <defs>
+    <clipPath id="clip-path-1">
+      <path d="M136.64 455.4 L155.84 455.4 L155.84 474.6 L136.64 474.6 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path d="M328.64 455.4 L347.84 455.4 L347.84 474.6 L328.64 474.6 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <path d="M493.56 296.6 L510.36 296.6 L510.36 313.4 L493.56 313.4 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-4">
+      <path d="M541.5 397.4 L541.5 404.4 L534.5 404.4 L534.5 397.4 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-5">
+      <path d="M601.8 229.72 L601.8 221.32 L610.2 221.32 L610.2 229.72 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-6">
+      <path d="M654.56 296.6 L671.36 296.6 L671.36 313.4 L654.56 313.4 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-7">
+      <path d="M721.9 346.76 L721.9 354.56 L714.1 354.56 L714.1 346.76 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-8">
+      <path d="M750.1 347.24 L750.1 339.44 L757.9 339.44 L757.9 347.24 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-9">
+      <path d="M861.56 296.6 L878.36 296.6 L878.36 313.4 L861.56 313.4 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-10">
+      <path d="M1208.56 296.6 L1225.36 296.6 L1225.36 313.4 L1208.56 313.4 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-11">
+      <path d="M1161.2 230.68 L1161.2 221.08 L1170.8 221.08 L1170.8 230.68 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-12">
+      <path d="M1192.1 239.24 L1192.1 231.44 L1199.9 231.44 L1199.9 239.24 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-13">
+      <path d="M493.56 631.6 L510.36 631.6 L510.36 648.4 L493.56 648.4 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-14">
+      <path d="M541.5 732.4 L541.5 739.4 L534.5 739.4 L534.5 732.4 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-15">
+      <path d="M601.8 564.72 L601.8 556.32 L610.2 556.32 L610.2 564.72 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-16">
+      <path d="M654.56 631.6 L671.36 631.6 L671.36 648.4 L654.56 648.4 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-17">
+      <path d="M721.9 681.76 L721.9 689.56 L714.1 689.56 L714.1 681.76 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-18">
+      <path d="M750.1 682.24 L750.1 674.44 L757.9 674.44 L757.9 682.24 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-19">
+      <path d="M861.56 631.6 L878.36 631.6 L878.36 648.4 L861.56 648.4 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-20">
+      <path d="M1208.56 631.6 L1225.36 631.6 L1225.36 648.4 L1208.56 648.4 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-21">
+      <path d="M1161.2 565.68 L1161.2 556.08 L1170.8 556.08 L1170.8 565.68 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-22">
+      <path d="M1192.1 574.24 L1192.1 566.44 L1199.9 566.44 L1199.9 574.24 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-23">
+      <path d="M1380.64 455.4 L1399.84 455.4 L1399.84 474.6 L1380.64 474.6 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-24">
+      <path d="M1616.64 455.4 L1635.84 455.4 L1635.84 474.6 L1616.64 474.6 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-25">
+      <path d="M121.64 848.4 L140.84 848.4 L140.84 867.6 L121.64 867.6 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-26">
+      <path d="M121.64 876.4 L140.84 876.4 L140.84 895.6 L121.64 895.6 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-27">
+      <path d="M129.32 909.2 L138.92 909.2 L138.92 918.8 L129.32 918.8 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-28">
+      <path d="M129.8 993.5 L138.8 993.5 L138.8 1002.5 L129.8 1002.5 Z"/>
+    </clipPath>
+  </defs>
+  <title>ri_fliessbild_source.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="0" y="0" width="1684" height="1190" fill="#ffffff"/>
+    <rect x="20" y="20" width="1644" height="1150" fill="none" stroke="#111111" stroke-width="1.8"/>
+    <rect x="36" y="36" width="1612" height="1118" fill="none" stroke="#111111" stroke-width="1.2"/>
+    <text transform="matrix(1 0 0 1 136.8 32)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">1</tspan></text>
+    <text transform="matrix(1 0 0 1 136.8 1166)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">1</tspan></text>
+    <text transform="matrix(1 0 0 1 338.2 32)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">2</tspan></text>
+    <text transform="matrix(1 0 0 1 338.2 1166)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">2</tspan></text>
+    <line x1="237.5" y1="20" x2="237.5" y2="36" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="237.5" y1="1154" x2="237.5" y2="1170" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 539.8 32)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">3</tspan></text>
+    <text transform="matrix(1 0 0 1 539.8 1166)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">3</tspan></text>
+    <line x1="439" y1="20" x2="439" y2="36" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="439" y1="1154" x2="439" y2="1170" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 741.2 32)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">4</tspan></text>
+    <text transform="matrix(1 0 0 1 741.2 1166)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">4</tspan></text>
+    <line x1="640.5" y1="20" x2="640.5" y2="36" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="640.5" y1="1154" x2="640.5" y2="1170" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 942.8 32)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">5</tspan></text>
+    <text transform="matrix(1 0 0 1 942.8 1166)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">5</tspan></text>
+    <line x1="842" y1="20" x2="842" y2="36" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="842" y1="1154" x2="842" y2="1170" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1144.2 32)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">6</tspan></text>
+    <text transform="matrix(1 0 0 1 1144.2 1166)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">6</tspan></text>
+    <line x1="1043.5" y1="20" x2="1043.5" y2="36" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="1043.5" y1="1154" x2="1043.5" y2="1170" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1345.8 32)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">7</tspan></text>
+    <text transform="matrix(1 0 0 1 1345.8 1166)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">7</tspan></text>
+    <line x1="1245" y1="20" x2="1245" y2="36" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="1245" y1="1154" x2="1245" y2="1170" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1547.2 32)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">8</tspan></text>
+    <text transform="matrix(1 0 0 1 1547.2 1166)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">8</tspan></text>
+    <line x1="1446.5" y1="20" x2="1446.5" y2="36" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="1446.5" y1="1154" x2="1446.5" y2="1170" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 28 132.2)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">A</tspan></text>
+    <text transform="matrix(1 0 0 1 1656 132.2)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">A</tspan></text>
+    <text transform="matrix(1 0 0 1 28 318.5)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">B</tspan></text>
+    <text transform="matrix(1 0 0 1 1656 318.5)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">B</tspan></text>
+    <line x1="20" y1="222.3" x2="36" y2="222.3" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="1648" y1="222.3" x2="1664" y2="222.3" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 28 504.8)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">C</tspan></text>
+    <text transform="matrix(1 0 0 1 1656 504.8)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">C</tspan></text>
+    <line x1="20" y1="408.7" x2="36" y2="408.7" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="1648" y1="408.7" x2="1664" y2="408.7" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 28 691.2)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">D</tspan></text>
+    <text transform="matrix(1 0 0 1 1656 691.2)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">D</tspan></text>
+    <line x1="20" y1="595" x2="36" y2="595" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="1648" y1="595" x2="1664" y2="595" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 28 877.5)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">E</tspan></text>
+    <text transform="matrix(1 0 0 1 1656 877.5)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">E</tspan></text>
+    <line x1="20" y1="781.3" x2="36" y2="781.3" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="1648" y1="781.3" x2="1664" y2="781.3" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 28 1063.8)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">F</tspan></text>
+    <text transform="matrix(1 0 0 1 1656 1063.8)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333333" text-anchor="middle"><tspan x="0" y="0">F</tspan></text>
+    <line x1="20" y1="967.7" x2="36" y2="967.7" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="1648" y1="967.7" x2="1664" y2="967.7" fill="#000000" stroke="#111111" stroke-width="0.9" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 56 66)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">R&amp;I-FLIESSBILD (P&amp;ID) – GASDRUCKREGELANLAGE (GDRA) RINCHNACH (2 × 100 %)</tspan></text>
+    <text transform="matrix(1 0 0 1 56 84)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" fill="#444444"><tspan x="0" y="0">Normen: DIN EN ISO 10628-2 | DVGW G 491 | DIN EN 12186 | DIN EN 13480 | Aufstellung: Außen, Centerline +800 mm OKF, unterirdische Pipeline-Anbindung</tspan></text>
+    <path d="M1214 48 L1630 48 C1632.209 48 1634 49.791 1634 52 L1634 162 C1634 164.209 1632.209 166 1630 166 L1214 166 C1211.791 166 1210 164.209 1210 162 L1210 52 C1210 49.791 1211.791 48 1214 48 Z" fill="#f8fafc" stroke="#0d3b66" stroke-width="1.2"/>
+    <text transform="matrix(1 0 0 1 1222 66)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">AUSLEGUNGSDATEN &amp; DRUCKSTAFFELUNG (DVGW G 491)</tspan></text>
+    <line x1="1210" y1="72" x2="1634" y2="72" fill="#000000" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1222 87)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" fill="#1e293b"><tspan x="0" y="0">Medium: Erdgas H (DVGW G 260) | m = 5 – 15 kg/s (22.971 – 68.914 Nm³/h)</tspan></text>
+    <text transform="matrix(1 0 0 1 1222 101)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" fill="#1e293b"><tspan x="0" y="0">Eingang (HD): p1 = 40 – 60 bar(ü), T1 = 0 – 15 °C | PS = 70 bar (PN 100 / Cl. 600)</tspan></text>
+    <text transform="matrix(1 0 0 1 1222 115)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" fill="#1e293b"><tspan x="0" y="0">Ausgang (MD): p2 = 30 bar(ü), T2 ≥ 5 °C | PS = 40 bar (PN 40 / Cl. 300)</tspan></text>
+    <text transform="matrix(1 0 0 1 1222 129)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" fill="#1e293b"><tspan x="0" y="0">Vorwärmung: Q_net = 836,3 kW -&gt; Q_Ausl = 1.000 kW / Schiene (T_pre = 20,5 °C)</tspan></text>
+    <text transform="matrix(1 0 0 1 1222 143)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" fill="#1e293b"><tspan x="0" y="0">Druckstaffelung MD: p2 = 30,0 | SBV = 33,0 | SAV_o = 35,0 | SAV_u = 22,0 | PS = 40 bar(ü)</tspan></text>
+    <text transform="matrix(1 0 0 1 1222 157)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" fill="#1e293b"><tspan x="0" y="0">Werkstoff: P355NL1 (EN 10216-3, -40 °C) | Standort: Rinchnach (Bay. Wald)</tspan></text>
+    <path d="M376 175 L1324 175 C1327.314 175 1330 177.686 1330 181 L1330 417 C1330 420.314 1327.314 423 1324 423 L376 423 C372.686 423 370 420.314 370 417 L370 181 C370 177.686 372.686 175 376 175 Z" fill="#fbfdff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="8 5"/>
+    <text transform="matrix(1 0 0 1 384 193)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">SCHIENE A – BETRIEBSSCHIENE (100 % | Y = 1.850 mm | CL +800 mm)</tspan></text>
+    <path d="M376 505 L1324 505 C1327.314 505 1330 507.686 1330 511 L1330 747 C1330 750.314 1327.314 753 1324 753 L376 753 C372.686 753 370 750.314 370 747 L370 511 C370 507.686 372.686 505 376 505 Z" fill="#fbfdff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="8 5"/>
+    <text transform="matrix(1 0 0 1 384 523)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">SCHIENE B – RESERVESCHIENE (100 % | Y = 4.650 mm | CL +800 mm)</tspan></text>
+    <line x1="134" y1="425" x2="134" y2="510" fill="#000000" stroke="#78350f" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 3"/>
+    <text transform="matrix(1 0 0 1 134 524)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#78350f" text-anchor="middle"><tspan x="0" y="0">Erdübergang</tspan></text>
+    <text transform="matrix(1 0 0 1 134 535)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.3" fill="#78350f" text-anchor="middle"><tspan x="0" y="0">Z = -1,2 -&gt; +0,8 m</tspan></text>
+    <line x1="52" y1="465" x2="152" y2="465" fill="#000000" stroke="#0d3b66" stroke-width="3.2" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-1)">
+      <polygon points="136.64,458.28 155.84,465 136.64,471.72" fill="#0d3b66"/>
+    </g>
+    <text transform="matrix(1 0 0 1 52 437)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">EINGANG PIPELINE</tspan></text>
+    <text transform="matrix(1 0 0 1 52 449)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.6" fill="#333333"><tspan x="0" y="0">40–60 bar(ü), 0–15 °C</tspan></text>
+    <text transform="matrix(1 0 0 1 52 483)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">NG-100-DN200</tspan></text>
+    <text transform="matrix(1 0 0 1 52 493)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#444444"><tspan x="0" y="0">PN 100 / Cl. 600</tspan></text>
+    <rect x="158" y="454" width="32" height="22" fill="#eef5fc" stroke="#0d3b66" stroke-width="1.5"/>
+    <line x1="171" y1="451" x2="171" y2="479" fill="#000000" stroke="#c1121f" stroke-width="2" stroke-linecap="round"/>
+    <line x1="177" y1="451" x2="177" y2="479" fill="#000000" stroke="#c1121f" stroke-width="2" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 174 447)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0d3b66" text-anchor="middle"><tspan x="0" y="0">IJ-101</tspan></text>
+    <text transform="matrix(1 0 0 1 174 488)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" fill="#444444" text-anchor="middle"><tspan x="0" y="0">KKS DN 200</tspan></text>
+    <line x1="190" y1="465" x2="250" y2="465" fill="#000000" stroke="#0d3b66" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="212" y1="465" x2="212" y2="413" fill="#000000" stroke="#111111" stroke-width="1.1" stroke-linecap="round"/>
+    <circle cx="212" cy="397" r="16" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <line x1="196" y1="397" x2="228" y2="397" fill="#000000" stroke="#111111" stroke-width="1" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 212 394)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#111111" text-anchor="middle"><tspan x="0" y="0">PT</tspan></text>
+    <text transform="matrix(1 0 0 1 212 406)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#111111" text-anchor="middle"><tspan x="0" y="0">101</tspan></text>
+    <text transform="matrix(1 0 0 1 212 377)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555" text-anchor="middle"><tspan x="0" y="0">0–100 bar</tspan></text>
+    <line x1="234" y1="465" x2="234" y2="513" fill="#000000" stroke="#111111" stroke-width="1.1" stroke-linecap="round"/>
+    <circle cx="234" cy="529" r="16" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <text transform="matrix(1 0 0 1 234 526)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#111111" text-anchor="middle"><tspan x="0" y="0">PI</tspan></text>
+    <text transform="matrix(1 0 0 1 234 538)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#111111" text-anchor="middle"><tspan x="0" y="0">101</tspan></text>
+    <line x1="212" y1="440" x2="252" y2="440" fill="#000000" stroke="#111111" stroke-width="1" stroke-linecap="round"/>
+    <line x1="252" y1="440" x2="252" y2="413" fill="#000000" stroke="#111111" stroke-width="1" stroke-linecap="round"/>
+    <circle cx="252" cy="397" r="16" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <line x1="236" y1="397" x2="268" y2="397" fill="#000000" stroke="#111111" stroke-width="1" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 252 394)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#111111" text-anchor="middle"><tspan x="0" y="0">TT</tspan></text>
+    <text transform="matrix(1 0 0 1 252 406)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#111111" text-anchor="middle"><tspan x="0" y="0">101</tspan></text>
+    <text transform="matrix(1 0 0 1 252 377)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555" text-anchor="middle"><tspan x="0" y="0">-40..100°C</tspan></text>
+    <polygon points="263,456 263,474 278,465" fill="#ffffff" stroke="#0d3b66" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="293,456 293,474 278,465" fill="#ffffff" stroke="#0d3b66" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="278" cy="465" r="5.4" fill="#ffffff" stroke="#0d3b66" stroke-width="1.4"/>
+    <line x1="260" y1="454.5" x2="260" y2="475.5" fill="#000000" stroke="#0d3b66" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="296" y1="454.5" x2="296" y2="475.5" fill="#000000" stroke="#0d3b66" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="278" y1="459.6" x2="278" y2="444.8" fill="#000000" stroke="#0d3b66" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="273" y="439.8" width="10" height="7" fill="#ffffff" stroke="#0d3b66" stroke-width="1.1"/>
+    <line x1="268" y1="439.8" x2="288" y2="439.8" fill="#000000" stroke="#0d3b66" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 278 433.8)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0d3b66" text-anchor="middle"><tspan x="0" y="0">XV-101</tspan></text>
+    <text transform="matrix(1 0 0 1 278 486)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" fill="#444444" text-anchor="middle"><tspan x="0" y="0">DN 200 PN 100</tspan></text>
+    <line x1="296" y1="465" x2="344" y2="465" fill="#000000" stroke="#0d3b66" stroke-width="3.2" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-2)">
+      <polygon points="328.64,458.28 347.84,465 328.64,471.72" fill="#0d3b66"/>
+    </g>
+    <line x1="348" y1="305" x2="348" y2="640" fill="#000000" stroke="#0d3b66" stroke-width="4.2" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 342 429)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0d3b66" text-anchor="end"><tspan x="0" y="0">H-101</tspan></text>
+    <text transform="matrix(1 0 0 1 342 441)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#444444" text-anchor="end"><tspan x="0" y="0">DN 200</tspan></text>
+    <line x1="348" y1="305" x2="405" y2="305" fill="#000000" stroke="#0d3b66" stroke-width="2.8" stroke-linecap="round"/>
+    <polygon points="408,296.6 408,313.4 422,305" fill="#ffffff" stroke="#0d3b66" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="436,296.6 436,313.4 422,305" fill="#ffffff" stroke="#0d3b66" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="422" cy="305" r="5" fill="#ffffff" stroke="#0d3b66" stroke-width="1.4"/>
+    <line x1="405" y1="295.2" x2="405" y2="314.8" fill="#000000" stroke="#0d3b66" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="439" y1="295.2" x2="439" y2="314.8" fill="#000000" stroke="#0d3b66" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="422" y1="300" x2="422" y2="286.1" fill="#000000" stroke="#0d3b66" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="417" y="281.1" width="10" height="7" fill="#ffffff" stroke="#0d3b66" stroke-width="1.1"/>
+    <line x1="412" y1="281.1" x2="432" y2="281.1" fill="#000000" stroke="#0d3b66" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 422 275.1)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0d3b66" text-anchor="middle"><tspan x="0" y="0">XV-102A</tspan></text>
+    <text transform="matrix(1 0 0 1 422 325.4)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" fill="#444444" text-anchor="middle"><tspan x="0" y="0">DN 200</tspan></text>
+    <line x1="439" y1="305" x2="507" y2="305" fill="#000000" stroke="#0d3b66" stroke-width="2.8" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-3)">
+      <polygon points="493.56,299.12 510.36,305 493.56,310.88" fill="#0d3b66"/>
+    </g>
+    <text transform="matrix(1 0 0 1 473 297)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.4" fill="#0d3b66" text-anchor="middle"><tspan x="0" y="0">NG-101A-DN200</tspan></text>
+    <path d="M525 263 L551 263 C558.732 263 565 269.268 565 277 L565 333 C565 340.732 558.732 347 551 347 L525 347 C517.268 347 511 340.732 511 333 L511 277 C511 269.268 517.268 263 525 263 Z" fill="#f8fbff" stroke="#111111" stroke-width="1.8"/>
+    <line x1="506" y1="275" x2="570" y2="275" fill="#000000" stroke="#111111" stroke-width="1.6" stroke-linecap="round"/>
+    <polygon points="524,283 552,283 552,327 524,327" fill="#ffffff" stroke="#0d3b66" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <line x1="524" y1="283" x2="552" y2="327" fill="#000000" stroke="#0d3b66" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+    <line x1="508" y1="295" x2="508" y2="315" fill="#000000" stroke="#111111" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="568" y1="295" x2="568" y2="315" fill="#000000" stroke="#111111" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 538 249)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#0d3b66" text-anchor="middle"><tspan x="0" y="0">F-101A</tspan></text>
+    <text transform="matrix(1 0 0 1 538 259)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.6" fill="#333333" text-anchor="middle"><tspan x="0" y="0">Patronenfilter 5 µm, DN 200</tspan></text>
+    <polyline points="494,305 494,221 522,221" fill="none" stroke="#111111" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="582,305 582,221 554,221" fill="none" stroke="#111111" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="538" cy="221" r="16" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <text transform="matrix(1 0 0 1 538 218)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#111111" text-anchor="middle"><tspan x="0" y="0">PDI</tspan></text>
+    <text transform="matrix(1 0 0 1 538 230)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#111111" text-anchor="middle"><tspan x="0" y="0">101A</tspan></text>
+    <text transform="matrix(1 0 0 1 538 201)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555" text-anchor="middle"><tspan x="0" y="0">Δp ≤ 0,5 bar</tspan></text>
+    <line x1="538" y1="347" x2="538" y2="369" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <polygon points="532,369 544,369 538,379" fill="#ffffff" stroke="#111111" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="532,389 544,389 538,379" fill="#ffffff" stroke="#111111" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="538" cy="379" r="3.5" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <line x1="541.5" y1="379" x2="549.5" y2="379" fill="#000000" stroke="#111111" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="549.5" y1="373" x2="549.5" y2="385" fill="#000000" stroke="#111111" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 555.5 382)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">XV-105A (DN 50 Ablass)</tspan></text>
+    <line x1="538" y1="389" x2="538" y2="403" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-4)">
+      <polygon points="540.45,397.4 538,404.4 535.55,397.4" fill="#111111"/>
+    </g>
+    <line x1="606" y1="305" x2="606" y2="277" fill="#000000" stroke="#059669" stroke-width="1.4" stroke-linecap="round"/>
+    <polygon points="600.6,256 611.4,256 606,265" fill="#ffffff" stroke="#059669" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="600.6,274 611.4,274 606,265" fill="#ffffff" stroke="#059669" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="606" cy="265" r="3.1" fill="#ffffff" stroke="#059669" stroke-width="1.3"/>
+    <line x1="609.1" y1="265" x2="616.4" y2="265" fill="#000000" stroke="#059669" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="616.4" y1="259" x2="616.4" y2="271" fill="#000000" stroke="#059669" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 622 262)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#059669"><tspan x="0" y="0">XV-106A</tspan></text>
+    <text transform="matrix(1 0 0 1 622 272)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#059669"><tspan x="0" y="0">Vent DN 50</tspan></text>
+    <line x1="606" y1="255" x2="606" y2="223" fill="#000000" stroke="#059669" stroke-width="1.4" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-5)">
+      <polygon points="603.06,229.72 606,221.32 608.94,229.72" fill="#059669"/>
+    </g>
+    <text transform="matrix(1 0 0 1 606 217)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#059669" text-anchor="middle"><tspan x="0" y="0">Ausblaseleitung (HD)</tspan></text>
+    <line x1="568" y1="305" x2="668" y2="305" fill="#000000" stroke="#0d3b66" stroke-width="2.8" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-6)">
+      <polygon points="654.56,299.12 671.36,305 654.56,310.88" fill="#0d3b66"/>
+    </g>
+    <path d="M692 269 L780 269 C791.046 269 800 277.954 800 289 L800 321 C800 332.046 791.046 341 780 341 L692 341 C680.954 341 672 332.046 672 321 L672 289 C672 277.954 680.954 269 692 269 Z" fill="#fff7ed" stroke="#9a3412" stroke-width="1.8"/>
+    <polyline points="672,305 694,305 704,289 720,321 736,289 752,321 768,289 778,305 800,305" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="669" y1="295" x2="669" y2="315" fill="#000000" stroke="#111111" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="803" y1="295" x2="803" y2="315" fill="#000000" stroke="#111111" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M706 353 L766 353 C768.209 353 770 354.791 770 357 L770 371 C770 373.209 768.209 375 766 375 L706 375 C703.791 375 702 373.209 702 371 L702 357 C702 354.791 703.791 353 706 353 Z" fill="#ffedd5" stroke="#c2410c" stroke-width="1.2"/>
+    <text transform="matrix(1 0 0 1 736 367)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#9a3412" text-anchor="middle"><tspan x="0" y="0">H2O/Glyk. 80/60°C</tspan></text>
+    <line x1="718" y1="341" x2="718" y2="353" fill="#000000" stroke="#c2410c" stroke-width="1.3" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-7)">
+      <polygon points="720.73,346.76 718,354.56 715.27,346.76" fill="#c2410c"/>
+    </g>
+    <line x1="754" y1="353" x2="754" y2="341" fill="#000000" stroke="#c2410c" stroke-width="1.3" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-8)">
+      <polygon points="751.27,347.24 754,339.44 756.73,347.24" fill="#c2410c"/>
+    </g>
+    <text transform="matrix(1 0 0 1 736 253)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#9a3412" text-anchor="middle"><tspan x="0" y="0">E-101A</tspan></text>
+    <text transform="matrix(1 0 0 1 736 264)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" fill="#333333" text-anchor="middle"><tspan x="0" y="0">Gasvorwärmer 1.000 kW, PN 100</tspan></text>
+    <line x1="826" y1="305" x2="826" y2="257" fill="#000000" stroke="#111111" stroke-width="1.1" stroke-linecap="round"/>
+    <circle cx="826" cy="241" r="16" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <line x1="810" y1="241" x2="842" y2="241" fill="#000000" stroke="#111111" stroke-width="1" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 826 238)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#111111" text-anchor="middle"><tspan x="0" y="0">TT</tspan></text>
+    <text transform="matrix(1 0 0 1 826 250)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#111111" text-anchor="middle"><tspan x="0" y="0">102A</tspan></text>
+    <text transform="matrix(1 0 0 1 826 221)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555" text-anchor="middle"><tspan x="0" y="0">T_pre ≈ 20,5 °C</tspan></text>
+    <polyline points="810,241 776,241 776,269" fill="none" stroke="#c2410c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+    <line x1="803" y1="305" x2="875" y2="305" fill="#000000" stroke="#0d3b66" stroke-width="2.8" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-9)">
+      <polygon points="861.56,299.12 878.36,305 861.56,310.88" fill="#0d3b66"/>
+    </g>
+    <polygon points="879,295.2 879,314.8 894,305" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="909,295.2 909,314.8 894,305" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="876" y1="295" x2="876" y2="315" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="912" y1="295" x2="912" y2="315" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="894" y1="305" x2="894" y2="283" fill="#000000" stroke="#991b1b" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="882" y="263" width="24" height="20" fill="#fee2e2" stroke="#991b1b" stroke-width="1.4"/>
+    <text transform="matrix(1 0 0 1 894 276.5)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#991b1b" text-anchor="middle"><tspan x="0" y="0">SAV</tspan></text>
+    <text transform="matrix(1 0 0 1 894 247)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#991b1b" text-anchor="middle"><tspan x="0" y="0">SSV-101A</tspan></text>
+    <text transform="matrix(1 0 0 1 894 258)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.6" fill="#555555" text-anchor="middle"><tspan x="0" y="0">HON 711 | 35/22 bar</tspan></text>
+    <line x1="912" y1="305" x2="936" y2="305" fill="#000000" stroke="#0d3b66" stroke-width="2.8" stroke-linecap="round"/>
+    <polygon points="936,296 960,300 960,310 936,314" fill="#ffffff" stroke="#111111" stroke-width="1.4" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 948 326)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.5" fill="#444444" text-anchor="middle"><tspan x="0" y="0">200/150</tspan></text>
+    <line x1="960" y1="305" x2="982" y2="305" fill="#000000" stroke="#0d3b66" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="986,294.6 986,315.4 1002,305" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="1018,294.6 1018,315.4 1002,305" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="983" y1="295" x2="983" y2="315" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="1021" y1="295" x2="1021" y2="315" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="1002" y1="305" x2="1002" y2="283" fill="#000000" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M986 283 C986 275.268 993.163 269 1002 269 C1010.836 269 1018 275.268 1018 283 Z" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5"/>
+    <text transform="matrix(1 0 0 1 1002 255)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#1e3a8a" text-anchor="middle"><tspan x="0" y="0">PCV-101A</tspan></text>
+    <text transform="matrix(1 0 0 1 1002 266)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.6" fill="#333333" text-anchor="middle"><tspan x="0" y="0">HON 512 | p2=30 bar</tspan></text>
+    <line x1="1022" y1="305" x2="1044" y2="305" fill="#000000" stroke="#1d4ed8" stroke-width="2.8" stroke-linecap="round"/>
+    <polygon points="1044,300 1070,295 1070,315 1044,310" fill="#ffffff" stroke="#111111" stroke-width="1.4" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1056 326)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.5" fill="#444444" text-anchor="middle"><tspan x="0" y="0">150/250</tspan></text>
+    <line x1="1070" y1="305" x2="1222" y2="305" fill="#000000" stroke="#1d4ed8" stroke-width="2.8" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-10)">
+      <polygon points="1208.56,299.12 1225.36,305 1208.56,310.88" fill="#1d4ed8"/>
+    </g>
+    <text transform="matrix(1 0 0 1 1148 319)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.4" fill="#1d4ed8" text-anchor="middle"><tspan x="0" y="0">NG-201A-DN250-PN40</tspan></text>
+    <polyline points="1112,305 1112,359 1002,359 1002,319" fill="none" stroke="#1e3a8a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+    <polyline points="1112,359 894,359 894,319" fill="none" stroke="#991b1b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+    <text transform="matrix(1 0 0 1 952 369)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#475569" text-anchor="middle"><tspan x="0" y="0">Impulsleitung (SAV / Regler)</tspan></text>
+    <line x1="1134" y1="305" x2="1134" y2="271" fill="#000000" stroke="#92400e" stroke-width="1.6" stroke-linecap="round"/>
+    <polygon points="1126,271 1142,271 1134,257" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="1148,249 1148,265 1134,257" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" stroke-linejoin="round"/>
+    <polyline points="1134,257 1134,251 1129,248 1139,244 1129,240 1134,237 1134,233" fill="none" stroke="#92400e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1122 249)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#92400e" text-anchor="end"><tspan x="0" y="0">PSV-101A</tspan></text>
+    <text transform="matrix(1 0 0 1 1122 260)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.6" fill="#555555" text-anchor="end"><tspan x="0" y="0">33 bar(ü) DN50/80</tspan></text>
+    <polyline points="1148,257 1166,257 1166,223" fill="none" stroke="#059669" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g clip-path="url(#clip-path-11)">
+      <polygon points="1162.64,230.68 1166,221.08 1169.36,230.68" fill="#059669"/>
+    </g>
+    <text transform="matrix(1 0 0 1 1166 218)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#059669" text-anchor="middle"><tspan x="0" y="0">Über Dach (Z=+3,2 m)</tspan></text>
+    <line x1="1196" y1="305" x2="1196" y2="341" fill="#000000" stroke="#111111" stroke-width="1.1" stroke-linecap="round"/>
+    <circle cx="1196" cy="357" r="16" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <text transform="matrix(1 0 0 1 1196 354)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#111111" text-anchor="middle"><tspan x="0" y="0">PI</tspan></text>
+    <text transform="matrix(1 0 0 1 1196 366)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#111111" text-anchor="middle"><tspan x="0" y="0">102A</tspan></text>
+    <line x1="1196" y1="305" x2="1196" y2="277" fill="#000000" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+    <polygon points="1190.6,256 1201.4,256 1196,265" fill="#ffffff" stroke="#059669" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="1190.6,274 1201.4,274 1196,265" fill="#ffffff" stroke="#059669" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="1196" cy="265" r="3.1" fill="#ffffff" stroke="#059669" stroke-width="1.3"/>
+    <line x1="1199.2" y1="265" x2="1206.3" y2="265" fill="#000000" stroke="#059669" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="1206.3" y1="259" x2="1206.3" y2="271" fill="#000000" stroke="#059669" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1184 262)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#059669" text-anchor="end"><tspan x="0" y="0">XV-107A</tspan></text>
+    <text transform="matrix(1 0 0 1 1184 272)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7" fill="#059669" text-anchor="end"><tspan x="0" y="0">DN 50</tspan></text>
+    <line x1="1196" y1="255" x2="1196" y2="233" fill="#000000" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-12)">
+      <polygon points="1193.27,239.24 1196,231.44 1198.73,239.24" fill="#059669"/>
+    </g>
+    <polygon points="1248,296.6 1248,313.4 1262,305" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="1276,296.6 1276,313.4 1262,305" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="1262" cy="305" r="5" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4"/>
+    <line x1="1245" y1="295.2" x2="1245" y2="314.8" fill="#000000" stroke="#1d4ed8" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="1279" y1="295.2" x2="1279" y2="314.8" fill="#000000" stroke="#1d4ed8" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="1262" y1="300" x2="1262" y2="286.1" fill="#000000" stroke="#1d4ed8" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="1257" y="281.1" width="10" height="7" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+    <line x1="1252" y1="281.1" x2="1272" y2="281.1" fill="#000000" stroke="#1d4ed8" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1262 275.1)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0d3b66" text-anchor="middle"><tspan x="0" y="0">XV-103A</tspan></text>
+    <text transform="matrix(1 0 0 1 1262 325.4)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" fill="#444444" text-anchor="middle"><tspan x="0" y="0">DN 250 PN 40</tspan></text>
+    <line x1="1279" y1="305" x2="1344" y2="305" fill="#000000" stroke="#1d4ed8" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="348" y1="640" x2="405" y2="640" fill="#000000" stroke="#0d3b66" stroke-width="2.8" stroke-linecap="round"/>
+    <polygon points="408,631.6 408,648.4 422,640" fill="#ffffff" stroke="#0d3b66" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="436,631.6 436,648.4 422,640" fill="#ffffff" stroke="#0d3b66" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="422" cy="640" r="5" fill="#ffffff" stroke="#0d3b66" stroke-width="1.4"/>
+    <line x1="405" y1="630.2" x2="405" y2="649.8" fill="#000000" stroke="#0d3b66" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="439" y1="630.2" x2="439" y2="649.8" fill="#000000" stroke="#0d3b66" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="422" y1="635" x2="422" y2="621.1" fill="#000000" stroke="#0d3b66" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="417" y="616.1" width="10" height="7" fill="#ffffff" stroke="#0d3b66" stroke-width="1.1"/>
+    <line x1="412" y1="616.1" x2="432" y2="616.1" fill="#000000" stroke="#0d3b66" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 422 610.1)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0d3b66" text-anchor="middle"><tspan x="0" y="0">XV-102B</tspan></text>
+    <text transform="matrix(1 0 0 1 422 660.4)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" fill="#444444" text-anchor="middle"><tspan x="0" y="0">DN 200</tspan></text>
+    <line x1="439" y1="640" x2="507" y2="640" fill="#000000" stroke="#0d3b66" stroke-width="2.8" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-13)">
+      <polygon points="493.56,634.12 510.36,640 493.56,645.88" fill="#0d3b66"/>
+    </g>
+    <text transform="matrix(1 0 0 1 473 632)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.4" fill="#0d3b66" text-anchor="middle"><tspan x="0" y="0">NG-101B-DN200</tspan></text>
+    <path d="M525 598 L551 598 C558.732 598 565 604.268 565 612 L565 668 C565 675.732 558.732 682 551 682 L525 682 C517.268 682 511 675.732 511 668 L511 612 C511 604.268 517.268 598 525 598 Z" fill="#f8fbff" stroke="#111111" stroke-width="1.8"/>
+    <line x1="506" y1="610" x2="570" y2="610" fill="#000000" stroke="#111111" stroke-width="1.6" stroke-linecap="round"/>
+    <polygon points="524,618 552,618 552,662 524,662" fill="#ffffff" stroke="#0d3b66" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <line x1="524" y1="618" x2="552" y2="662" fill="#000000" stroke="#0d3b66" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+    <line x1="508" y1="630" x2="508" y2="650" fill="#000000" stroke="#111111" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="568" y1="630" x2="568" y2="650" fill="#000000" stroke="#111111" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 538 584)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#0d3b66" text-anchor="middle"><tspan x="0" y="0">F-101B</tspan></text>
+    <text transform="matrix(1 0 0 1 538 594)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.6" fill="#333333" text-anchor="middle"><tspan x="0" y="0">Patronenfilter 5 µm, DN 200</tspan></text>
+    <polyline points="494,640 494,556 522,556" fill="none" stroke="#111111" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="582,640 582,556 554,556" fill="none" stroke="#111111" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="538" cy="556" r="16" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <text transform="matrix(1 0 0 1 538 553)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#111111" text-anchor="middle"><tspan x="0" y="0">PDI</tspan></text>
+    <text transform="matrix(1 0 0 1 538 565)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#111111" text-anchor="middle"><tspan x="0" y="0">101B</tspan></text>
+    <text transform="matrix(1 0 0 1 538 536)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555" text-anchor="middle"><tspan x="0" y="0">Δp ≤ 0,5 bar</tspan></text>
+    <line x1="538" y1="682" x2="538" y2="704" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <polygon points="532,704 544,704 538,714" fill="#ffffff" stroke="#111111" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="532,724 544,724 538,714" fill="#ffffff" stroke="#111111" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="538" cy="714" r="3.5" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <line x1="541.5" y1="714" x2="549.5" y2="714" fill="#000000" stroke="#111111" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="549.5" y1="708" x2="549.5" y2="720" fill="#000000" stroke="#111111" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 555.5 717)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">XV-105B (DN 50 Ablass)</tspan></text>
+    <line x1="538" y1="724" x2="538" y2="738" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-14)">
+      <polygon points="540.45,732.4 538,739.4 535.55,732.4" fill="#111111"/>
+    </g>
+    <line x1="606" y1="640" x2="606" y2="612" fill="#000000" stroke="#059669" stroke-width="1.4" stroke-linecap="round"/>
+    <polygon points="600.6,591 611.4,591 606,600" fill="#ffffff" stroke="#059669" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="600.6,609 611.4,609 606,600" fill="#ffffff" stroke="#059669" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="606" cy="600" r="3.1" fill="#ffffff" stroke="#059669" stroke-width="1.3"/>
+    <line x1="609.1" y1="600" x2="616.4" y2="600" fill="#000000" stroke="#059669" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="616.4" y1="594" x2="616.4" y2="606" fill="#000000" stroke="#059669" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 622 597)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#059669"><tspan x="0" y="0">XV-106B</tspan></text>
+    <text transform="matrix(1 0 0 1 622 607)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#059669"><tspan x="0" y="0">Vent DN 50</tspan></text>
+    <line x1="606" y1="590" x2="606" y2="558" fill="#000000" stroke="#059669" stroke-width="1.4" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-15)">
+      <polygon points="603.06,564.72 606,556.32 608.94,564.72" fill="#059669"/>
+    </g>
+    <text transform="matrix(1 0 0 1 606 552)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#059669" text-anchor="middle"><tspan x="0" y="0">Ausblaseleitung (HD)</tspan></text>
+    <line x1="568" y1="640" x2="668" y2="640" fill="#000000" stroke="#0d3b66" stroke-width="2.8" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-16)">
+      <polygon points="654.56,634.12 671.36,640 654.56,645.88" fill="#0d3b66"/>
+    </g>
+    <path d="M692 604 L780 604 C791.046 604 800 612.954 800 624 L800 656 C800 667.046 791.046 676 780 676 L692 676 C680.954 676 672 667.046 672 656 L672 624 C672 612.954 680.954 604 692 604 Z" fill="#fff7ed" stroke="#9a3412" stroke-width="1.8"/>
+    <polyline points="672,640 694,640 704,624 720,656 736,624 752,656 768,624 778,640 800,640" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="669" y1="630" x2="669" y2="650" fill="#000000" stroke="#111111" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="803" y1="630" x2="803" y2="650" fill="#000000" stroke="#111111" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M706 688 L766 688 C768.209 688 770 689.791 770 692 L770 706 C770 708.209 768.209 710 766 710 L706 710 C703.791 710 702 708.209 702 706 L702 692 C702 689.791 703.791 688 706 688 Z" fill="#ffedd5" stroke="#c2410c" stroke-width="1.2"/>
+    <text transform="matrix(1 0 0 1 736 702)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#9a3412" text-anchor="middle"><tspan x="0" y="0">H2O/Glyk. 80/60°C</tspan></text>
+    <line x1="718" y1="676" x2="718" y2="688" fill="#000000" stroke="#c2410c" stroke-width="1.3" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-17)">
+      <polygon points="720.73,681.76 718,689.56 715.27,681.76" fill="#c2410c"/>
+    </g>
+    <line x1="754" y1="688" x2="754" y2="676" fill="#000000" stroke="#c2410c" stroke-width="1.3" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-18)">
+      <polygon points="751.27,682.24 754,674.44 756.73,682.24" fill="#c2410c"/>
+    </g>
+    <text transform="matrix(1 0 0 1 736 588)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#9a3412" text-anchor="middle"><tspan x="0" y="0">E-101B</tspan></text>
+    <text transform="matrix(1 0 0 1 736 599)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" fill="#333333" text-anchor="middle"><tspan x="0" y="0">Gasvorwärmer 1.000 kW, PN 100</tspan></text>
+    <line x1="826" y1="640" x2="826" y2="592" fill="#000000" stroke="#111111" stroke-width="1.1" stroke-linecap="round"/>
+    <circle cx="826" cy="576" r="16" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <line x1="810" y1="576" x2="842" y2="576" fill="#000000" stroke="#111111" stroke-width="1" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 826 573)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#111111" text-anchor="middle"><tspan x="0" y="0">TT</tspan></text>
+    <text transform="matrix(1 0 0 1 826 585)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#111111" text-anchor="middle"><tspan x="0" y="0">102B</tspan></text>
+    <text transform="matrix(1 0 0 1 826 556)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555" text-anchor="middle"><tspan x="0" y="0">T_pre ≈ 20,5 °C</tspan></text>
+    <polyline points="810,576 776,576 776,604" fill="none" stroke="#c2410c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+    <line x1="803" y1="640" x2="875" y2="640" fill="#000000" stroke="#0d3b66" stroke-width="2.8" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-19)">
+      <polygon points="861.56,634.12 878.36,640 861.56,645.88" fill="#0d3b66"/>
+    </g>
+    <polygon points="879,630.2 879,649.8 894,640" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="909,630.2 909,649.8 894,640" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="876" y1="630" x2="876" y2="650" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="912" y1="630" x2="912" y2="650" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="894" y1="640" x2="894" y2="618" fill="#000000" stroke="#991b1b" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="882" y="598" width="24" height="20" fill="#fee2e2" stroke="#991b1b" stroke-width="1.4"/>
+    <text transform="matrix(1 0 0 1 894 611.5)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#991b1b" text-anchor="middle"><tspan x="0" y="0">SAV</tspan></text>
+    <text transform="matrix(1 0 0 1 894 582)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#991b1b" text-anchor="middle"><tspan x="0" y="0">SSV-101B</tspan></text>
+    <text transform="matrix(1 0 0 1 894 593)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.6" fill="#555555" text-anchor="middle"><tspan x="0" y="0">HON 711 | 35/22 bar</tspan></text>
+    <line x1="912" y1="640" x2="936" y2="640" fill="#000000" stroke="#0d3b66" stroke-width="2.8" stroke-linecap="round"/>
+    <polygon points="936,631 960,635 960,645 936,649" fill="#ffffff" stroke="#111111" stroke-width="1.4" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 948 661)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.5" fill="#444444" text-anchor="middle"><tspan x="0" y="0">200/150</tspan></text>
+    <line x1="960" y1="640" x2="982" y2="640" fill="#000000" stroke="#0d3b66" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="986,629.6 986,650.4 1002,640" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="1018,629.6 1018,650.4 1002,640" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="983" y1="630" x2="983" y2="650" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="1021" y1="630" x2="1021" y2="650" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="1002" y1="640" x2="1002" y2="618" fill="#000000" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M986 618 C986 610.268 993.163 604 1002 604 C1010.836 604 1018 610.268 1018 618 Z" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5"/>
+    <text transform="matrix(1 0 0 1 1002 590)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#1e3a8a" text-anchor="middle"><tspan x="0" y="0">PCV-101B</tspan></text>
+    <text transform="matrix(1 0 0 1 1002 601)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.6" fill="#333333" text-anchor="middle"><tspan x="0" y="0">HON 512 | p2=30 bar</tspan></text>
+    <line x1="1022" y1="640" x2="1044" y2="640" fill="#000000" stroke="#1d4ed8" stroke-width="2.8" stroke-linecap="round"/>
+    <polygon points="1044,635 1070,630 1070,650 1044,645" fill="#ffffff" stroke="#111111" stroke-width="1.4" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1056 661)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.5" fill="#444444" text-anchor="middle"><tspan x="0" y="0">150/250</tspan></text>
+    <line x1="1070" y1="640" x2="1222" y2="640" fill="#000000" stroke="#1d4ed8" stroke-width="2.8" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-20)">
+      <polygon points="1208.56,634.12 1225.36,640 1208.56,645.88" fill="#1d4ed8"/>
+    </g>
+    <text transform="matrix(1 0 0 1 1148 654)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.4" fill="#1d4ed8" text-anchor="middle"><tspan x="0" y="0">NG-201B-DN250-PN40</tspan></text>
+    <polyline points="1112,640 1112,694 1002,694 1002,654" fill="none" stroke="#1e3a8a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+    <polyline points="1112,694 894,694 894,654" fill="none" stroke="#991b1b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+    <text transform="matrix(1 0 0 1 952 704)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#475569" text-anchor="middle"><tspan x="0" y="0">Impulsleitung (SAV / Regler)</tspan></text>
+    <line x1="1134" y1="640" x2="1134" y2="606" fill="#000000" stroke="#92400e" stroke-width="1.6" stroke-linecap="round"/>
+    <polygon points="1126,606 1142,606 1134,592" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="1148,584 1148,600 1134,592" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" stroke-linejoin="round"/>
+    <polyline points="1134,592 1134,586 1129,583 1139,579 1129,575 1134,572 1134,568" fill="none" stroke="#92400e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1122 584)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#92400e" text-anchor="end"><tspan x="0" y="0">PSV-101B</tspan></text>
+    <text transform="matrix(1 0 0 1 1122 595)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.6" fill="#555555" text-anchor="end"><tspan x="0" y="0">33 bar(ü) DN50/80</tspan></text>
+    <polyline points="1148,592 1166,592 1166,558" fill="none" stroke="#059669" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g clip-path="url(#clip-path-21)">
+      <polygon points="1162.64,565.68 1166,556.08 1169.36,565.68" fill="#059669"/>
+    </g>
+    <text transform="matrix(1 0 0 1 1166 553)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#059669" text-anchor="middle"><tspan x="0" y="0">Über Dach (Z=+3,2 m)</tspan></text>
+    <line x1="1196" y1="640" x2="1196" y2="676" fill="#000000" stroke="#111111" stroke-width="1.1" stroke-linecap="round"/>
+    <circle cx="1196" cy="692" r="16" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <text transform="matrix(1 0 0 1 1196 689)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#111111" text-anchor="middle"><tspan x="0" y="0">PI</tspan></text>
+    <text transform="matrix(1 0 0 1 1196 701)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#111111" text-anchor="middle"><tspan x="0" y="0">102B</tspan></text>
+    <line x1="1196" y1="640" x2="1196" y2="612" fill="#000000" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+    <polygon points="1190.6,591 1201.4,591 1196,600" fill="#ffffff" stroke="#059669" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="1190.6,609 1201.4,609 1196,600" fill="#ffffff" stroke="#059669" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="1196" cy="600" r="3.1" fill="#ffffff" stroke="#059669" stroke-width="1.3"/>
+    <line x1="1199.2" y1="600" x2="1206.3" y2="600" fill="#000000" stroke="#059669" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="1206.3" y1="594" x2="1206.3" y2="606" fill="#000000" stroke="#059669" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1184 597)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#059669" text-anchor="end"><tspan x="0" y="0">XV-107B</tspan></text>
+    <text transform="matrix(1 0 0 1 1184 607)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7" fill="#059669" text-anchor="end"><tspan x="0" y="0">DN 50</tspan></text>
+    <line x1="1196" y1="590" x2="1196" y2="568" fill="#000000" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-22)">
+      <polygon points="1193.27,574.24 1196,566.44 1198.73,574.24" fill="#059669"/>
+    </g>
+    <polygon points="1248,631.6 1248,648.4 1262,640" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="1276,631.6 1276,648.4 1262,640" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="1262" cy="640" r="5" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4"/>
+    <line x1="1245" y1="630.2" x2="1245" y2="649.8" fill="#000000" stroke="#1d4ed8" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="1279" y1="630.2" x2="1279" y2="649.8" fill="#000000" stroke="#1d4ed8" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="1262" y1="635" x2="1262" y2="621.1" fill="#000000" stroke="#1d4ed8" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="1257" y="616.1" width="10" height="7" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+    <line x1="1252" y1="616.1" x2="1272" y2="616.1" fill="#000000" stroke="#1d4ed8" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1262 610.1)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0d3b66" text-anchor="middle"><tspan x="0" y="0">XV-103B</tspan></text>
+    <text transform="matrix(1 0 0 1 1262 660.4)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" fill="#444444" text-anchor="middle"><tspan x="0" y="0">DN 250 PN 40</tspan></text>
+    <line x1="1279" y1="640" x2="1344" y2="640" fill="#000000" stroke="#1d4ed8" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="1348" y1="305" x2="1348" y2="640" fill="#000000" stroke="#1d4ed8" stroke-width="4.2" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1355 429)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#1d4ed8"><tspan x="0" y="0">H-102</tspan></text>
+    <text transform="matrix(1 0 0 1 1355 441)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#444444"><tspan x="0" y="0">DN 250</tspan></text>
+    <line x1="1348" y1="465" x2="1396" y2="465" fill="#000000" stroke="#1d4ed8" stroke-width="3.2" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-23)">
+      <polygon points="1380.64,458.28 1399.84,465 1380.64,471.72" fill="#1d4ed8"/>
+    </g>
+    <polygon points="1403,456 1403,474 1418,465" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="1433,456 1433,474 1418,465" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="1418" cy="465" r="5.4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4"/>
+    <line x1="1400" y1="454.5" x2="1400" y2="475.5" fill="#000000" stroke="#1d4ed8" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="1436" y1="454.5" x2="1436" y2="475.5" fill="#000000" stroke="#1d4ed8" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="1418" y1="459.6" x2="1418" y2="444.8" fill="#000000" stroke="#1d4ed8" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="1413" y="439.8" width="10" height="7" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+    <line x1="1408" y1="439.8" x2="1428" y2="439.8" fill="#000000" stroke="#1d4ed8" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1418 433.8)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0d3b66" text-anchor="middle"><tspan x="0" y="0">XV-104</tspan></text>
+    <text transform="matrix(1 0 0 1 1418 486)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" fill="#444444" text-anchor="middle"><tspan x="0" y="0">DN 250 PN 40</tspan></text>
+    <line x1="1436" y1="465" x2="1510" y2="465" fill="#000000" stroke="#1d4ed8" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="1462" y1="465" x2="1462" y2="413" fill="#000000" stroke="#111111" stroke-width="1.1" stroke-linecap="round"/>
+    <circle cx="1462" cy="397" r="16" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <line x1="1446" y1="397" x2="1478" y2="397" fill="#000000" stroke="#111111" stroke-width="1" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1462 394)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#111111" text-anchor="middle"><tspan x="0" y="0">PT</tspan></text>
+    <text transform="matrix(1 0 0 1 1462 406)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#111111" text-anchor="middle"><tspan x="0" y="0">102</tspan></text>
+    <text transform="matrix(1 0 0 1 1462 377)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555" text-anchor="middle"><tspan x="0" y="0">0–40 bar</tspan></text>
+    <line x1="1494" y1="465" x2="1494" y2="413" fill="#000000" stroke="#111111" stroke-width="1.1" stroke-linecap="round"/>
+    <circle cx="1494" cy="397" r="16" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <line x1="1478" y1="397" x2="1510" y2="397" fill="#000000" stroke="#111111" stroke-width="1" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1494 394)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#111111" text-anchor="middle"><tspan x="0" y="0">TT</tspan></text>
+    <text transform="matrix(1 0 0 1 1494 406)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#111111" text-anchor="middle"><tspan x="0" y="0">103</tspan></text>
+    <text transform="matrix(1 0 0 1 1494 377)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555" text-anchor="middle"><tspan x="0" y="0">T2 ≥ 5 °C</tspan></text>
+    <line x1="1478" y1="465" x2="1478" y2="513" fill="#000000" stroke="#111111" stroke-width="1.1" stroke-linecap="round"/>
+    <circle cx="1478" cy="529" r="16" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <text transform="matrix(1 0 0 1 1478 526)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#111111" text-anchor="middle"><tspan x="0" y="0">PI</tspan></text>
+    <text transform="matrix(1 0 0 1 1478 538)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#111111" text-anchor="middle"><tspan x="0" y="0">103</tspan></text>
+    <rect x="1506" y="454" width="32" height="22" fill="#eef5fc" stroke="#0d3b66" stroke-width="1.5"/>
+    <line x1="1519" y1="451" x2="1519" y2="479" fill="#000000" stroke="#c1121f" stroke-width="2" stroke-linecap="round"/>
+    <line x1="1525" y1="451" x2="1525" y2="479" fill="#000000" stroke="#c1121f" stroke-width="2" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1522 447)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0d3b66" text-anchor="middle"><tspan x="0" y="0">IJ-102</tspan></text>
+    <text transform="matrix(1 0 0 1 1522 488)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" fill="#444444" text-anchor="middle"><tspan x="0" y="0">KKS DN 250</tspan></text>
+    <line x1="1538" y1="465" x2="1632" y2="465" fill="#000000" stroke="#1d4ed8" stroke-width="3.2" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-24)">
+      <polygon points="1616.64,458.28 1635.84,465 1616.64,471.72" fill="#1d4ed8"/>
+    </g>
+    <line x1="1558" y1="425" x2="1558" y2="510" fill="#000000" stroke="#78350f" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 3"/>
+    <text transform="matrix(1 0 0 1 1558 524)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#78350f" text-anchor="middle"><tspan x="0" y="0">Erdübergang</tspan></text>
+    <text transform="matrix(1 0 0 1 1558 535)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.3" fill="#78350f" text-anchor="middle"><tspan x="0" y="0">Z = +0,8 -&gt; -1,2 m</tspan></text>
+    <text transform="matrix(1 0 0 1 1636 437)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#1d4ed8" text-anchor="end"><tspan x="0" y="0">AUSGANG PIPELINE</tspan></text>
+    <text transform="matrix(1 0 0 1 1636 449)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.6" fill="#333333" text-anchor="end"><tspan x="0" y="0">30 bar(ü), ≥ 5 °C</tspan></text>
+    <text transform="matrix(1 0 0 1 1636 483)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#1d4ed8" text-anchor="end"><tspan x="0" y="0">NG-200-DN250</tspan></text>
+    <text transform="matrix(1 0 0 1 1636 493)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#444444" text-anchor="end"><tspan x="0" y="0">PN 40 / Cl. 300</tspan></text>
+    <rect x="54" y="790" width="990" height="344" fill="#fcfdff" stroke="#111111" stroke-width="1.3"/>
+    <rect x="54" y="790" width="990" height="26" fill="#0d3b66" stroke="#111111" stroke-width="1"/>
+    <text transform="matrix(1 0 0 1 66 807)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#ffffff"><tspan x="0" y="0">LEGENDE / SYMBOLVERZEICHNIS (NACH DIN EN ISO 10628-2 &amp; DIN EN 62424)</tspan></text>
+    <text transform="matrix(1 0 0 1 72 838)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">ROHRLEITUNGEN &amp; SIGNALE</tspan></text>
+    <line x1="72" y1="858" x2="137" y2="858" fill="#000000" stroke="#0d3b66" stroke-width="3.2" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-25)">
+      <polygon points="121.64,851.28 140.84,858 121.64,864.72" fill="#0d3b66"/>
+    </g>
+    <text transform="matrix(1 0 0 1 150 862)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Hauptleitung HD (40–60 bar(ü), DN 200, PN 100)</tspan></text>
+    <line x1="72" y1="886" x2="137" y2="886" fill="#000000" stroke="#1d4ed8" stroke-width="3.2" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-26)">
+      <polygon points="121.64,879.28 140.84,886 121.64,892.72" fill="#1d4ed8"/>
+    </g>
+    <text transform="matrix(1 0 0 1 150 890)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Hauptleitung MD (30 bar(ü), DN 250, PN 40)</tspan></text>
+    <line x1="72" y1="914" x2="137" y2="914" fill="#000000" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-27)">
+      <polygon points="129.32,910.64 138.92,914 129.32,917.36" fill="#059669"/>
+    </g>
+    <text transform="matrix(1 0 0 1 150 918)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Entspannungs- / Abblaseleitung (DN 50 / DN 80)</tspan></text>
+    <line x1="72" y1="942" x2="137" y2="942" fill="#000000" stroke="#1e3a8a" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+    <text transform="matrix(1 0 0 1 150 946)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Impuls- / Steuer- / Regelleitung</tspan></text>
+    <line x1="72" y1="970" x2="137" y2="970" fill="#000000" stroke="#78350f" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 3"/>
+    <text transform="matrix(1 0 0 1 150 974)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Erdübergang (unterirdische Pipeline-Anbindung)</tspan></text>
+    <line x1="72" y1="998" x2="137" y2="998" fill="#000000" stroke="#c2410c" stroke-width="1.5" stroke-linecap="round"/>
+    <g clip-path="url(#clip-path-28)">
+      <polygon points="129.8,994.85 138.8,998 129.8,1001.15" fill="#c2410c"/>
+    </g>
+    <text transform="matrix(1 0 0 1 150 1002)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Heizmedium Wasser-Glykol (80 / 60 °C)</tspan></text>
+    <circle cx="92" cy="1046" r="16" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <text transform="matrix(1 0 0 1 92 1043)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#111111" text-anchor="middle"><tspan x="0" y="0">PI</tspan></text>
+    <text transform="matrix(1 0 0 1 92 1055)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#111111" text-anchor="middle"><tspan x="0" y="0">xxx</tspan></text>
+    <text transform="matrix(1 0 0 1 124 1049)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Messstelle vor Ort (Manometer / Δp)</tspan></text>
+    <circle cx="92" cy="1092" r="16" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    <line x1="76" y1="1092" x2="108" y2="1092" fill="#000000" stroke="#111111" stroke-width="1" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 92 1089)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#111111" text-anchor="middle"><tspan x="0" y="0">PT</tspan></text>
+    <text transform="matrix(1 0 0 1 92 1101)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#111111" text-anchor="middle"><tspan x="0" y="0">xxx</tspan></text>
+    <text transform="matrix(1 0 0 1 124 1095)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Transmitter mit Fernanzeige / Leitwarte (ATEX)</tspan></text>
+    <line x1="414" y1="816" x2="414" y2="1134" fill="#000000" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 429 838)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">ARMATUREN &amp; SICHERHEITSEINRICHTUNGEN</tspan></text>
+    <polygon points="445,867.8 445,882.2 457,875" fill="#ffffff" stroke="#0d3b66" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="469,867.8 469,882.2 457,875" fill="#ffffff" stroke="#0d3b66" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="457" cy="875" r="4.3" fill="#ffffff" stroke="#0d3b66" stroke-width="1.4"/>
+    <line x1="442" y1="866.6" x2="442" y2="883.4" fill="#000000" stroke="#0d3b66" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="472" y1="866.6" x2="472" y2="883.4" fill="#000000" stroke="#0d3b66" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="457" y1="870.7" x2="457" y2="858.8" fill="#000000" stroke="#0d3b66" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="452" y="853.8" width="10" height="7" fill="#ffffff" stroke="#0d3b66" stroke-width="1.1"/>
+    <line x1="447" y1="853.8" x2="467" y2="853.8" fill="#000000" stroke="#0d3b66" stroke-width="1.5" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 491 878)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Absperrkugelhahn mit Handgetriebe (XV)</tspan></text>
+    <polygon points="442,934.2 442,953.8 457,944" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="472,934.2 472,953.8 457,944" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="439" y1="934" x2="439" y2="954" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="475" y1="934" x2="475" y2="954" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="457" y1="944" x2="457" y2="922" fill="#000000" stroke="#991b1b" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="445" y="902" width="24" height="20" fill="#fee2e2" stroke="#991b1b" stroke-width="1.4"/>
+    <text transform="matrix(1 0 0 1 457 915.5)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#991b1b" text-anchor="middle"><tspan x="0" y="0">SAV</tspan></text>
+    <text transform="matrix(1 0 0 1 491 938)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Sicherheitsabsperrventil SAV (SSV)</tspan></text>
+    <text transform="matrix(1 0 0 1 491 950)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#555555"><tspan x="0" y="0">Ansprechdruck 35,0 / 22,0 bar(ü)</tspan></text>
+    <polygon points="441,1003.6 441,1024.4 457,1014" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="473,1003.6 473,1024.4 457,1014" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="438" y1="1004" x2="438" y2="1024" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="476" y1="1004" x2="476" y2="1024" fill="#000000" stroke="#111111" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="457" y1="1014" x2="457" y2="992" fill="#000000" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M441 992 C441 984.268 448.163 978 457 978 C465.837 978 473 984.268 473 992 Z" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5"/>
+    <text transform="matrix(1 0 0 1 491 1008)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Gasdruckregelgerät mit Pilot (PCV)</tspan></text>
+    <text transform="matrix(1 0 0 1 491 1020)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#555555"><tspan x="0" y="0">Ausgangssollwert 30,0 bar(ü)</tspan></text>
+    <polygon points="449,1098 465,1098 457,1084" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="471,1076 471,1092 457,1084" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" stroke-linejoin="round"/>
+    <polyline points="457,1084 457,1078 452,1075 462,1071 452,1067 457,1064 457,1060" fill="none" stroke="#92400e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 491 1080)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Sicherheitsabblaseventil SBV (PSV)</tspan></text>
+    <text transform="matrix(1 0 0 1 491 1092)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#555555"><tspan x="0" y="0">Ansprechdruck 33,0 bar(ü)</tspan></text>
+    <line x1="727" y1="816" x2="727" y2="1134" fill="#000000" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 742 838)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">APPARATE &amp; ROHRLEITUNGSEINBAUTEN</tspan></text>
+    <path d="M762 858 L776 858 C780.418 858 784 861.582 784 866 L784 894 C784 898.418 780.418 902 776 902 L762 902 C757.582 902 754 898.418 754 894 L754 866 C754 861.582 757.582 858 762 858 Z" fill="#f8fbff" stroke="#111111" stroke-width="1.4"/>
+    <polygon points="761,868 777,868 777,892 761,892" fill="#ffffff" stroke="#0d3b66" stroke-width="1" stroke-dasharray="3 2"/>
+    <text transform="matrix(1 0 0 1 798 878)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Patronenfilter (F-101A/B)</tspan></text>
+    <text transform="matrix(1 0 0 1 798 890)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#555555"><tspan x="0" y="0">5 µm, Schnellverschluss</tspan></text>
+    <path d="M755 926 L785 926 C789.418 926 793 929.582 793 934 L793 948 C793 952.418 789.418 956 785 956 L755 956 C750.582 956 747 952.418 747 948 L747 934 C747 929.582 750.582 926 755 926 Z" fill="#fff7ed" stroke="#9a3412" stroke-width="1.4"/>
+    <polyline points="747,941 760,933 770,949 780,933 793,941" fill="none" stroke="#111111" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 798 938)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Gasvorwärmer (E-101A/B)</tspan></text>
+    <text transform="matrix(1 0 0 1 798 950)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#555555"><tspan x="0" y="0">Indirekt 1.000 kW</tspan></text>
+    <rect x="756" y="986" width="28" height="18" fill="#eef5fc" stroke="#0d3b66" stroke-width="1.3"/>
+    <line x1="768" y1="983" x2="768" y2="1007" fill="#000000" stroke="#c1121f" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="772" y1="983" x2="772" y2="1007" fill="#000000" stroke="#c1121f" stroke-width="1.8" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 798 994)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">KKS-Isolierstück (IJ-101/102)</tspan></text>
+    <text transform="matrix(1 0 0 1 798 1006)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.8" fill="#555555"><tspan x="0" y="0">Monoblock, 5 kV Prüfspg.</tspan></text>
+    <polygon points="758,1037 782,1041 782,1051 758,1055" fill="#ffffff" stroke="#111111" stroke-width="1.4" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 798 1049)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" fill="#111111"><tspan x="0" y="0">Konzentr. Reduzierung / Diffusor</tspan></text>
+    <text transform="matrix(1 0 0 1 742 1086)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">Kennzeichnung (Tagging):</tspan></text>
+    <text transform="matrix(1 0 0 1 742 1100)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" fill="#333333"><tspan x="0" y="0">A = Betriebsschiene | B = Reserve</tspan></text>
+    <text transform="matrix(1 0 0 1 742 1114)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" fill="#333333"><tspan x="0" y="0">Alle Armaturen ATEX-konform</tspan></text>
+    <rect x="1070" y="938" width="578" height="196" fill="#ffffff" stroke="#111111" stroke-width="1.8"/>
+    <line x1="1070" y1="986" x2="1648" y2="986" fill="#000000" stroke="#111111" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="1070" y1="1054" x2="1648" y2="1054" fill="#000000" stroke="#111111" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="1070" y1="1094" x2="1648" y2="1094" fill="#000000" stroke="#111111" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="1280" y1="938" x2="1280" y2="986" fill="#000000" stroke="#111111" stroke-width="1" stroke-linecap="round"/>
+    <line x1="1460" y1="938" x2="1460" y2="1134" fill="#000000" stroke="#111111" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="1555" y1="1054" x2="1555" y2="1134" fill="#000000" stroke="#111111" stroke-width="1" stroke-linecap="round"/>
+    <line x1="1210" y1="1054" x2="1210" y2="1134" fill="#000000" stroke="#111111" stroke-width="1" stroke-linecap="round"/>
+    <line x1="1335" y1="1054" x2="1335" y2="1134" fill="#000000" stroke="#111111" stroke-width="1" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1080 954)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.5" fill="#555555"><tspan x="0" y="0">Eigentümer / Planungsbüro:</tspan></text>
+    <text transform="matrix(1 0 0 1 1080 973)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">Bavaria Gas Engineering GmbH</tspan></text>
+    <text transform="matrix(1 0 0 1 1290 954)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.5" fill="#555555"><tspan x="0" y="0">Standort / Projekt:</tspan></text>
+    <text transform="matrix(1 0 0 1 1290 973)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#111111"><tspan x="0" y="0">Rinchnach (Bayern)</tspan></text>
+    <text transform="matrix(1 0 0 1 1470 954)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.5" fill="#555555"><tspan x="0" y="0">Dokumentart:</tspan></text>
+    <text transform="matrix(1 0 0 1 1470 973)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#111111"><tspan x="0" y="0">R&amp;I-Fließbild (P&amp;ID)</tspan></text>
+    <text transform="matrix(1 0 0 1 1080 1002)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.5" fill="#555555"><tspan x="0" y="0">Benennung:</tspan></text>
+    <text transform="matrix(1 0 0 1 1080 1022)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#111111"><tspan x="0" y="0">Gasdruckregelanlage (GDRA) 2 × 100 %</tspan></text>
+    <text transform="matrix(1 0 0 1 1080 1040)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" fill="#333333"><tspan x="0" y="0">Filtrierung, Vorwärmung, Druckreduzierung (40–60 -&gt; 30 bar(ü))</tspan></text>
+    <text transform="matrix(1 0 0 1 1470 1002)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.5" fill="#555555"><tspan x="0" y="0">Zeichnungsnummer:</tspan></text>
+    <text transform="matrix(1 0 0 1 1470 1026)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">GDRA-PID-001</tspan></text>
+    <text transform="matrix(1 0 0 1 1470 1044)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8" fill="#444444"><tspan x="0" y="0">Projekt-Nr.: BGE-2026-GDRA-01</tspan></text>
+    <text transform="matrix(1 0 0 1 1080 1068)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555"><tspan x="0" y="0">Erstellt:</tspan></text>
+    <text transform="matrix(1 0 0 1 1080 1084)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#111111"><tspan x="0" y="0">AI-Eng / 20.12.2026</tspan></text>
+    <text transform="matrix(1 0 0 1 1220 1068)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555"><tspan x="0" y="0">Geprüft:</tspan></text>
+    <text transform="matrix(1 0 0 1 1220 1084)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.8" fill="#111111"><tspan x="0" y="0">Erstlauf QS</tspan></text>
+    <text transform="matrix(1 0 0 1 1345 1068)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555"><tspan x="0" y="0">Regelwerk:</tspan></text>
+    <text transform="matrix(1 0 0 1 1345 1084)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#111111"><tspan x="0" y="0">DIN EN ISO 10628-2</tspan></text>
+    <text transform="matrix(1 0 0 1 1470 1068)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555"><tspan x="0" y="0">Maßstab:</tspan></text>
+    <text transform="matrix(1 0 0 1 1470 1084)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#111111"><tspan x="0" y="0">o. M.</tspan></text>
+    <text transform="matrix(1 0 0 1 1565 1068)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555"><tspan x="0" y="0">Revision:</tspan></text>
+    <text transform="matrix(1 0 0 1 1565 1084)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">Rev. A</tspan></text>
+    <text transform="matrix(1 0 0 1 1080 1108)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555"><tspan x="0" y="0">Blattformat:</tspan></text>
+    <text transform="matrix(1 0 0 1 1080 1124)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#111111"><tspan x="0" y="0">DIN A2 Quer</tspan></text>
+    <text transform="matrix(1 0 0 1 1220 1108)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555"><tspan x="0" y="0">Status:</tspan></text>
+    <text transform="matrix(1 0 0 1 1220 1124)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.8" fill="#111111"><tspan x="0" y="0">Basic Engineering</tspan></text>
+    <text transform="matrix(1 0 0 1 1345 1108)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555"><tspan x="0" y="0">Normen:</tspan></text>
+    <text transform="matrix(1 0 0 1 1345 1124)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" fill="#111111"><tspan x="0" y="0">DVGW G 491 / EN 13480</tspan></text>
+    <text transform="matrix(1 0 0 1 1470 1108)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555"><tspan x="0" y="0">Sprache:</tspan></text>
+    <text transform="matrix(1 0 0 1 1470 1124)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.8" fill="#111111"><tspan x="0" y="0">DE</tspan></text>
+    <text transform="matrix(1 0 0 1 1565 1108)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="7.2" fill="#555555"><tspan x="0" y="0">Blatt:</tspan></text>
+    <text transform="matrix(1 0 0 1 1565 1124)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#111111"><tspan x="0" y="0">1 / 1</tspan></text>
+    <rect x="1070" y="790" width="578" height="134" fill="#f8fafc" stroke="#111111" stroke-width="1.2"/>
+    <text transform="matrix(1 0 0 1 1080 808)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#0d3b66"><tspan x="0" y="0">ANMERKUNGEN &amp; BETRIEBSHINWEISE</tspan></text>
+    <line x1="1070" y1="816" x2="1648" y2="816" fill="#000000" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+    <text transform="matrix(1 0 0 1 1080 833)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" fill="#1e293b"><tspan x="0" y="0">1. Auslegung 2 × 100 %: Schiene A (Betrieb) und Schiene B (Reserve) sind jeweils voll redundant.</tspan></text>
+    <text transform="matrix(1 0 0 1 1080 849.5)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" fill="#1e293b"><tspan x="0" y="0">2. Umschaltung erfolgt stoßfrei über leicht versetzten Sollwert oder manuell über XV-102/XV-103.</tspan></text>
+    <text transform="matrix(1 0 0 1 1080 866)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" fill="#1e293b"><tspan x="0" y="0">3. Alle Entspannungs- (XV-106/107) und SBV-Abblaseleitungen (PSV-101A/B) führen über Z = +3,2 m.</tspan></text>
+    <text transform="matrix(1 0 0 1 1080 882.5)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" fill="#1e293b"><tspan x="0" y="0">4. KKS-Isolierstücke IJ-101/IJ-102 trennen die oberirdische GDRA galvanisch von der Erdpipeline.</tspan></text>
+    <text transform="matrix(1 0 0 1 1080 899)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" fill="#1e293b"><tspan x="0" y="0">5. Rohrmittenhöhe (Centerline) aller Hauptprozessleitungen = +800 mm über OK Fundament.</tspan></text>
+    <text transform="matrix(1 0 0 1 1080 915.5)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="8.2" fill="#1e293b"><tspan x="0" y="0">6. Alle elektrischen Betriebsmittel in ATEX Zone 1/2 (Ex ia / Ex d, Temperaturklasse T3/T4).</tspan></text>
+  </g>
+</svg>

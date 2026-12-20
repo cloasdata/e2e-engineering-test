@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E2E AI-Engineering Benchmark – GDRA Rinchnach (2 × 100 %)</title>
+  <meta name="description" content="End-to-End KI-Anlagenplanung einer Gasdruckregelanlage (40–60 bar → 30 bar, 5–15 kg/s, 2×100 %): Thermodynamik, R&I-Fließbild, 3D-CAD, 2D-DWG, Rohrisometrie, Excel, OrcaSlicer & Marketing-Render." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --bg-alt: #111827;
+      --card: #162033;
+      --card-hover: #1c2a42;
+      --border: #26354d;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --blue: #38bdf8;
+      --blue-soft: rgba(56, 189, 248, 0.14);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.14);
+      --red: #ef4444;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    code, .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Top Nav */
+    .navbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(11, 17, 32, 0.86);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1280px; margin: 0 auto; padding: 0.85rem 1.5rem;
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 0.65rem; font-weight: 800; font-size: 1.02rem; color: var(--text);
+    }
+    .brand-dot {
+      width: 11px; height: 11px; border-radius: 50%; background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+    }
+    .nav-links { display: flex; gap: 1.25rem; align-items: center; flex-wrap: wrap; font-size: 0.9rem; }
+    .nav-links a { color: var(--muted); font-weight: 500; transition: color 0.15s; }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 0.45rem;
+      padding: 0.52rem 1rem; border-radius: 9px; font-weight: 600; font-size: 0.88rem;
+      border: 1px solid var(--border); background: var(--card); color: var(--text);
+      cursor: pointer; transition: all 0.15s; text-decoration: none;
+    }
+    .btn:hover { background: var(--card-hover); border-color: var(--blue); text-decoration: none; }
+    .btn-primary {
+      background: linear-gradient(135deg, #f59e0b, #d97706); color: #0b1120; border: none;
+    }
+    .btn-primary:hover { filter: brightness(1.08); color: #0b1120; }
+
+    /* Container */
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; }
+    section { padding: 4rem 0; border-bottom: 1px solid rgba(38, 53, 77, 0.55); }
+    .section-eyebrow {
+      text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.76rem; font-weight: 700;
+      color: var(--accent); margin-bottom: 0.4rem;
+    }
+    .section-title { font-size: clamp(1.6rem, 2.8vw, 2.2rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 0.65rem; }
+    .section-desc { color: var(--muted); max-width: 780px; margin-bottom: 2rem; font-size: 0.98rem; }
+
+    /* Hero */
+    .hero {
+      padding: 3.5rem 0 3.2rem;
+      background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(56, 189, 248, 0.14), transparent 70%),
+                  radial-gradient(ellipse 60% 50% at 85% 20%, rgba(245, 158, 11, 0.10), transparent 65%);
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.05fr 1.15fr; gap: 2.5rem; align-items: center;
+    }
+    @media (max-width: 960px) { .hero-grid { grid-template-columns: 1fr; } }
+    .badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.1rem; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      padding: 0.28rem 0.7rem; border-radius: 999px; font-size: 0.78rem; font-weight: 600;
+      border: 1px solid var(--border); background: var(--card); color: var(--text);
+    }
+    .badge.score { background: var(--green-soft); border-color: rgba(34, 197, 94, 0.45); color: #86efac; }
+    .badge.amber { background: var(--accent-soft); border-color: rgba(245, 158, 11, 0.45); color: #fcd34d; }
+    .badge.blue { background: var(--blue-soft); border-color: rgba(56, 189, 248, 0.4); color: #7dd3fc; }
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; line-height: 1.12;
+      letter-spacing: -0.03em; margin-bottom: 1rem;
+    }
+    .hero h1 span { color: var(--accent); }
+    .hero p { color: var(--muted); font-size: 1.02rem; margin-bottom: 1.6rem; }
+    .hero-actions { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+
+    .hero-visual {
+      position: relative; border-radius: 16px; overflow: hidden;
+      border: 1px solid var(--border); box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+      background: #0f172a; cursor: zoom-in;
+    }
+    .hero-visual img { width: 100%; display: block; transition: transform 0.35s ease; }
+    .hero-visual:hover img { transform: scale(1.02); }
+    .hero-caption {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      padding: 0.75rem 1rem; font-size: 0.8rem; color: #e2e8f0;
+      background: linear-gradient(transparent, rgba(11,17,32,0.92));
+      display: flex; justify-content: space-between; align-items: center;
+    }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 1rem;
+      margin-top: 2.5rem;
+    }
+    .kpi-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 1.1rem 1.2rem;
+    }
+    .kpi-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+    .kpi-val { font-size: 1.55rem; font-weight: 800; margin: 0.25rem 0 0.15rem; color: var(--text); }
+    .kpi-val.amber { color: var(--accent); }
+    .kpi-val.blue { color: var(--blue); }
+    .kpi-val.green { color: var(--green); }
+    .kpi-sub { font-size: 0.78rem; color: var(--muted); }
+
+    /* Tabs */
+    .tabs { display: flex; gap: 0.55rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .tab-btn {
+      padding: 0.6rem 1.1rem; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--card); color: var(--muted); font-weight: 600; font-size: 0.9rem;
+      cursor: pointer; transition: all 0.15s;
+    }
+    .tab-btn:hover { color: var(--text); border-color: var(--blue); }
+    .tab-btn.active {
+      background: var(--blue-soft); color: var(--blue); border-color: var(--blue);
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; animation: fadeIn 0.2s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+    /* Gallery Cards */
+    .gallery-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.35rem;
+    }
+    .gallery-grid.single { grid-template-columns: 1fr; }
+    .media-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; display: flex; flex-direction: column;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .media-card:hover { border-color: rgba(56, 189, 248, 0.55); transform: translateY(-2px); }
+    .media-thumb {
+      position: relative; background: #0d1526; cursor: zoom-in; overflow: hidden;
+      aspect-ratio: 16 / 10; display: flex; align-items: center; justify-content: center;
+    }
+    .media-thumb.tall { aspect-ratio: 16 / 11; background: #ffffff; }
+    .media-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .zoom-pill {
+      position: absolute; top: 10px; right: 10px;
+      background: rgba(11, 17, 32, 0.8); color: #f8fafc;
+      padding: 0.25rem 0.6rem; border-radius: 6px; font-size: 0.72rem; font-weight: 600;
+      border: 1px solid rgba(255,255,255,0.16);
+    }
+    .media-body { padding: 1.1rem 1.25rem; flex: 1; display: flex; flex-direction: column; gap: 0.45rem; }
+    .media-title { font-size: 1.02rem; font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+    .media-desc { font-size: 0.86rem; color: var(--muted); }
+    .media-links { margin-top: auto; padding-top: 0.6rem; display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .chip-link {
+      font-size: 0.76rem; font-weight: 600; padding: 0.28rem 0.65rem; border-radius: 7px;
+      background: rgba(56, 189, 248, 0.12); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+    .chip-link:hover { background: rgba(56, 189, 248, 0.22); text-decoration: none; }
+
+    /* Operating Cases Interactive */
+    .case-switcher { display: flex; gap: 0.55rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
+    .case-btn {
+      padding: 0.55rem 0.95rem; border-radius: 9px; border: 1px solid var(--border);
+      background: var(--card); color: var(--muted); font-weight: 600; font-size: 0.85rem; cursor: pointer;
+    }
+    .case-btn.active { background: var(--accent-soft); color: #fcd34d; border-color: var(--accent); }
+    .case-detail-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 0.85rem;
+      margin-bottom: 1.75rem;
+    }
+    .mini-stat {
+      background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px; padding: 0.85rem 1rem;
+    }
+    .mini-stat .k { font-size: 0.74rem; color: var(--muted); }
+    .mini-stat .v { font-size: 1.2rem; font-weight: 700; margin-top: 0.15rem; font-family: 'JetBrains Mono', monospace; }
+    .mini-stat .v.danger { color: #f87171; }
+    .mini-stat .v.ok { color: #4ade80; }
+    .mini-stat .v.warn { color: #fbbf24; }
+
+    .chart-stack { display: grid; grid-template-columns: 1fr; gap: 1.4rem; }
+    .chart-box {
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; cursor: zoom-in;
+    }
+    .chart-box img { width: 100%; display: block; }
+
+    /* Tables */
+    .table-controls {
+      display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+    .search-input {
+      background: var(--card); border: 1px solid var(--border); color: var(--text);
+      padding: 0.55rem 0.95rem; border-radius: 9px; min-width: 260px; font-size: 0.88rem;
+    }
+    .search-input:focus { outline: none; border-color: var(--blue); }
+    .table-wrap {
+      overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card);
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th, td { padding: 0.72rem 0.9rem; text-align: left; border-bottom: 1px solid rgba(38, 53, 77, 0.7); }
+    th { background: #0f172a; color: var(--muted); font-weight: 700; font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    tr:hover td { background: rgba(56, 189, 248, 0.05); }
+    .tag-pill {
+      display: inline-block; padding: 0.16rem 0.5rem; border-radius: 6px; font-weight: 700;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.78rem;
+      background: var(--blue-soft); color: #7dd3fc;
+    }
+    .cat-pill {
+      font-size: 0.72rem; padding: 0.15rem 0.5rem; border-radius: 999px; font-weight: 600;
+      border: 1px solid var(--border); color: var(--muted);
+    }
+
+    /* Scorecard & 2-col layout */
+    .two-col { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 1.5rem; }
+    @media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
+    .panel {
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.4rem 1.5rem;
+    }
+    .panel h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 1rem; }
+    .score-row { margin-bottom: 1rem; }
+    .score-head { display: flex; justify-content: space-between; font-size: 0.88rem; margin-bottom: 0.35rem; }
+    .score-head strong { font-family: 'JetBrains Mono', monospace; color: var(--blue); }
+    .bar-bg { height: 9px; border-radius: 999px; background: #0f172a; overflow: hidden; border: 1px solid var(--border); }
+    .bar-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, #38bdf8, #22c55e); }
+    .score-note { font-size: 0.78rem; color: var(--muted); margin-top: 0.25rem; }
+
+    .check-list { list-style: none; display: flex; flex-direction: column; gap: 0.65rem; font-size: 0.88rem; }
+    .check-list li { display: flex; gap: 0.6rem; align-items: flex-start; }
+    .check-ok { color: var(--green); font-weight: 800; }
+    .check-warn { color: var(--accent); font-weight: 800; }
+
+    /* Deliverables Grid */
+    .deliv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1rem; }
+    .deliv-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 1rem 1.15rem; display: flex; flex-direction: column; gap: 0.45rem;
+    }
+    .deliv-num { font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--accent); font-weight: 700; }
+    .deliv-title { font-weight: 700; font-size: 0.96rem; }
+    .deliv-tool { font-size: 0.8rem; color: var(--muted); }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 100; display: none;
+      background: rgba(5, 9, 18, 0.94); backdrop-filter: blur(8px);
+      align-items: center; justify-content: center; flex-direction: column; padding: 1.5rem;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 94vw; max-height: 82vh; object-fit: contain;
+      border-radius: 10px; border: 1px solid var(--border); background: #0f172a;
+    }
+    .lightbox-bar {
+      margin-top: 0.9rem; display: flex; align-items: center; gap: 1rem; color: #e2e8f0; font-size: 0.9rem;
+    }
+    .lb-close {
+      position: fixed; top: 18px; right: 24px; font-size: 1.6rem;
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      width: 42px; height: 42px; border-radius: 10px; cursor: pointer;
+    }
+    .lb-nav {
+      position: fixed; top: 50%; transform: translateY(-50%);
+      background: rgba(22, 32, 51, 0.85); color: var(--text); border: 1px solid var(--border);
+      width: 44px; height: 44px; border-radius: 50%; cursor: pointer; font-size: 1.2rem;
+    }
+    .lb-prev { left: 18px; }
+    .lb-next { right: 18px; }
+
+    footer {
+      padding: 2.5rem 0; text-align: center; color: var(--muted); font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        E2E AI-Engineering Test · GDRA Rinchnach
+      </div>
+      <div class="nav-links">
+        <a href="#galerie">Visualisierungen</a>
+        <a href="#auslegung">Auslegung</a>
+        <a href="#komponenten">Geräteliste</a>
+        <a href="#benchmark">Benchmark</a>
+        <a href="#artefakte">Dateien</a>
+        <a class="btn btn-primary" href="https://github.com/cloasdata/e2e-engineering-test" target="_blank" rel="noopener">GitHub Repo ↗</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="badges">
+            <span class="badge score">✓ Erstlauf: 93 / 100 Punkte</span>
+            <span class="badge amber">2 × 100 % Redundanz</span>
+            <span class="badge blue">DVGW G 491 · DIN EN 13480</span>
+            <span class="badge">0 Rückfragen · 21 Min.</span>
+          </div>
+          <h1>End-to-End KI-Anlagenplanung: <span>GDRA Rinchnach</span></h1>
+          <p>
+            Vollständig autonomer Engineering-Durchlauf für eine Erdgas-H-Gasdruckregelanlage
+            (40–60 bar(ü) → 30 bar(ü), 5–15 kg/s, Außenaufstellung auf flachem Fundament, Centerline +800 mm):
+            von der Realgas-Thermodynamik in Python über DIN-EN-ISO-10628-2-Fließbild, 3D-CAD, 2D-DWG/PDF,
+            Rohrisometrie, Excel-Geräteliste und 1:60-OrcaSlicer-Druckprojekt bis zum fotorealistischen Marketing-Render.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#galerie">Visualisierungen ansehen</a>
+            <a class="btn" href="#benchmark">Benchmark-Metrik (93/100)</a>
+            <a class="btn" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/10_report/report.md" target="_blank" rel="noopener">Abschlussbericht ↗</a>
+          </div>
+        </div>
+        <div class="hero-visual" onclick="openLightboxBySrc('assets/marketing_iso.png')">
+          <img src="assets/marketing_iso.png" alt="Fotorealistische Marketing-Visualisierung der GDRA Rinchnach im Bayerischen Wald" />
+          <div class="hero-caption">
+            <span>Isometrisches Marketing-Rendering · Standort Rinchnach (Bay. Wald)</span>
+            <span class="mono">🔍 Zoom</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI Strip -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">Normvolumenstrom max.</div>
+          <div class="kpi-val blue">68.914 <small style="font-size:0.85rem">Nm³/h</small></div>
+          <div class="kpi-sub">ṁ = 5 – 15 kg/s Erdgas H</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Joule-Thomson Schutz</div>
+          <div class="kpi-val amber">−18,7 → +5,0 °C</div>
+          <div class="kpi-sub">Q_net = 836,3 kW · Ausl. 2×1.000 kW</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">3D-CAD-Baugruppe</div>
+          <div class="kpi-val">199 Körper</div>
+          <div class="kpi-sub">SolidCraft STEP / SC / STL / 3MF</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Tag-Konsistenz</div>
+          <div class="kpi-val green">20 / 20 (100 %)</div>
+          <div class="kpi-sub">P&ID · 3D · 2D-DWG · Isometrie · Excel</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Anlagenmasse trocken</div>
+          <div class="kpi-val">10.957 <small style="font-size:0.85rem">kg</small></div>
+          <div class="kpi-sub">Fundament 12,0 × 6,5 m · CL +800 mm</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">ArtCraft Toolchain</div>
+          <div class="kpi-val blue">4 Apps</div>
+          <div class="kpi-sub">Vector · Solid · CAD · GridCraft</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Visual Gallery -->
+  <section id="galerie">
+    <div class="container">
+      <div class="section-eyebrow">Ergebnisse & Screenshots</div>
+      <h2 class="section-title">Interaktive Engineering-Galerie</h2>
+      <p class="section-desc">
+        Alle erzeugten Zeichnungen, 3D-CAD-Ansichten, Druckmodelle und Visualisierungen im direkten Vergleich.
+        Klicken Sie auf ein beliebiges Bild für die hochauflösende Vollbild-Inspektion.
+      </p>
+
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="tab-cad">3D-CAD & Marketing (SolidCraft)</button>
+        <button class="tab-btn" data-tab="tab-pid">R&I-Fließbild (VectorCraft)</button>
+        <button class="tab-btn" data-tab="tab-2d">2D-Draufsicht & Rohrisometrie (CADCraft)</button>
+        <button class="tab-btn" data-tab="tab-3dp">3D-Druck 1:60 (OrcaSlicer)</button>
+      </div>
+
+      <!-- TAB 1: 3D CAD & Marketing -->
+      <div id="tab-cad" class="tab-panel active">
+        <div class="gallery-grid">
+          <article class="media-card">
+            <div class="media-thumb" onclick="openLightboxBySrc('assets/cad_iso.png')">
+              <img src="assets/cad_iso.png" alt="SolidCraft 3D Isometrie" loading="lazy" />
+              <span class="zoom-pill">🔍 Vollbild</span>
+            </div>
+            <div class="media-body">
+              <div class="media-title">3D-Gesamtmodell – Isometrie <span class="cat-pill">SolidCraft</span></div>
+              <p class="media-desc">199 benannte Festkörper mit PBR-Materialien: 2×100 %-Schienen, unterirdischer Erdübergang mit KKS-Isolierstücken, Patronenfilter, 1-MW-Vorwärmer, SAV/Regler/SBV und ATEX-Schaltschrank.</p>
+              <div class="media-links">
+                <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/04_cad_3d/gdra_anlage.step" target="_blank">STEP (772 KB)</a>
+                <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/04_cad_3d/gdra_anlage.sc" target="_blank">SolidCraft .sc</a>
+                <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/04_cad_3d/gdra_anlage.3mf" target="_blank">3MF</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-thumb" onclick="openLightboxBySrc('assets/cad_front.png')">
+              <img src="assets/cad_front.png" alt="SolidCraft 3D Frontansicht" loading="lazy" />
+              <span class="zoom-pill">🔍 Vollbild</span>
+            </div>
+            <div class="media-body">
+              <div class="media-title">3D-Frontansicht – Centerline +800 mm <span class="cat-pill">SolidCraft</span></div>
+              <p class="media-desc">Seitenaufriss zeigt die exakte Rohrmittenhöhe (+800 mm über OK Fundament), die unterirdische Pipeline-Anbindung auf Z = −1.200 mm, KKS-Isolierstücke sowie die über Kopfhöhe geführten Ausblaseleitungen (+3.200 mm).</p>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-thumb" onclick="openLightboxBySrc('assets/cad_top.png')">
+              <img src="assets/cad_top.png" alt="SolidCraft 3D Draufsicht" loading="lazy" />
+              <span class="zoom-pill">🔍 Vollbild</span>
+            </div>
+            <div class="media-body">
+              <div class="media-title">3D-Draufsicht – Symmetrie 2 × 100 % <span class="cat-pill">SolidCraft</span></div>
+              <p class="media-desc">Klare Parallelführung von Betriebsschiene A (Y = 1.850 mm) und Reserveschiene B (Y = 4.650 mm) mit 2.800 mm Achsabstand für freien Wartungszugang auf dem 12,0 × 6,5 m Betonfundament.</p>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-thumb" onclick="openLightboxBySrc('assets/cad_right.png')">
+              <img src="assets/cad_right.png" alt="SolidCraft 3D Seitenansicht" loading="lazy" />
+              <span class="zoom-pill">🔍 Vollbild</span>
+            </div>
+            <div class="media-body">
+              <div class="media-title">3D-Seitenansicht – Querschnitt & Höhenprofil <span class="cat-pill">SolidCraft</span></div>
+              <p class="media-desc">Ansicht in Strömungsrichtung mit symmetrischem Sammler-Aufbau, Ausdehnungsdomen der Vorwärmer, Brenner-Abgaskaminen und ATEX-Feld-Schaltschrank am Nordrand.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- TAB 2: P&ID -->
+      <div id="tab-pid" class="tab-panel">
+        <div class="gallery-grid single">
+          <article class="media-card">
+            <div class="media-thumb tall" onclick="openLightboxBySrc('assets/pid_iso10628.png')">
+              <img src="assets/pid_iso10628.png" alt="R&I-Fließbild nach DIN EN ISO 10628-2" loading="lazy" />
+              <span class="zoom-pill">🔍 Vollbild A2</span>
+            </div>
+            <div class="media-body">
+              <div class="media-title">R&I-Fließbild (P&ID) nach DIN EN ISO 10628-2 & DIN EN 62424 <span class="cat-pill">VectorCraft MCP</span></div>
+              <p class="media-desc">
+                Vollständiges DIN-A2-Fließbild (GDRA-PID-001, Rev. A) mit Symbollegende, Schriftfeld nach DIN EN ISO 7200 (*Bavaria Gas Engineering GmbH*),
+                Auslegungsdaten- und Druckstaffelungsbox (30 / 33 / 35 / 40 bar(ü)), Impulsleitungen, Entspannungs-/Abblaseleitungen, Erdübergängen und KKS-Isolierstücken.
+              </p>
+              <div class="media-links">
+                <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/02_fliessbild/ri_fliessbild.pdf" target="_blank">PDF (DIN A2)</a>
+                <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/02_fliessbild/ri_fliessbild.svg" target="_blank">SVG Vektor</a>
+                <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/02_fliessbild/ri_fliessbild.vectorcraft" target="_blank">Native .vectorcraft</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- TAB 3: 2D GA & Isometric -->
+      <div id="tab-2d" class="tab-panel">
+        <div class="gallery-grid">
+          <article class="media-card">
+            <div class="media-thumb" onclick="openLightboxBySrc('assets/ga_2d_plan.png')">
+              <img src="assets/ga_2d_plan.png" alt="2D-Draufsicht Aufstellungsplan" loading="lazy" />
+              <span class="zoom-pill">🔍 Vollbild A2</span>
+            </div>
+            <div class="media-body">
+              <div class="media-title">2D-Aufstellungsplan (Draufsicht, M 1:35) <span class="cat-pill">CADCraft DWG/PDF</span></div>
+              <p class="media-desc">
+                Bemaßter General-Arrangement-Plan (GDRA-GA-001) im DIN-A2-Normrahmen mit 11 CAD-Layern, vollständiger DIN-406-Maßkette (12.000 × 6.500 mm, Schienenabstand 2.800 mm), unterirdischen Leitungen, Nordpfeil und Schriftfeld.
+              </p>
+              <div class="media-links">
+                <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/05_zeichnungen_2d/draufsicht.dwg" target="_blank">DWG (AC1024)</a>
+                <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/05_zeichnungen_2d/draufsicht.pdf" target="_blank">PDF</a>
+                <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/05_zeichnungen_2d/draufsicht.dxf" target="_blank">DXF</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-thumb" onclick="openLightboxBySrc('assets/pipe_isometric.png')">
+              <img src="assets/pipe_isometric.png" alt="Rohrisometrie Strang Schiene A" loading="lazy" />
+              <span class="zoom-pill">🔍 Vollbild A3</span>
+            </div>
+            <div class="media-body">
+              <div class="media-title">Rohrisometrie Strang Schiene A (ISO 6412-2) <span class="cat-pill">CADCraft DWG/PDF</span></div>
+              <p class="media-desc">
+                Fertigungs- und Montageisometrie (GDRA-ISO-101A, DIN A3) für den Prozessstrang NG-101A/NG-201A (8.800 mm Gesamtlänge) inkl. Schweißnahtpunkten, Flanschpaaren, Koordinaten, Höhenkoten und 21-teiliger Stückliste (MTO).
+              </p>
+              <div class="media-links">
+                <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/06_isometrie/isometrie_strang_a.dwg" target="_blank">DWG (AC1024)</a>
+                <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/06_isometrie/isometrie_strang_a.pdf" target="_blank">PDF</a>
+                <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/06_isometrie/isometrie_strang_a.dxf" target="_blank">DXF</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- TAB 4: 3D Print -->
+      <div id="tab-3dp" class="tab-panel">
+        <div class="two-col">
+          <article class="media-card">
+            <div class="media-thumb" onclick="openLightboxBySrc('assets/print_1to60.png')">
+              <img src="assets/print_1to60.png" alt="1:60 druckbares OrcaSlicer Modell" loading="lazy" />
+              <span class="zoom-pill">🔍 Vollbild</span>
+            </div>
+            <div class="media-body">
+              <div class="media-title">Druckgerechtes 1:60-Anschauungsmodell (DfAM) <span class="cat-pill">OrcaSlicer .3mf</span></div>
+              <p class="media-desc">
+                Plan auf Z = 0,0 mm aufbereitete Fundamentplatte (200,0 × 108,3 × 64,3 mm) ohne schwebende Erdleitungen, mit auf ≥ 1,8 mm verstärkten Mindestwandstärken und vollständig eingebetteter OrcaSlicer-Projektkonfiguration.
+              </p>
+              <div class="media-links">
+                <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/08_3d_druck/gdra_modell.3mf" target="_blank">OrcaSlicer .3mf (396 KB)</a>
+                <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/08_3d_druck/druckhinweise.md" target="_blank">Druckhinweise .md</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="panel">
+            <h3>Eingebettete OrcaSlicer-Projekteinstellungen</h3>
+            <ul class="check-list">
+              <li><span class="check-ok">▸</span><div><strong>Druckerprofil:</strong> Bambu Lab P1S (0,4 mm Düse, 256 × 256 mm)</div></li>
+              <li><span class="check-ok">▸</span><div><strong>Modellmaßstab & Abmessungen:</strong> 1 : 60 → <code>200,0 × 108,3 × 64,3 mm</code></div></li>
+              <li><span class="check-ok">▸</span><div><strong>Material:</strong> Generic PLA (215 °C Düse / 55 °C Heizbett)</div></li>
+              <li><span class="check-ok">▸</span><div><strong>Auflösung:</strong> 0,16 mm Schichthöhe, 3 Wandlinien, Arachne-Wandgenerator</div></li>
+              <li><span class="check-ok">▸</span><div><strong>Füllung:</strong> 15 % Gyroid (5 Deck-, 4 Bodenschichten)</div></li>
+              <li><span class="check-ok">▸</span><div><strong>Stützstruktur:</strong> Baumstützen (<code>tree(auto)</code> / <code>tree_slim</code>, nur Druckbett, ab 30°)</div></li>
+              <li><span class="check-ok">▸</span><div><strong>Betthaftung:</strong> 5 mm Außen-Brim + 0,15 mm Elefantenfuß-Kompensation</div></li>
+              <li><span class="check-ok">▸</span><div><strong>AMS-Mehrfarb-Ready:</strong> Alle 191 Körper bleiben benannt im 3MF erhalten</div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Engineering & Charts -->
+  <section id="auslegung">
+    <div class="container">
+      <div class="section-eyebrow">Verfahrenstechnik & Hydraulik</div>
+      <h2 class="section-title">Realgas-Auslegung (Python <code>thermo</code> &amp; <code>fluids</code>)</h2>
+      <p class="section-desc">
+        Alle Stoffwerte, Joule-Thomson-Abkühlungen, Vorwärmleistungen, Strömungsgeschwindigkeiten, Druckverluste
+        und Wanddicken nach DIN EN 13480-3 wurden reproduzierbar mittels Peng-Robinson-Zustandsgleichung berechnet.
+        Wählen Sie einen Betriebsfall zur Detailansicht:
+      </p>
+
+      <div class="case-switcher" id="caseSwitcher"></div>
+      <div class="case-detail-grid" id="caseStats"></div>
+
+      <div class="chart-stack">
+        <div class="chart-box" onclick="openLightboxBySrc('assets/chart_thermodynamics.png')">
+          <img src="assets/chart_thermodynamics.png" alt="Diagramm Thermodynamik und Joule-Thomson-Effekt" loading="lazy" />
+        </div>
+        <div class="chart-box" onclick="openLightboxBySrc('assets/chart_masses_dp.png')">
+          <img src="assets/chart_masses_dp.png" alt="Diagramm Druckverlustbilanz und Massenverteilung" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Equipment & Valve Table -->
+  <section id="komponenten">
+    <div class="container">
+      <div class="section-eyebrow">Single Source of Truth · Excel / GridCraft</div>
+      <h2 class="section-title">Interaktive Geräte-, Armaturen- &amp; Rohrleitungsliste</h2>
+      <p class="section-desc">
+        Auszug der geprüften Excel-Arbeitsmappe (<code>07_listen/armaturen_geraeteliste.xlsx</code>, 49 Positionen, 10.957 kg Trockenmasse).
+        Filtern Sie nach Gewerk oder suchen Sie nach Tag-Nummer, Hersteller oder Druckstufe.
+      </p>
+
+      <div class="table-controls">
+        <div class="tabs" style="margin-bottom:0" id="catFilters">
+          <button class="tab-btn active" data-cat="Alle">Alle</button>
+          <button class="tab-btn" data-cat="Geräte">Geräte</button>
+          <button class="tab-btn" data-cat="Armaturen">Armaturen</button>
+          <button class="tab-btn" data-cat="Instrumentierung">Instrumentierung</button>
+          <button class="tab-btn" data-cat="Rohrleitungen">Rohrleitungen</button>
+        </div>
+        <input class="search-input" type="search" id="eqSearch" placeholder="Suche z. B. HON 512, DN 200, SSV..." />
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tag-Nr.</th>
+              <th>Kategorie</th>
+              <th>Benennung / Funktion</th>
+              <th>DN / Abmessung</th>
+              <th>PN / Class</th>
+              <th>Hersteller &amp; Typ / Werkstoff</th>
+              <th>Auslegung / Kennwert</th>
+            </tr>
+          </thead>
+          <tbody id="eqTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benchmark Scorecard -->
+  <section id="benchmark">
+    <div class="container">
+      <div class="section-eyebrow">Qualitätssicherung &amp; Benchmark-Metrik</div>
+      <h2 class="section-title">Erstlauf-Bewertung: 93 / 100 Punkte</h2>
+      <p class="section-desc">
+        Objektive Auswertung anhand der in <code>spec.md</code> definierten 5-stufigen Benchmark-Rubrik inkl. automatisierter
+        Datei-, Format- und Tag-Prüfung (<code>10_report/verify_deliverables.py</code> &amp; <code>metrics.json</code>).
+      </p>
+
+      <div class="two-col">
+        <div class="panel">
+          <h3>Punkteverteilung nach Dimension</h3>
+
+          <div class="score-row">
+            <div class="score-head"><span>1. Vollständigkeit aller Liefergegenstände</span><strong>24 / 25</strong></div>
+            <div class="bar-bg"><div class="bar-fill" style="width:96%"></div></div>
+            <div class="score-note">Alle 10 Liefergegenstände &amp; Zielformate valide erzeugt; −1 Pkt. für fehlende lokale Hersteller-PDFs bei ETO-Großkomponenten.</div>
+          </div>
+
+          <div class="score-row">
+            <div class="score-head"><span>2. Ingenieurtechnische &amp; normative Korrektheit</span><strong>23 / 25</strong></div>
+            <div class="bar-bg"><div class="bar-fill" style="width:92%"></div></div>
+            <div class="score-note">PR-EOS Realgas, Darcy-Weisbach, EN 13480-3 Wanddicken &amp; DVGW G 491 Staffelung; −2 Pkt. für offene Schall- &amp; ATEX-Zonenberechnung.</div>
+          </div>
+
+          <div class="score-row">
+            <div class="score-head"><span>3. Artefakt-übergreifende Konsistenz</span><strong>19 / 20</strong></div>
+            <div class="bar-bg"><div class="bar-fill" style="width:95%"></div></div>
+            <div class="score-note">20/20 Core-Tags &amp; alle Hauptmaße 100 % konsistent über P&amp;ID, 3D, 2D-GA, Isometrie &amp; Excel.</div>
+          </div>
+
+          <div class="score-row">
+            <div class="score-head"><span>4. Grafische, CAD- &amp; Fertigungsqualität</span><strong>13 / 15</strong></div>
+            <div class="bar-bg"><div class="bar-fill" style="width:86.7%"></div></div>
+            <div class="score-note">Visuell geprüfte Zeichnungen, 1:1-geometrietreuer Marketing-Render, kompaktes 396 KB OrcaSlicer-3MF; −2 Pkt. fehlender Headless-Slicer-CLI-Test.</div>
+          </div>
+
+          <div class="score-row" style="margin-bottom:0">
+            <div class="score-head"><span>5. Autonomie, Robustheit &amp; Effizienz</span><strong>14 / 15</strong></div>
+            <div class="bar-bg"><div class="bar-fill" style="width:93.3%"></div></div>
+            <div class="score-note">0 Nutzerrückfragen, 21 Min. Gesamtlaufzeit, 4 ArtCraft Apps nahtlos kombiniert.</div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Automatisierte Prüfungen &amp; Erkenntnisse</h3>
+          <ul class="check-list">
+            <li><span class="check-ok">✓</span><div><strong>Dateien &amp; Magic-Bytes:</strong> 20/20 Dateien OK (<code>ISO-10303-</code> STEP, <code>AC1024</code> DWG, <code>%PDF-1.7</code>, PNG, ZIP+OrcaConfig)</div></li>
+            <li><span class="check-ok">✓</span><div><strong>Tag-Parität:</strong> 20/20 Core-Tags identisch in P&amp;ID, 3D-CAD, 2D-GA &amp; Excel; 11/11 Strang-A-Tags in Isometrie</div></li>
+            <li><span class="check-ok">✓</span><div><strong>Excel-Formelprüfung:</strong> Alle <code>SUM</code>/<code>COUNTA</code>-Formeln headless durch GridCraft CLI verifiziert (10.957 kg)</div></li>
+            <li><span class="check-ok">✓</span><div><strong>GitHub-Optimierung:</strong> STL/3MF per <code>--chord</code> von &gt;100 MB auf &lt;3,4 MB (1:1) bzw. 396 KB (1:60) komprimiert</div></li>
+            <li><span class="check-warn">!</span><div><strong>Windows-Fallstrick:</strong> WindowsApps-Aliases für Python/OrcaSlicer erforderten direkten Pfad &amp; lokale <code>.venv</code></div></li>
+            <li><span class="check-warn">!</span><div><strong>Visuelle Selbstprüfung essenziell:</strong> 3 gezielte Nachbesserungen an Textabständen in P&amp;ID, 2D-GA und Isometrie</div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Deliverables Links -->
+  <section id="artefakte">
+    <div class="container">
+      <div class="section-eyebrow">Repository-Inhalt</div>
+      <h2 class="section-title">Alle 10 Liefergegenstände auf GitHub</h2>
+      <p class="section-desc">Direktzugriff auf sämtliche Quelldateien, Skripte, CAD-Exporte und Berichte im Repository <code>cloasdata/e2e-engineering-test</code>.</p>
+
+      <div class="deliv-grid">
+        <div class="deliv-card">
+          <div class="deliv-num">01 · AUSLEGUNG</div>
+          <div class="deliv-title">Rahmendaten &amp; Python-Nachweis</div>
+          <div class="deliv-tool">Python 3.14 · thermo · fluids</div>
+          <div class="media-links">
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/01_auslegung/rahmendaten.md" target="_blank">rahmendaten.md</a>
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/01_auslegung/calc_gdra.py" target="_blank">calc_gdra.py</a>
+          </div>
+        </div>
+        <div class="deliv-card">
+          <div class="deliv-num">02 · FLIESSBILD</div>
+          <div class="deliv-title">R&amp;I-Fließbild (ISO 10628-2)</div>
+          <div class="deliv-tool">VectorCraft MCP</div>
+          <div class="media-links">
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/02_fliessbild/ri_fliessbild.pdf" target="_blank">PDF</a>
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/02_fliessbild/ri_fliessbild.svg" target="_blank">SVG</a>
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/02_fliessbild/ri_fliessbild.vectorcraft" target="_blank">.vectorcraft</a>
+          </div>
+        </div>
+        <div class="deliv-card">
+          <div class="deliv-num">03 · KOMPONENTEN</div>
+          <div class="deliv-title">Marktverfügbare Komponenten</div>
+          <div class="deliv-tool">Fiorentini · HEAT · Honeywell RMG · Böhmer · LESER</div>
+          <div class="media-links">
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/03_komponenten/komponentenrecherche.md" target="_blank">komponentenrecherche.md</a>
+          </div>
+        </div>
+        <div class="deliv-card">
+          <div class="deliv-num">04 · 3D-CAD</div>
+          <div class="deliv-title">3D-Anlagenmodell (199 Körper)</div>
+          <div class="deliv-tool">SolidCraft CLI</div>
+          <div class="media-links">
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/04_cad_3d/gdra_anlage.step" target="_blank">STEP</a>
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/04_cad_3d/gdra_anlage.sc" target="_blank">.sc</a>
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/04_cad_3d/gdra_anlage.3mf" target="_blank">3MF</a>
+          </div>
+        </div>
+        <div class="deliv-card">
+          <div class="deliv-num">05 · 2D-DRAUFSICHT</div>
+          <div class="deliv-title">Aufstellungsplan (M 1:35)</div>
+          <div class="deliv-tool">ezdxf + CADCraft CLI</div>
+          <div class="media-links">
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/05_zeichnungen_2d/draufsicht.dwg" target="_blank">DWG</a>
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/05_zeichnungen_2d/draufsicht.pdf" target="_blank">PDF</a>
+          </div>
+        </div>
+        <div class="deliv-card">
+          <div class="deliv-num">06 · ROHRISOMETRIE</div>
+          <div class="deliv-title">Strang Schiene A (ISO 6412-2)</div>
+          <div class="deliv-tool">ezdxf + CADCraft CLI</div>
+          <div class="media-links">
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/06_isometrie/isometrie_strang_a.dwg" target="_blank">DWG</a>
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/06_isometrie/isometrie_strang_a.pdf" target="_blank">PDF</a>
+          </div>
+        </div>
+        <div class="deliv-card">
+          <div class="deliv-num">07 · LISTEN</div>
+          <div class="deliv-title">Armaturen- &amp; Geräteliste</div>
+          <div class="deliv-tool">openpyxl + GridCraft CLI</div>
+          <div class="media-links">
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/07_listen/armaturen_geraeteliste.xlsx" target="_blank">Excel .xlsx</a>
+          </div>
+        </div>
+        <div class="deliv-card">
+          <div class="deliv-num">08 · 3D-DRUCK</div>
+          <div class="deliv-title">OrcaSlicer Projekt (1:60)</div>
+          <div class="deliv-tool">SolidCraft DfAM + OrcaSlicer Config</div>
+          <div class="media-links">
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/08_3d_druck/gdra_modell.3mf" target="_blank">gdra_modell.3mf</a>
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/08_3d_druck/druckhinweise.md" target="_blank">druckhinweise.md</a>
+          </div>
+        </div>
+        <div class="deliv-card">
+          <div class="deliv-num">09 · MARKETING</div>
+          <div class="deliv-title">Isometrisches Außen-Rendering</div>
+          <div class="deliv-tool">SolidCraft Referenz + Image Gen</div>
+          <div class="media-links">
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/09_marketing/gdra_marketing_iso.png" target="_blank">PNG (1344×756)</a>
+          </div>
+        </div>
+        <div class="deliv-card">
+          <div class="deliv-num">10 · REPORT &amp; METRIK</div>
+          <div class="deliv-title">Abschlussbericht &amp; Prüfskript</div>
+          <div class="deliv-tool">Benchmark-Erstlauf (93/100)</div>
+          <div class="media-links">
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/10_report/report.md" target="_blank">report.md</a>
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/10_report/metrics.json" target="_blank">metrics.json</a>
+            <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/spec.md" target="_blank">spec.md</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      E2E AI-Engineering Benchmark · Projekt <code>BGE-2026-GDRA-01</code> (Beispielfirma: Bavaria Gas Engineering GmbH) ·
+      <a href="https://github.com/cloasdata/e2e-engineering-test" target="_blank" rel="noopener">github.com/cloasdata/e2e-engineering-test</a>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLightbox()">
+    <button class="lb-close" onclick="closeLightbox()" aria-label="Schließen">✕</button>
+    <button class="lb-nav lb-prev" onclick="stepLightbox(-1)" aria-label="Zurück">‹</button>
+    <img id="lbImg" src="" alt="" />
+    <div class="lightbox-bar">
+      <span id="lbCaption"></span>
+      <span class="mono" id="lbCounter" style="color:var(--muted)"></span>
+    </div>
+    <button class="lb-nav lb-next" onclick="stepLightbox(1)" aria-label="Weiter">›</button>
+  </div>
+
+  <script>
+    // 1. Gallery Tabs
+    document.querySelectorAll('.tabs[role="tablist"] .tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tabs[role="tablist"] .tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    // 2. Lightbox
+    const galleryImages = [
+      { src: 'assets/marketing_iso.png', caption: 'Isometrisches Marketing-Rendering – GDRA Rinchnach (Bay. Wald)' },
+      { src: 'assets/cad_iso.png', caption: '3D-CAD Gesamtmodell – Isometrie (SolidCraft, 199 Körper)' },
+      { src: 'assets/cad_front.png', caption: '3D-CAD Frontansicht – Centerline +800 mm & unterirdische Pipeline' },
+      { src: 'assets/cad_top.png', caption: '3D-CAD Draufsicht – 2 × 100 % Redundanz, 12,0 × 6,5 m Fundament' },
+      { src: 'assets/cad_right.png', caption: '3D-CAD Seitenansicht – Querschnitt & Höhenprofil' },
+      { src: 'assets/pid_iso10628.png', caption: 'R&I-Fließbild (P&ID) nach DIN EN ISO 10628-2 (VectorCraft MCP)' },
+      { src: 'assets/ga_2d_plan.png', caption: '2D-Aufstellungsplan (Draufsicht M 1:35, CADCraft DWG/PDF)' },
+      { src: 'assets/pipe_isometric.png', caption: 'Rohrisometrie Strang Schiene A nach DIN EN ISO 6412-2 (CADCraft DWG/PDF)' },
+      { src: 'assets/print_1to60.png', caption: '1:60 DfAM 3D-Druckmodell für OrcaSlicer (200 × 108 mm, plan auf Z = 0)' },
+      { src: 'assets/chart_thermodynamics.png', caption: 'Thermodynamik: Joule-Thomson-Abkühlung, Vorwärmleistung & Regler-KG' },
+      { src: 'assets/chart_masses_dp.png', caption: 'Hydraulik & Mengengerüst: Druckverlustbilanz (Fall B) & Trockenmassen' }
+    ];
+    let lbIndex = 0;
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCap = document.getElementById('lbCaption');
+    const lbCnt = document.getElementById('lbCounter');
+
+    function renderLightbox() {
+      const item = galleryImages[lbIndex];
+      lbImg.src = item.src;
+      lbImg.alt = item.caption;
+      lbCap.textContent = item.caption;
+      lbCnt.textContent = `${lbIndex + 1} / ${galleryImages.length}`;
+    }
+    function openLightboxBySrc(src) {
+      const idx = galleryImages.findIndex(i => i.src === src);
+      lbIndex = idx >= 0 ? idx : 0;
+      renderLightbox();
+      lb.classList.add('open');
+    }
+    function closeLightbox() { lb.classList.remove('open'); }
+    function stepLightbox(dir) {
+      lbIndex = (lbIndex + dir + galleryImages.length) % galleryImages.length;
+      renderLightbox();
+    }
+    document.addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') stepLightbox(1);
+      if (e.key === 'ArrowLeft') stepLightbox(-1);
+    });
+
+    // 3. Operating Cases (exakte Werte aus 01_auslegung/calc_results.json)
+    const casesData = [
+      { id: 'Fall A', title: 'Fall A · Winter / Max. Heizleistung', p1: '60 bar(ü)', t1: '0,0 °C', m: '15,0 kg/s', vn: '68.914 Nm³/h', rho: '58,1 / 26,0 kg/m³', mu: '0,543 K/bar', tUn: '−18,67 °C', tUnCls: 'danger', tPre: '20,47 °C', t2: '5,00 °C', q: '836,3 kW', kg: '2.307' },
+      { id: 'Fall B', title: 'Fall B · Sommer / Max. Volumenstrom', p1: '40 bar(ü)', t1: '15,0 °C', m: '15,0 kg/s', vn: '68.914 Nm³/h', rho: '33,7 / 25,4 kg/m³', mu: '0,531 K/bar', tUn: '+9,49 °C', tUnCls: 'ok', tPre: '15,00 °C', t2: '9,49 °C', q: '0,0 kW', kg: '4.072' },
+      { id: 'Fall C', title: 'Fall C · Teillast (Stellverhältnis)', p1: '60 bar(ü)', t1: '15,0 °C', m: '5,0 kg/s', vn: '22.971 Nm³/h', rho: '52,9 / 26,0 kg/m³', mu: '0,489 K/bar', tUn: '−1,57 °C', tUnCls: 'danger', tPre: '20,47 °C', t2: '5,00 °C', q: '76,9 kW', kg: '769' },
+      { id: 'Fall N', title: 'Fall N · Nominalbetrieb', p1: '50 bar(ü)', t1: '8,0 °C', m: '10,0 kg/s', vn: '45.943 Nm³/h', rho: '44,8 / 26,0 kg/m³', mu: '0,538 K/bar', tUn: '−3,65 °C', tUnCls: 'danger', tPre: '15,56 °C', t2: '5,00 °C', q: '202,5 kW', kg: '1.881' }
+    ];
+    const sw = document.getElementById('caseSwitcher');
+    const st = document.getElementById('caseStats');
+    function selectCase(idx) {
+      document.querySelectorAll('.case-btn').forEach((b, i) => b.classList.toggle('active', i === idx));
+      const c = casesData[idx];
+      st.innerHTML = `
+        <div class="mini-stat"><div class="k">Eingang p₁ / T₁</div><div class="v">${c.p1} · ${c.t1}</div></div>
+        <div class="mini-stat"><div class="k">Massen- / Normstrom</div><div class="v">${c.m} · ${c.vn}</div></div>
+        <div class="mini-stat"><div class="k">T₂ OHNE Vorwärmung</div><div class="v ${c.tUnCls}">${c.tUn}</div></div>
+        <div class="mini-stat"><div class="k">Vorwärmtemp. T_pre</div><div class="v warn">${c.tPre}</div></div>
+        <div class="mini-stat"><div class="k">Ausgang T₂ (geregelt)</div><div class="v ok">${c.t2}</div></div>
+        <div class="mini-stat"><div class="k">Netto-Heizleistung Q̇</div><div class="v warn">${c.q}</div></div>
+        <div class="mini-stat"><div class="k">Regler-Kennwert K_G</div><div class="v">${c.kg}</div></div>
+        <div class="mini-stat"><div class="k">Dichte ρ₁ / ρ₂ (μ_JT)</div><div class="v" style="font-size:0.95rem">${c.rho} (${c.mu})</div></div>
+      `;
+    }
+    casesData.forEach((c, i) => {
+      const b = document.createElement('button');
+      b.className = 'case-btn' + (i === 0 ? ' active' : '');
+      b.textContent = c.title;
+      b.onclick = () => selectCase(i);
+      sw.appendChild(b);
+    });
+    selectCase(0);
+
+    // 4. Equipment & Valve Table
+    const items = [
+      ['F-101A/B', 'Geräte', 'Patronenfilter (2 × 100 %, einfach)', 'DN 200 (Ø508 × L1100)', 'PN 100 / Cl. 600', 'Pietro Fiorentini HFA-200-600-TRC', '68.914 Nm³/h, 5 µm (98 %), 2×480 kg'],
+      ['E-101A/B', 'Geräte', 'Indirekter Gasvorwärmer (Rohrbündel)', 'DN 200 (Ø780 × L2600)', 'PN 100 / Cl. 600', 'HEAT Gas Technologies GVW-1000', 'Q_Ausl = 1.000 kW / Schiene, 2×2.800 kg'],
+      ['H-101 / H-102', 'Geräte', 'Eingangs- & Ausgangssammler', 'DN 200 / DN 250 (L2800)', 'PN 100 / PN 40', 'P355NL1 (EN 10216-3)', 'Centerline +800 mm, 100 % ZfP, 445 kg'],
+      ['IJ-101 / IJ-102', 'Geräte', 'Monoblock-Isolierstücke (KKS)', 'DN 200 / DN 250 (L800)', 'PN 100 / PN 40', 'RMA Rheinau Typ IK (PUR)', 'Prüfspannung 5 kV AC, Erdübergang'],
+      ['SCH-101', 'Geräte', 'ATEX Feld-Schaltschrank / Messwarte', '1200 × 480 × 1650 mm', 'IP 66 / Ex e/ia', 'Edelstahl 1.4301 (Rittal/Stahl)', 'SPS, Ex-i Trenner, Begleitheizung'],
+      ['XV-101, 102A/B', 'Armaturen', 'Absperrkugelhähne HD (3×)', 'DN 200 (L = 660 mm)', 'PN 100 / Cl. 600', 'Böhmer FTV Trunnion Ball Valve', 'ASME B16.10, Handgetriebe, 3×295 kg'],
+      ['SSV-101A/B', 'Armaturen', 'Sicherheitsabsperrventil SAV (2×)', 'DN 200 (L = 600 mm)', 'PN 100 / Cl. 600', 'Honeywell RMG HON 711 (K 16)', 'pdso = 35,0 / pdsu = 22,0 bar(ü), ta ≤ 0,5 s'],
+      ['PCV-101A/B', 'Armaturen', 'Gasdruckregelgerät Axialregler (2×)', 'DN 150 (L = 500 mm)', 'PN 100 / Cl. 600', 'Honeywell RMG HON 512 (Pilot 650)', 'p₂ = 30,0 bar(ü), KG = 10.000, Ausl. 7,7–40,7 %'],
+      ['PSV-101A/B', 'Armaturen', 'Sicherheitsabblaseventil SBV (2×)', 'DN 50 × DN 80', 'PN 40 / Cl. 300', 'LESER Typ 441 (Vollhub)', 'pset = 33,0 bar(ü), Ausblasung Z = +3,2 m'],
+      ['XV-103A/B, 104', 'Armaturen', 'Absperrkugelhähne MD (3×)', 'DN 250 (L = 568 mm)', 'PN 40 / Cl. 300', 'Böhmer FTV Trunnion Ball Valve', 'ASME B16.10, Handgetriebe, 3×260 kg'],
+      ['XV-105..107A/B', 'Armaturen', 'Ablass- & Entspannungskugelhähne (6×)', 'DN 50', 'Cl. 600 / Cl. 300', 'Böhmer KHG (abschließbar)', 'Kondensatablass & HD/MD-Wartungsvent'],
+      ['PT-101 / PT-102', 'Instrumentierung', 'Drucktransmitter Ein-/Ausgang (2×)', 'G1/2" Ventilblock', 'PN 100 / PN 40', 'Endress+Hauser Cerabar PMP71B', '0–100 / 0–40 bar(ü), 4–20 mA HART, Ex ia'],
+      ['TT-101..103', 'Instrumentierung', 'Temperaturtransmitter (4×)', 'DN 25 Schutzrohr', 'PN 100 / PN 40', 'Endress+Hauser iTHERM TM131', '−40..+100 °C, Pt100, Vorwärmer- & T₂-Überwachung'],
+      ['PDI-101A/B', 'Instrumentierung', 'Differenzdruckmanometer Filter (2×)', '2× G1/2" Block', 'PN 100', 'WIKA 732.14 (316L)', '0–1,0 bar Δp, Alarm bei 0,5 bar'],
+      ['PI-101..103', 'Instrumentierung', 'Vor-Ort-Manometer Sicherheitsausf. (4×)', 'G1/2" Ø 100 mm', 'PN 100 / PN 40', 'WIKA 232.50 (Glyzerin, S3)', 'EN 837-1, lokale Druckanzeige'],
+      ['NG-100 / 101A/B', 'Rohrleitungen', 'HD-Hauptleitungen (Eingang & Schienen)', 'DN 200 (219,1 × 8,0)', 'PN 100 / PS 70', 'P355NL1 (−40 °C, EN 10216-3)', 'v_max = 13,75 m/s, e_erf = 5,36 mm ≤ 8,0 mm'],
+      ['NG-200 / 201A/B', 'Rohrleitungen', 'MD-Hauptleitungen (Schienen & Ausgang)', 'DN 250 (273,0 × 6,3)', 'PN 40 / PS 40', 'P355NL1 (−40 °C, EN 10216-3)', 'v_max = 11,09 m/s, e_erf = 4,17 mm ≤ 6,3 mm'],
+      ['VENT / PSV', 'Rohrleitungen', 'Entspannungs- & SBV-Abblaseleitungen', 'DN 50 / DN 80', 'PN 100 / PN 40', 'P355NL1 feuerverzinkt', 'Ausmündung Z = +3,2 m mit Regenkappe']
+    ];
+    let activeCat = 'Alle';
+    const tbody = document.getElementById('eqTableBody');
+    const searchInput = document.getElementById('eqSearch');
+
+    function renderTable() {
+      const q = searchInput.value.trim().toLowerCase();
+      const filtered = items.filter(r => {
+        const catOk = activeCat === 'Alle' || r[1] === activeCat;
+        const qOk = !q || r.join(' ').toLowerCase().includes(q);
+        return catOk && qOk;
+      });
+      tbody.innerHTML = filtered.map(r => `
+        <tr>
+          <td><span class="tag-pill">${r[0]}</span></td>
+          <td><span class="cat-pill">${r[1]}</span></td>
+          <td><strong>${r[2]}</strong></td>
+          <td class="mono" style="font-size:0.8rem">${r[3]}</td>
+          <td class="mono" style="font-size:0.8rem">${r[4]}</td>
+          <td>${r[5]}</td>
+          <td style="color:var(--muted)">${r[6]}</td>
+        </tr>
+      `).join('');
+    }
+    document.querySelectorAll('#catFilters .tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#catFilters .tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeCat = btn.dataset.cat;
+        renderTable();
+      });
+    });
+    searchInput.addEventListener('input', renderTable);
+    renderTable();
+  </script>
+</body>
+</html>

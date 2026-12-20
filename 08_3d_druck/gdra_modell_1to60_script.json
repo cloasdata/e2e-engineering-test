@@ -1,0 +1,3336 @@
+{
+  "commands": [
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Fundament_Beton",
+        "corner": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "length": 200.0,
+        "width": 108.333,
+        "height": 6.667,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Fundament_Kante_S",
+        "corner": [
+          0.0,
+          -0.417,
+          6.0
+        ],
+        "length": 200.0,
+        "width": 1.8,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Fundament_Kante_N",
+        "corner": [
+          0.0,
+          108.333,
+          6.0
+        ],
+        "length": 200.0,
+        "width": 1.8,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Schaltschrank_Sockel",
+        "corner": [
+          89.167,
+          94.667,
+          6.667
+        ],
+        "length": 21.667,
+        "width": 8.667,
+        "height": 2.5,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Schaltschrank_ATEX",
+        "corner": [
+          90.0,
+          95.0,
+          9.167
+        ],
+        "length": 20.0,
+        "width": 8.0,
+        "height": 27.5,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Schaltschrank_Dach",
+        "corner": [
+          89.333,
+          94.0,
+          36.667
+        ],
+        "length": 21.333,
+        "width": 10.0,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "IJ_101_Body",
+        "base": [
+          10.0,
+          54.167,
+          3.333
+        ],
+        "diameter": 5.167,
+        "height": 13.333,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "IJ_101_Ring",
+        "base": [
+          10.0,
+          54.167,
+          9.333
+        ],
+        "diameter": 5.5,
+        "height": 1.8,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_In_Riser_Top",
+        "base": [
+          10.0,
+          54.167,
+          16.667
+        ],
+        "diameter": 3.652,
+        "height": 3.333,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "body_name": "Elbow_In_Top",
+        "center": [
+          10.0,
+          54.167,
+          20.0
+        ],
+        "diameter": 3.652,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_In_Horiz",
+        "base": [
+          10.0,
+          54.167,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 3.333,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PT_101_Stem",
+        "base": [
+          12.0,
+          54.167,
+          21.826
+        ],
+        "diameter": 1.8,
+        "height": 3.667,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PT_101_Head",
+        "base": [
+          12.0,
+          54.167,
+          25.492
+        ],
+        "diameter": 1.8,
+        "height": 2.167,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_101_Fl1",
+        "base": [
+          13.333,
+          54.167,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_101_Fl2",
+        "base": [
+          23.4,
+          54.167,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_101_Body",
+        "base": [
+          14.267,
+          54.167,
+          20.0
+        ],
+        "diameter": 6.0,
+        "height": 9.133,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_101_Stem",
+        "base": [
+          18.833,
+          54.167,
+          23.0
+        ],
+        "diameter": 1.833,
+        "height": 3.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "XV_101_Gear",
+        "corner": [
+          17.0,
+          52.333,
+          26.0
+        ],
+        "length": 3.667,
+        "width": 3.667,
+        "height": 2.5,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_101_Shaft",
+        "base": [
+          18.833,
+          50.333,
+          27.25
+        ],
+        "diameter": 1.8,
+        "height": 3.833,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_101_Wheel",
+        "base": [
+          18.833,
+          50.0,
+          27.25
+        ],
+        "diameter": 6.333,
+        "height": 1.8,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Sup_In_Base",
+        "corner": [
+          23.167,
+          51.5,
+          6.667
+        ],
+        "length": 5.333,
+        "width": 5.333,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Sup_In_Post",
+        "base": [
+          25.833,
+          54.167,
+          7.083
+        ],
+        "diameter": 1.905,
+        "height": 10.591,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Sup_In_Saddle",
+        "corner": [
+          23.833,
+          52.633,
+          17.674
+        ],
+        "length": 4.0,
+        "width": 3.067,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_XV101_H101",
+        "base": [
+          24.333,
+          54.167,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 3.167,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "H_101_Header",
+        "base": [
+          27.5,
+          30.833,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 46.667,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "body_name": "H_101_Cap_A",
+        "center": [
+          27.5,
+          30.833,
+          20.0
+        ],
+        "diameter": 3.652,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "body_name": "H_101_Cap_B",
+        "center": [
+          27.5,
+          77.5,
+          20.0
+        ],
+        "diameter": 3.652,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Sup_H101_A_Base",
+        "corner": [
+          24.833,
+          34.833,
+          6.667
+        ],
+        "length": 5.333,
+        "width": 5.333,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Sup_H101_A_Post",
+        "base": [
+          27.5,
+          37.5,
+          7.083
+        ],
+        "diameter": 1.905,
+        "height": 10.591,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Sup_H101_A_Saddle",
+        "corner": [
+          25.5,
+          35.966,
+          17.674
+        ],
+        "length": 4.0,
+        "width": 3.067,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Sup_H101_B_Base",
+        "corner": [
+          24.833,
+          68.167,
+          6.667
+        ],
+        "length": 5.333,
+        "width": 5.333,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Sup_H101_B_Post",
+        "base": [
+          27.5,
+          70.833,
+          7.083
+        ],
+        "diameter": 1.905,
+        "height": 10.591,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Sup_H101_B_Saddle",
+        "corner": [
+          25.5,
+          69.3,
+          17.674
+        ],
+        "length": 4.0,
+        "width": 3.067,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_H101_XV102_A",
+        "base": [
+          27.5,
+          30.833,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 5.833,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_102A_Fl1",
+        "base": [
+          33.333,
+          30.833,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_102A_Fl2",
+        "base": [
+          43.4,
+          30.833,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_102A_Body",
+        "base": [
+          34.267,
+          30.833,
+          20.0
+        ],
+        "diameter": 6.0,
+        "height": 9.133,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_102A_Stem",
+        "base": [
+          38.833,
+          30.833,
+          23.0
+        ],
+        "diameter": 1.833,
+        "height": 3.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "XV_102A_Gear",
+        "corner": [
+          37.0,
+          29.0,
+          26.0
+        ],
+        "length": 3.667,
+        "width": 3.667,
+        "height": 2.5,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_102A_Shaft",
+        "base": [
+          38.833,
+          27.0,
+          27.25
+        ],
+        "diameter": 1.8,
+        "height": 3.833,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_102A_Wheel",
+        "base": [
+          38.833,
+          26.667,
+          27.25
+        ],
+        "diameter": 6.333,
+        "height": 1.8,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_XV102_F101_A",
+        "base": [
+          44.333,
+          30.833,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 4.0,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101A_Fl1",
+        "base": [
+          48.333,
+          30.833,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101A_Noz1",
+        "base": [
+          49.267,
+          30.833,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 8.233,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101A_Vessel",
+        "base": [
+          57.5,
+          30.833,
+          11.333
+        ],
+        "diameter": 8.467,
+        "height": 24.333,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101A_Closure",
+        "base": [
+          57.5,
+          30.833,
+          35.667
+        ],
+        "diameter": 9.667,
+        "height": 1.833,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101A_Noz2",
+        "base": [
+          57.5,
+          30.833,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 8.233,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101A_Fl2",
+        "base": [
+          65.733,
+          30.833,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101A_Skirt",
+        "base": [
+          57.5,
+          30.833,
+          6.667
+        ],
+        "diameter": 7.667,
+        "height": 4.667,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101A_BasePl",
+        "base": [
+          57.5,
+          30.833,
+          6.667
+        ],
+        "diameter": 10.333,
+        "height": 1.8,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PDI_101A_Gauge",
+        "base": [
+          57.5,
+          25.667,
+          30.833
+        ],
+        "diameter": 1.833,
+        "height": 1.8,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_F101_E101_A",
+        "base": [
+          66.667,
+          30.833,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 6.667,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Vent_HD_Stack_A",
+        "base": [
+          70.0,
+          30.833,
+          20.0
+        ],
+        "diameter": 1.8,
+        "height": 40.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_106A_Body",
+        "base": [
+          70.0,
+          30.833,
+          25.333
+        ],
+        "diameter": 2.167,
+        "height": 3.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cone",
+      "params": {
+        "body_name": "Vent_HD_Cap_A",
+        "base": [
+          70.0,
+          30.833,
+          60.667
+        ],
+        "diameter": 2.333,
+        "top_diameter": 0.8,
+        "height": 1.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101A_Fl1",
+        "base": [
+          73.333,
+          30.833,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101A_Noz1",
+        "base": [
+          74.267,
+          30.833,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 2.4,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101A_Shell",
+        "base": [
+          76.667,
+          30.833,
+          20.0
+        ],
+        "diameter": 13.0,
+        "height": 36.667,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101A_EndL",
+        "base": [
+          76.0,
+          30.833,
+          20.0
+        ],
+        "diameter": 13.5,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101A_EndR",
+        "base": [
+          113.333,
+          30.833,
+          20.0
+        ],
+        "diameter": 13.5,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101A_Noz2",
+        "base": [
+          114.0,
+          30.833,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101A_Fl2",
+        "base": [
+          115.733,
+          30.833,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101A_DomeLeg1",
+        "base": [
+          87.5,
+          30.833,
+          25.833
+        ],
+        "diameter": 2.333,
+        "height": 3.667,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101A_DomeLeg2",
+        "base": [
+          102.5,
+          30.833,
+          25.833
+        ],
+        "diameter": 2.333,
+        "height": 3.667,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101A_Dome",
+        "base": [
+          84.167,
+          30.833,
+          32.0
+        ],
+        "diameter": 7.0,
+        "height": 21.667,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "E_101A_BurnerBox",
+        "corner": [
+          85.0,
+          16.333,
+          9.667
+        ],
+        "length": 18.333,
+        "width": 8.0,
+        "height": 13.667,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101A_Chimney",
+        "base": [
+          94.167,
+          20.333,
+          23.333
+        ],
+        "diameter": 3.333,
+        "height": 40.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "E_101A_Saddle1",
+        "corner": [
+          82.5,
+          25.167,
+          6.667
+        ],
+        "length": 4.333,
+        "width": 11.333,
+        "height": 7.667,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "E_101A_Saddle2",
+        "corner": [
+          103.167,
+          25.167,
+          6.667
+        ],
+        "length": 4.333,
+        "width": 11.333,
+        "height": 7.667,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_E101_SSV_A",
+        "base": [
+          116.667,
+          30.833,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 6.667,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "TT_102A_Head",
+        "base": [
+          120.0,
+          30.833,
+          21.826
+        ],
+        "diameter": 1.8,
+        "height": 4.333,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "SSV_101A_Fl1",
+        "base": [
+          123.333,
+          30.833,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "SSV_101A_Body",
+        "base": [
+          124.267,
+          30.833,
+          20.0
+        ],
+        "diameter": 6.5,
+        "height": 8.133,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "SSV_101A_Fl2",
+        "base": [
+          132.4,
+          30.833,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "SSV_101A_Actuator",
+        "corner": [
+          126.0,
+          28.5,
+          23.25
+        ],
+        "length": 4.667,
+        "width": 4.667,
+        "height": 5.333,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cone",
+      "params": {
+        "body_name": "Red_200_150_A",
+        "base": [
+          133.333,
+          30.833,
+          20.0
+        ],
+        "diameter": 3.652,
+        "top_diameter": 2.805,
+        "height": 3.333,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PCV_101A_Fl1",
+        "base": [
+          136.667,
+          30.833,
+          20.0
+        ],
+        "diameter": 5.917,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PCV_101A_Body",
+        "base": [
+          137.467,
+          30.833,
+          20.0
+        ],
+        "diameter": 5.333,
+        "height": 6.733,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PCV_101A_Fl2",
+        "base": [
+          144.2,
+          30.833,
+          20.0
+        ],
+        "diameter": 5.917,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PCV_101A_Neck",
+        "base": [
+          140.833,
+          30.833,
+          22.667
+        ],
+        "diameter": 1.833,
+        "height": 2.333,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PCV_101A_Dome",
+        "base": [
+          140.833,
+          30.833,
+          25.0
+        ],
+        "diameter": 5.667,
+        "height": 2.667,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "PCV_101A_Pilot",
+        "corner": [
+          139.167,
+          26.833,
+          23.667
+        ],
+        "length": 3.333,
+        "width": 2.333,
+        "height": 3.0,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Sup_Reg_A_Base",
+        "corner": [
+          138.167,
+          28.167,
+          6.667
+        ],
+        "length": 5.333,
+        "width": 5.333,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Sup_Reg_A_Post",
+        "base": [
+          140.833,
+          30.833,
+          7.083
+        ],
+        "diameter": 1.905,
+        "height": 9.75,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Sup_Reg_A_Saddle",
+        "corner": [
+          138.833,
+          28.593,
+          16.833
+        ],
+        "length": 4.0,
+        "width": 4.48,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cone",
+      "params": {
+        "body_name": "Exp_150_250_A",
+        "base": [
+          145.0,
+          30.833,
+          20.0
+        ],
+        "diameter": 2.805,
+        "top_diameter": 4.55,
+        "height": 5.0,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_Diff_XV103_A",
+        "base": [
+          150.0,
+          30.833,
+          20.0
+        ],
+        "diameter": 4.55,
+        "height": 9.167,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PSV_101A_Inlet",
+        "base": [
+          154.167,
+          30.833,
+          22.275
+        ],
+        "diameter": 1.8,
+        "height": 3.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PSV_101A_Body",
+        "base": [
+          154.167,
+          30.833,
+          25.275
+        ],
+        "diameter": 3.0,
+        "height": 6.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PSV_101A_OutH",
+        "base": [
+          154.167,
+          30.833,
+          26.608
+        ],
+        "diameter": 1.8,
+        "height": 3.667,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "body_name": "PSV_101A_Elb",
+        "center": [
+          157.833,
+          30.833,
+          26.608
+        ],
+        "diameter": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PSV_101A_Stack",
+        "base": [
+          157.833,
+          30.833,
+          26.608
+        ],
+        "diameter": 1.8,
+        "height": 33.392,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cone",
+      "params": {
+        "body_name": "PSV_101A_Cap",
+        "base": [
+          157.833,
+          30.833,
+          60.667
+        ],
+        "diameter": 3.0,
+        "top_diameter": 0.8,
+        "height": 1.167,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_103A_Fl1",
+        "base": [
+          159.167,
+          30.833,
+          20.0
+        ],
+        "diameter": 7.417,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_103A_Fl2",
+        "base": [
+          167.833,
+          30.833,
+          20.0
+        ],
+        "diameter": 7.417,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_103A_Body",
+        "base": [
+          159.967,
+          30.833,
+          20.0
+        ],
+        "diameter": 6.5,
+        "height": 7.867,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_103A_Stem",
+        "base": [
+          163.9,
+          30.833,
+          23.25
+        ],
+        "diameter": 1.833,
+        "height": 3.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "XV_103A_Gear",
+        "corner": [
+          162.067,
+          29.0,
+          26.25
+        ],
+        "length": 3.667,
+        "width": 3.667,
+        "height": 2.5,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_103A_Shaft",
+        "base": [
+          163.9,
+          27.0,
+          27.5
+        ],
+        "diameter": 1.8,
+        "height": 3.833,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_103A_Wheel",
+        "base": [
+          163.9,
+          26.667,
+          27.5
+        ],
+        "diameter": 6.333,
+        "height": 1.8,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_XV103_H102_A",
+        "base": [
+          168.633,
+          30.833,
+          20.0
+        ],
+        "diameter": 4.55,
+        "height": 5.533,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_H101_XV102_B",
+        "base": [
+          27.5,
+          77.5,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 5.833,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_102B_Fl1",
+        "base": [
+          33.333,
+          77.5,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_102B_Fl2",
+        "base": [
+          43.4,
+          77.5,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_102B_Body",
+        "base": [
+          34.267,
+          77.5,
+          20.0
+        ],
+        "diameter": 6.0,
+        "height": 9.133,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_102B_Stem",
+        "base": [
+          38.833,
+          77.5,
+          23.0
+        ],
+        "diameter": 1.833,
+        "height": 3.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "XV_102B_Gear",
+        "corner": [
+          37.0,
+          75.667,
+          26.0
+        ],
+        "length": 3.667,
+        "width": 3.667,
+        "height": 2.5,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_102B_Shaft",
+        "base": [
+          38.833,
+          77.5,
+          27.25
+        ],
+        "diameter": 1.8,
+        "height": 3.833,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_102B_Wheel",
+        "base": [
+          38.833,
+          81.0,
+          27.25
+        ],
+        "diameter": 6.333,
+        "height": 1.8,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_XV102_F101_B",
+        "base": [
+          44.333,
+          77.5,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 4.0,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101B_Fl1",
+        "base": [
+          48.333,
+          77.5,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101B_Noz1",
+        "base": [
+          49.267,
+          77.5,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 8.233,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101B_Vessel",
+        "base": [
+          57.5,
+          77.5,
+          11.333
+        ],
+        "diameter": 8.467,
+        "height": 24.333,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101B_Closure",
+        "base": [
+          57.5,
+          77.5,
+          35.667
+        ],
+        "diameter": 9.667,
+        "height": 1.833,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101B_Noz2",
+        "base": [
+          57.5,
+          77.5,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 8.233,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101B_Fl2",
+        "base": [
+          65.733,
+          77.5,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101B_Skirt",
+        "base": [
+          57.5,
+          77.5,
+          6.667
+        ],
+        "diameter": 7.667,
+        "height": 4.667,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "F_101B_BasePl",
+        "base": [
+          57.5,
+          77.5,
+          6.667
+        ],
+        "diameter": 10.333,
+        "height": 1.8,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PDI_101B_Gauge",
+        "base": [
+          57.5,
+          72.333,
+          30.833
+        ],
+        "diameter": 1.833,
+        "height": 1.8,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_F101_E101_B",
+        "base": [
+          66.667,
+          77.5,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 6.667,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Vent_HD_Stack_B",
+        "base": [
+          70.0,
+          77.5,
+          20.0
+        ],
+        "diameter": 1.8,
+        "height": 40.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_106B_Body",
+        "base": [
+          70.0,
+          77.5,
+          25.333
+        ],
+        "diameter": 2.167,
+        "height": 3.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cone",
+      "params": {
+        "body_name": "Vent_HD_Cap_B",
+        "base": [
+          70.0,
+          77.5,
+          60.667
+        ],
+        "diameter": 2.333,
+        "top_diameter": 0.8,
+        "height": 1.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101B_Fl1",
+        "base": [
+          73.333,
+          77.5,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101B_Noz1",
+        "base": [
+          74.267,
+          77.5,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 2.4,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101B_Shell",
+        "base": [
+          76.667,
+          77.5,
+          20.0
+        ],
+        "diameter": 13.0,
+        "height": 36.667,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101B_EndL",
+        "base": [
+          76.0,
+          77.5,
+          20.0
+        ],
+        "diameter": 13.5,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101B_EndR",
+        "base": [
+          113.333,
+          77.5,
+          20.0
+        ],
+        "diameter": 13.5,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101B_Noz2",
+        "base": [
+          114.0,
+          77.5,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101B_Fl2",
+        "base": [
+          115.733,
+          77.5,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101B_DomeLeg1",
+        "base": [
+          87.5,
+          77.5,
+          25.833
+        ],
+        "diameter": 2.333,
+        "height": 3.667,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101B_DomeLeg2",
+        "base": [
+          102.5,
+          77.5,
+          25.833
+        ],
+        "diameter": 2.333,
+        "height": 3.667,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101B_Dome",
+        "base": [
+          84.167,
+          77.5,
+          32.0
+        ],
+        "diameter": 7.0,
+        "height": 21.667,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "E_101B_BurnerBox",
+        "corner": [
+          85.0,
+          84.0,
+          9.667
+        ],
+        "length": 18.333,
+        "width": 8.0,
+        "height": 13.667,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "E_101B_Chimney",
+        "base": [
+          94.167,
+          88.0,
+          23.333
+        ],
+        "diameter": 3.333,
+        "height": 40.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "E_101B_Saddle1",
+        "corner": [
+          82.5,
+          71.833,
+          6.667
+        ],
+        "length": 4.333,
+        "width": 11.333,
+        "height": 7.667,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "E_101B_Saddle2",
+        "corner": [
+          103.167,
+          71.833,
+          6.667
+        ],
+        "length": 4.333,
+        "width": 11.333,
+        "height": 7.667,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_E101_SSV_B",
+        "base": [
+          116.667,
+          77.5,
+          20.0
+        ],
+        "diameter": 3.652,
+        "height": 6.667,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "TT_102B_Head",
+        "base": [
+          120.0,
+          77.5,
+          21.826
+        ],
+        "diameter": 1.8,
+        "height": 4.333,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "SSV_101B_Fl1",
+        "base": [
+          123.333,
+          77.5,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "SSV_101B_Body",
+        "base": [
+          124.267,
+          77.5,
+          20.0
+        ],
+        "diameter": 6.5,
+        "height": 8.133,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "SSV_101B_Fl2",
+        "base": [
+          132.4,
+          77.5,
+          20.0
+        ],
+        "diameter": 7.0,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "SSV_101B_Actuator",
+        "corner": [
+          126.0,
+          75.167,
+          23.25
+        ],
+        "length": 4.667,
+        "width": 4.667,
+        "height": 5.333,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cone",
+      "params": {
+        "body_name": "Red_200_150_B",
+        "base": [
+          133.333,
+          77.5,
+          20.0
+        ],
+        "diameter": 3.652,
+        "top_diameter": 2.805,
+        "height": 3.333,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PCV_101B_Fl1",
+        "base": [
+          136.667,
+          77.5,
+          20.0
+        ],
+        "diameter": 5.917,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PCV_101B_Body",
+        "base": [
+          137.467,
+          77.5,
+          20.0
+        ],
+        "diameter": 5.333,
+        "height": 6.733,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PCV_101B_Fl2",
+        "base": [
+          144.2,
+          77.5,
+          20.0
+        ],
+        "diameter": 5.917,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PCV_101B_Neck",
+        "base": [
+          140.833,
+          77.5,
+          22.667
+        ],
+        "diameter": 1.833,
+        "height": 2.333,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PCV_101B_Dome",
+        "base": [
+          140.833,
+          77.5,
+          25.0
+        ],
+        "diameter": 5.667,
+        "height": 2.667,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "PCV_101B_Pilot",
+        "corner": [
+          139.167,
+          73.5,
+          23.667
+        ],
+        "length": 3.333,
+        "width": 2.333,
+        "height": 3.0,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Sup_Reg_B_Base",
+        "corner": [
+          138.167,
+          74.833,
+          6.667
+        ],
+        "length": 5.333,
+        "width": 5.333,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Sup_Reg_B_Post",
+        "base": [
+          140.833,
+          77.5,
+          7.083
+        ],
+        "diameter": 1.905,
+        "height": 9.75,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Sup_Reg_B_Saddle",
+        "corner": [
+          138.833,
+          75.26,
+          16.833
+        ],
+        "length": 4.0,
+        "width": 4.48,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cone",
+      "params": {
+        "body_name": "Exp_150_250_B",
+        "base": [
+          145.0,
+          77.5,
+          20.0
+        ],
+        "diameter": 2.805,
+        "top_diameter": 4.55,
+        "height": 5.0,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_Diff_XV103_B",
+        "base": [
+          150.0,
+          77.5,
+          20.0
+        ],
+        "diameter": 4.55,
+        "height": 9.167,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PSV_101B_Inlet",
+        "base": [
+          154.167,
+          77.5,
+          22.275
+        ],
+        "diameter": 1.8,
+        "height": 3.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PSV_101B_Body",
+        "base": [
+          154.167,
+          77.5,
+          25.275
+        ],
+        "diameter": 3.0,
+        "height": 6.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PSV_101B_OutH",
+        "base": [
+          154.167,
+          77.5,
+          26.608
+        ],
+        "diameter": 1.8,
+        "height": 3.667,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "body_name": "PSV_101B_Elb",
+        "center": [
+          157.833,
+          77.5,
+          26.608
+        ],
+        "diameter": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PSV_101B_Stack",
+        "base": [
+          157.833,
+          77.5,
+          26.608
+        ],
+        "diameter": 1.8,
+        "height": 33.392,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cone",
+      "params": {
+        "body_name": "PSV_101B_Cap",
+        "base": [
+          157.833,
+          77.5,
+          60.667
+        ],
+        "diameter": 3.0,
+        "top_diameter": 0.8,
+        "height": 1.167,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_103B_Fl1",
+        "base": [
+          159.167,
+          77.5,
+          20.0
+        ],
+        "diameter": 7.417,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_103B_Fl2",
+        "base": [
+          167.833,
+          77.5,
+          20.0
+        ],
+        "diameter": 7.417,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_103B_Body",
+        "base": [
+          159.967,
+          77.5,
+          20.0
+        ],
+        "diameter": 6.5,
+        "height": 7.867,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_103B_Stem",
+        "base": [
+          163.9,
+          77.5,
+          23.25
+        ],
+        "diameter": 1.833,
+        "height": 3.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "XV_103B_Gear",
+        "corner": [
+          162.067,
+          75.667,
+          26.25
+        ],
+        "length": 3.667,
+        "width": 3.667,
+        "height": 2.5,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_103B_Shaft",
+        "base": [
+          163.9,
+          77.5,
+          27.5
+        ],
+        "diameter": 1.8,
+        "height": 3.833,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_103B_Wheel",
+        "base": [
+          163.9,
+          81.0,
+          27.5
+        ],
+        "diameter": 6.333,
+        "height": 1.8,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_XV103_H102_B",
+        "base": [
+          168.633,
+          77.5,
+          20.0
+        ],
+        "diameter": 4.55,
+        "height": 5.533,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "H_102_Header",
+        "base": [
+          174.167,
+          30.833,
+          20.0
+        ],
+        "diameter": 4.55,
+        "height": 46.667,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "body_name": "H_102_Cap_A",
+        "center": [
+          174.167,
+          30.833,
+          20.0
+        ],
+        "diameter": 4.55,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "body_name": "H_102_Cap_B",
+        "center": [
+          174.167,
+          77.5,
+          20.0
+        ],
+        "diameter": 4.55,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Sup_H102_A_Base",
+        "corner": [
+          171.5,
+          34.833,
+          6.667
+        ],
+        "length": 5.333,
+        "width": 5.333,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Sup_H102_A_Post",
+        "base": [
+          174.167,
+          37.5,
+          7.083
+        ],
+        "diameter": 1.905,
+        "height": 10.142,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Sup_H102_A_Saddle",
+        "corner": [
+          172.167,
+          35.589,
+          17.225
+        ],
+        "length": 4.0,
+        "width": 3.822,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Sup_H102_B_Base",
+        "corner": [
+          171.5,
+          68.167,
+          6.667
+        ],
+        "length": 5.333,
+        "width": 5.333,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Sup_H102_B_Post",
+        "base": [
+          174.167,
+          70.833,
+          7.083
+        ],
+        "diameter": 1.905,
+        "height": 10.142,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "Sup_H102_B_Saddle",
+        "corner": [
+          172.167,
+          68.922,
+          17.225
+        ],
+        "length": 4.0,
+        "width": 3.822,
+        "height": 1.8,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_H102_XV104",
+        "base": [
+          174.167,
+          54.167,
+          20.0
+        ],
+        "diameter": 4.55,
+        "height": 3.333,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_104_Fl1",
+        "base": [
+          177.5,
+          54.167,
+          20.0
+        ],
+        "diameter": 7.417,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_104_Fl2",
+        "base": [
+          186.167,
+          54.167,
+          20.0
+        ],
+        "diameter": 7.417,
+        "height": 1.8,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_104_Body",
+        "base": [
+          178.3,
+          54.167,
+          20.0
+        ],
+        "diameter": 6.5,
+        "height": 7.867,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_104_Stem",
+        "base": [
+          182.233,
+          54.167,
+          23.25
+        ],
+        "diameter": 1.833,
+        "height": 3.0,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "body_name": "XV_104_Gear",
+        "corner": [
+          180.4,
+          52.333,
+          26.25
+        ],
+        "length": 3.667,
+        "width": 3.667,
+        "height": 2.5,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_104_Shaft",
+        "base": [
+          182.233,
+          50.333,
+          27.5
+        ],
+        "diameter": 1.8,
+        "height": 3.833,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "XV_104_Wheel",
+        "base": [
+          182.233,
+          50.0,
+          27.5
+        ],
+        "diameter": 6.333,
+        "height": 1.8,
+        "axis": "Y",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_XV104_Out",
+        "base": [
+          186.967,
+          54.167,
+          20.0
+        ],
+        "diameter": 4.55,
+        "height": 4.7,
+        "axis": "X",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PT_102_Stem",
+        "base": [
+          189.167,
+          54.167,
+          22.275
+        ],
+        "diameter": 1.8,
+        "height": 3.667,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "PT_102_Head",
+        "base": [
+          189.167,
+          54.167,
+          25.942
+        ],
+        "diameter": 1.8,
+        "height": 2.167,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "body_name": "Elbow_Out_Top",
+        "center": [
+          191.667,
+          54.167,
+          20.0
+        ],
+        "diameter": 4.55,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "Pipe_Out_Drop_Top",
+        "base": [
+          191.667,
+          54.167,
+          16.667
+        ],
+        "diameter": 4.55,
+        "height": 3.333,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "IJ_102_Body",
+        "base": [
+          191.667,
+          54.167,
+          3.333
+        ],
+        "diameter": 6.083,
+        "height": 13.333,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "body_name": "IJ_102_Ring",
+        "base": [
+          191.667,
+          54.167,
+          9.333
+        ],
+        "diameter": 6.417,
+        "height": 1.8,
+        "axis": "Z",
+        "operation": "new"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "Fundament_Beton"
+        ],
+        "color": "#b5b8bc",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.9,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "Pipe_In_Riser_Top",
+          "Elbow_In_Top",
+          "Pipe_In_Horiz",
+          "Pipe_XV101_H101",
+          "H_101_Header",
+          "H_101_Cap_A",
+          "H_101_Cap_B",
+          "Pipe_H101_XV102_A",
+          "Pipe_XV102_F101_A",
+          "Pipe_F101_E101_A",
+          "E_101A_Noz1",
+          "E_101A_Noz2",
+          "Pipe_E101_SSV_A",
+          "Red_200_150_A",
+          "Pipe_H101_XV102_B",
+          "Pipe_XV102_F101_B",
+          "Pipe_F101_E101_B",
+          "E_101B_Noz1",
+          "E_101B_Noz2",
+          "Pipe_E101_SSV_B",
+          "Red_200_150_B"
+        ],
+        "color": "#e2b714",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.25,
+          "roughness": 0.42,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "Exp_150_250_A",
+          "Pipe_Diff_XV103_A",
+          "PSV_101A_Inlet",
+          "Pipe_XV103_H102_A",
+          "Exp_150_250_B",
+          "Pipe_Diff_XV103_B",
+          "PSV_101B_Inlet",
+          "Pipe_XV103_H102_B",
+          "H_102_Header",
+          "H_102_Cap_A",
+          "H_102_Cap_B",
+          "Pipe_H102_XV104",
+          "Pipe_XV104_Out",
+          "Elbow_Out_Top",
+          "Pipe_Out_Drop_Top"
+        ],
+        "color": "#f0c829",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.25,
+          "roughness": 0.42,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "Vent_HD_Stack_A",
+          "Vent_HD_Cap_A",
+          "PSV_101A_OutH",
+          "PSV_101A_Elb",
+          "PSV_101A_Stack",
+          "PSV_101A_Cap",
+          "Vent_HD_Stack_B",
+          "Vent_HD_Cap_B",
+          "PSV_101B_OutH",
+          "PSV_101B_Elb",
+          "PSV_101B_Stack",
+          "PSV_101B_Cap"
+        ],
+        "color": "#6b7280",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.65,
+          "roughness": 0.38,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "XV_101_Fl1",
+          "XV_101_Fl2",
+          "XV_102A_Fl1",
+          "XV_102A_Fl2",
+          "F_101A_Fl1",
+          "F_101A_Closure",
+          "F_101A_Fl2",
+          "E_101A_Fl1",
+          "E_101A_Fl2",
+          "SSV_101A_Fl1",
+          "SSV_101A_Fl2",
+          "PCV_101A_Fl1",
+          "PCV_101A_Fl2",
+          "XV_103A_Fl1",
+          "XV_103A_Fl2",
+          "XV_102B_Fl1",
+          "XV_102B_Fl2",
+          "F_101B_Fl1",
+          "F_101B_Closure",
+          "F_101B_Fl2",
+          "E_101B_Fl1",
+          "E_101B_Fl2",
+          "SSV_101B_Fl1",
+          "SSV_101B_Fl2",
+          "PCV_101B_Fl1",
+          "PCV_101B_Fl2",
+          "XV_103B_Fl1",
+          "XV_103B_Fl2",
+          "XV_104_Fl1",
+          "XV_104_Fl2"
+        ],
+        "color": "#374151",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.75,
+          "roughness": 0.4,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "XV_101_Body",
+          "XV_101_Stem",
+          "XV_101_Gear",
+          "XV_102A_Body",
+          "XV_102A_Stem",
+          "XV_102A_Gear",
+          "XV_106A_Body",
+          "XV_103A_Body",
+          "XV_103A_Stem",
+          "XV_103A_Gear",
+          "XV_102B_Body",
+          "XV_102B_Stem",
+          "XV_102B_Gear",
+          "XV_106B_Body",
+          "XV_103B_Body",
+          "XV_103B_Stem",
+          "XV_103B_Gear",
+          "XV_104_Body",
+          "XV_104_Stem",
+          "XV_104_Gear"
+        ],
+        "color": "#1f4e79",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.35,
+          "roughness": 0.38,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "XV_101_Wheel",
+          "XV_102A_Wheel",
+          "XV_103A_Wheel",
+          "XV_102B_Wheel",
+          "XV_103B_Wheel",
+          "XV_104_Wheel"
+        ],
+        "color": "#111827",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.2,
+          "roughness": 0.5,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "F_101A_Noz1",
+          "F_101A_Vessel",
+          "F_101A_Noz2",
+          "F_101B_Noz1",
+          "F_101B_Vessel",
+          "F_101B_Noz2"
+        ],
+        "color": "#0f5c8a",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.3,
+          "roughness": 0.35,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "E_101A_Shell",
+          "E_101A_Dome",
+          "E_101B_Shell",
+          "E_101B_Dome"
+        ],
+        "color": "#d1d5db",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.8,
+          "roughness": 0.28,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "E_101A_EndL",
+          "E_101A_EndR",
+          "E_101A_DomeLeg1",
+          "E_101A_DomeLeg2",
+          "E_101A_BurnerBox",
+          "E_101B_EndL",
+          "E_101B_EndR",
+          "E_101B_DomeLeg1",
+          "E_101B_DomeLeg2",
+          "E_101B_BurnerBox"
+        ],
+        "color": "#334155",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.45,
+          "roughness": 0.45,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "SSV_101A_Body",
+          "SSV_101A_Actuator",
+          "SSV_101B_Body",
+          "SSV_101B_Actuator"
+        ],
+        "color": "#b91c1c",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.25,
+          "roughness": 0.38,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "PCV_101A_Body",
+          "PCV_101A_Neck",
+          "PCV_101A_Dome",
+          "PCV_101B_Body",
+          "PCV_101B_Neck",
+          "PCV_101B_Dome"
+        ],
+        "color": "#1d4ed8",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.3,
+          "roughness": 0.36,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "PSV_101A_Body",
+          "PSV_101B_Body"
+        ],
+        "color": "#d97706",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.35,
+          "roughness": 0.38,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "IJ_101_Body",
+          "IJ_102_Body"
+        ],
+        "color": "#1e3a5f",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.15,
+          "roughness": 0.55,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "IJ_101_Ring",
+          "IJ_102_Ring"
+        ],
+        "color": "#dc2626",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.1,
+          "roughness": 0.45,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "Fundament_Kante_S",
+          "Fundament_Kante_N",
+          "Schaltschrank_Sockel",
+          "Schaltschrank_Dach",
+          "XV_101_Shaft",
+          "Sup_In_Base",
+          "Sup_In_Post",
+          "Sup_In_Saddle",
+          "Sup_H101_A_Base",
+          "Sup_H101_A_Post",
+          "Sup_H101_A_Saddle",
+          "Sup_H101_B_Base",
+          "Sup_H101_B_Post",
+          "Sup_H101_B_Saddle",
+          "XV_102A_Shaft",
+          "F_101A_Skirt",
+          "F_101A_BasePl",
+          "E_101A_Chimney",
+          "E_101A_Saddle1",
+          "E_101A_Saddle2",
+          "Sup_Reg_A_Base",
+          "Sup_Reg_A_Post",
+          "Sup_Reg_A_Saddle",
+          "XV_103A_Shaft",
+          "XV_102B_Shaft",
+          "F_101B_Skirt",
+          "F_101B_BasePl",
+          "E_101B_Chimney",
+          "E_101B_Saddle1",
+          "E_101B_Saddle2",
+          "Sup_Reg_B_Base",
+          "Sup_Reg_B_Post",
+          "Sup_Reg_B_Saddle",
+          "XV_103B_Shaft",
+          "Sup_H102_A_Base",
+          "Sup_H102_A_Post",
+          "Sup_H102_A_Saddle",
+          "Sup_H102_B_Base",
+          "Sup_H102_B_Post",
+          "Sup_H102_B_Saddle",
+          "XV_104_Shaft"
+        ],
+        "color": "#4b5563",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.65,
+          "roughness": 0.45,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "Schaltschrank_ATEX"
+        ],
+        "color": "#cbd5e1",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.7,
+          "roughness": 0.3,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "PT_101_Stem",
+          "PT_101_Head",
+          "PDI_101A_Gauge",
+          "TT_102A_Head",
+          "PCV_101A_Pilot",
+          "PDI_101B_Gauge",
+          "TT_102B_Head",
+          "PCV_101B_Pilot",
+          "PT_102_Stem",
+          "PT_102_Head"
+        ],
+        "color": "#0284c7",
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.3,
+          "roughness": 0.35,
+          "dielectric_ior": 1.5
+        }
+      }
+    }
+  ]
+}
