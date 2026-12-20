@@ -271,6 +271,77 @@
     .deliv-title { font-weight: 700; font-size: 0.96rem; }
     .deliv-tool { font-size: 0.8rem; color: var(--muted); }
 
+    /* 3D Interactive Digital Twin */
+    .twin-layout {
+      display: grid; grid-template-columns: 1.55fr 0.85fr; gap: 1.35rem; align-items: stretch;
+    }
+    @media (max-width: 1020px) { .twin-layout { grid-template-columns: 1fr; } }
+    .twin-stage {
+      position: relative; border-radius: var(--radius); overflow: hidden;
+      border: 1px solid var(--border); background: radial-gradient(circle at 50% 35%, #17253d 0%, #090f1d 100%);
+      min-height: 540px; display: flex; flex-direction: column;
+    }
+    #twinCanvasWrap { width: 100%; height: 540px; position: relative; cursor: grab; }
+    #twinCanvasWrap:active { cursor: grabbing; }
+    .twin-overlay-top {
+      position: absolute; top: 12px; left: 12px; right: 12px; z-index: 5;
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 0.6rem; pointer-events: none; flex-wrap: wrap;
+    }
+    .twin-cam-bar { display: flex; gap: 0.35rem; flex-wrap: wrap; pointer-events: auto; }
+    .twin-cam-btn {
+      background: rgba(11, 17, 32, 0.82); color: #cbd5e1; border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 0.32rem 0.65rem; border-radius: 7px; font-size: 0.74rem; font-weight: 600; cursor: pointer;
+      backdrop-filter: blur(6px); transition: all 0.15s;
+    }
+    .twin-cam-btn:hover, .twin-cam-btn.active { background: rgba(56, 189, 248, 0.24); color: #fff; border-color: var(--blue); }
+    .twin-alert {
+      display: none; pointer-events: none;
+      background: rgba(220, 38, 38, 0.92); color: #fff; padding: 0.35rem 0.75rem;
+      border-radius: 8px; font-size: 0.78rem; font-weight: 700; border: 1px solid #fca5a5;
+      box-shadow: 0 0 18px rgba(239, 68, 68, 0.55); animation: pulseWarn 1.2s infinite;
+    }
+    .twin-alert.show { display: inline-flex; align-items: center; gap: 0.4rem; }
+    @keyframes pulseWarn { 0%,100% { opacity: 1; } 50% { opacity: 0.72; } }
+    .twin-legend {
+      position: absolute; bottom: 12px; left: 12px; right: 12px; z-index: 5;
+      display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap;
+      background: rgba(11, 17, 32, 0.82); border: 1px solid rgba(38, 53, 77, 0.85);
+      border-radius: 10px; padding: 0.48rem 0.85rem; font-size: 0.74rem; color: #cbd5e1;
+      backdrop-filter: blur(6px); pointer-events: none;
+    }
+    .legend-dots { display: flex; gap: 0.85rem; flex-wrap: wrap; align-items: center; }
+    .ldot { display: inline-flex; align-items: center; gap: 0.35rem; }
+    .ldot i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+
+    .twin-panel {
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 1.25rem 1.3rem; display: flex; flex-direction: column; gap: 1rem;
+    }
+    .twin-panel h3 { font-size: 1.02rem; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
+    .slider-group { display: flex; flex-direction: column; gap: 0.3rem; }
+    .slider-head { display: flex; justify-content: space-between; font-size: 0.82rem; }
+    .slider-head strong { font-family: 'JetBrains Mono', monospace; color: var(--blue); }
+    .slider-group input[type="range"] {
+      width: 100%; accent-color: var(--accent); cursor: pointer; height: 6px;
+    }
+    .seg-btns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.4rem; }
+    .seg-btns.two { grid-template-columns: repeat(2, 1fr); }
+    .seg-btn {
+      padding: 0.42rem 0.5rem; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--bg-alt); color: var(--muted); font-size: 0.78rem; font-weight: 600; cursor: pointer;
+    }
+    .seg-btn.active { background: var(--blue-soft); color: var(--blue); border-color: var(--blue); }
+    .seg-btn.active-warn { background: rgba(239, 68, 68, 0.2); color: #fca5a5; border-color: #ef4444; }
+    .hud-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.55rem;
+      margin-top: auto; padding-top: 0.5rem; border-top: 1px solid var(--border);
+    }
+    .hud-box {
+      background: var(--bg-alt); border: 1px solid var(--border); border-radius: 9px; padding: 0.55rem 0.7rem;
+    }
+    .hud-box .hk { font-size: 0.69rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .hud-box .hv { font-family: 'JetBrains Mono', monospace; font-size: 0.98rem; font-weight: 700; margin-top: 0.1rem; }
+
     /* Lightbox */
     .lightbox {
       position: fixed; inset: 0; z-index: 100; display: none;
@@ -313,6 +384,7 @@
         E2E AI-Engineering Test · GDRA Rinchnach
       </div>
       <div class="nav-links">
+        <a href="#digital-twin" style="color:var(--accent);font-weight:700">3D-Strömung</a>
         <a href="#galerie">Visualisierungen</a>
         <a href="#auslegung">Auslegung</a>
         <a href="#komponenten">Geräteliste</a>
@@ -342,8 +414,9 @@
             Rohrisometrie, Excel-Geräteliste und 1:60-OrcaSlicer-Druckprojekt bis zum fotorealistischen Marketing-Render.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#galerie">Visualisierungen ansehen</a>
-            <a class="btn" href="#benchmark">Benchmark-Metrik (93/100)</a>
+            <a class="btn btn-primary" href="#digital-twin">▶ Interaktive 3D-Anlage starten</a>
+            <a class="btn" href="#galerie">Visualisierungen</a>
+            <a class="btn" href="#benchmark">Benchmark (93/100)</a>
             <a class="btn" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/10_report/report.md" target="_blank" rel="noopener">Abschlussbericht ↗</a>
           </div>
         </div>
@@ -391,6 +464,104 @@
       </div>
     </div>
   </header>
+
+  <!-- Interactive 3D Animated Plant & Flow Simulator -->
+  <section id="digital-twin">
+    <div class="container">
+      <div class="section-eyebrow">Interaktiver 3D-Digital-Twin (WebGL / Three.js)</div>
+      <h2 class="section-title">Animierte 3D-Anlage mit Live-Strömungssimulation</h2>
+      <p class="section-desc">
+        Drehen, zoomen und steuern Sie die GDRA Rinchnach (1:1-Geometrie, 12,0 × 6,5 m Fundament, Centerline +800 mm) direkt im Browser.
+        Variieren Sie Massenstrom, Eingangsdruck, Temperatur, aktive Schiene oder schalten Sie die Gasvorwärmung ab, um den Joule-Thomson-Effekt live in der Strömung zu sehen.
+      </p>
+
+      <div class="twin-layout">
+        <div class="twin-stage">
+          <div class="twin-overlay-top">
+            <div class="twin-cam-bar">
+              <button class="twin-cam-btn active" data-cam="iso">Isometrie</button>
+              <button class="twin-cam-btn" data-cam="top">Draufsicht</button>
+              <button class="twin-cam-btn" data-cam="front">Front (CL +800)</button>
+              <button class="twin-cam-btn" data-cam="closeup">Regelstrecke</button>
+              <button class="twin-cam-btn" id="btnGlassMode">Glasrohre: AN</button>
+            </div>
+            <div class="twin-alert" id="frostAlert">❄ FROST- / HYDRATWARNUNG (T₂ &lt; 0 °C)</div>
+          </div>
+
+          <div id="twinCanvasWrap">
+            <div id="twinFallback" style="display:none;padding:2rem;text-align:center;color:var(--muted)">
+              WebGL / Three.js konnte nicht geladen werden. Bitte prüfen Sie Internetverbindung oder WebGL-Unterstützung.
+            </div>
+          </div>
+
+          <div class="twin-legend">
+            <div class="legend-dots">
+              <span class="ldot"><i style="background:#38bdf8"></i>HD kalt (0–15 °C)</span>
+              <span class="ldot"><i style="background:#fb923c"></i>Vorgewärmt (~20 °C)</span>
+              <span class="ldot"><i style="background:#22c55e"></i>MD geregelt (≥ 5 °C)</span>
+              <span class="ldot"><i style="background:#a5f3fc;box-shadow:0 0 6px #60a5fa"></i>Joule-Thomson Frost (&lt; 0 °C)</span>
+            </div>
+            <span>Maus: Drehen · Scroll: Zoom · Rechtsklick: Verschieben</span>
+          </div>
+        </div>
+
+        <aside class="twin-panel">
+          <h3>
+            Prozesssteuerung (Live)
+            <span class="cat-pill" id="twinRegimeBadge">Fall A · Winter</span>
+          </h3>
+
+          <div class="seg-btns" style="grid-template-columns:repeat(4,1fr)">
+            <button class="seg-btn active" data-preset="A">Fall A</button>
+            <button class="seg-btn" data-preset="B">Fall B</button>
+            <button class="seg-btn" data-preset="C">Fall C</button>
+            <button class="seg-btn" data-preset="N">Nominal</button>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-head"><span>Massenstrom ṁ</span><strong id="valFlow">15,0 kg/s</strong></div>
+            <input type="range" id="slFlow" min="2" max="18" step="0.5" value="15" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-head"><span>Eingangsdruck p₁</span><strong id="valP1">60 bar(ü)</strong></div>
+            <input type="range" id="slP1" min="40" max="60" step="1" value="60" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-head"><span>Eingangstemperatur T₁</span><strong id="valT1">0 °C</strong></div>
+            <input type="range" id="slT1" min="0" max="15" step="1" value="0" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-head"><span>Aktive Schiene (2 × 100 %)</span><strong id="valRail">Schiene A</strong></div>
+            <div class="seg-btns">
+              <button class="seg-btn active" data-rail="A">Schiene A</button>
+              <button class="seg-btn" data-rail="B">Schiene B</button>
+              <button class="seg-btn" data-rail="AB">A + B (50/50)</button>
+            </div>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-head"><span>Gasvorwärmung E-101</span><strong id="valHeatMode">Automatik (T₂ ≥ 5 °C)</strong></div>
+            <div class="seg-btns two">
+              <button class="seg-btn active" data-heat="on">Vorwärmung AN</button>
+              <button class="seg-btn" data-heat="off">AUS (JT-Störfall)</button>
+            </div>
+          </div>
+
+          <div class="hud-grid">
+            <div class="hud-box"><div class="hk">Normvolumenstrom</div><div class="hv" id="hudVn">68.914 Nm³/h</div></div>
+            <div class="hud-box"><div class="hk">Geschw. v_HD / v_MD</div><div class="hv" id="hudVel">8,0 / 10,9 m/s</div></div>
+            <div class="hud-box"><div class="hk">Vorwärmtemp. T_pre</div><div class="hv" id="hudTpre" style="color:#fbbf24">20,5 °C</div></div>
+            <div class="hud-box"><div class="hk">Ausgangstemp. T₂</div><div class="hv" id="hudT2" style="color:#4ade80">+5,0 °C</div></div>
+            <div class="hud-box"><div class="hk">Heizleistung Q̇_net</div><div class="hv" id="hudQ" style="color:#fb923c">836 kW</div></div>
+            <div class="hud-box"><div class="hk">Regler-Auslastung</div><div class="hv" id="hudKg">23,1 %</div></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
 
   <!-- Visual Gallery -->
   <section id="galerie">
@@ -954,6 +1125,613 @@
     });
     searchInput.addEventListener('input', renderTable);
     renderTable();
+  </script>
+
+  <!-- Three.js Interactive 3D Animated GDRA Plant -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+    const wrap = document.getElementById('twinCanvasWrap');
+    let renderer, scene, camera, controls;
+    try {
+      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setSize(wrap.clientWidth, wrap.clientHeight);
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.12;
+      wrap.appendChild(renderer.domElement);
+    } catch (err) {
+      document.getElementById('twinFallback').style.display = 'block';
+      throw err;
+    }
+
+    scene = new THREE.Scene();
+    scene.fog = new THREE.FogExp2(0x0b1222, 0.018);
+
+    camera = new THREE.PerspectiveCamera(40, wrap.clientWidth / wrap.clientHeight, 0.1, 120);
+    camera.position.set(11.2, 7.2, 10.6);
+
+    controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.07;
+    controls.target.set(0, 0.9, 0);
+    controls.maxPolarAngle = Math.PI * 0.485;
+    controls.minDistance = 2.5;
+    controls.maxDistance = 30;
+
+    // Lighting
+    scene.add(new THREE.HemisphereLight(0xdbeafe, 0x1e293b, 0.95));
+    const dirLight = new THREE.DirectionalLight(0xfff7ed, 1.85);
+    dirLight.position.set(10, 16, 11);
+    dirLight.castShadow = true;
+    dirLight.shadow.mapSize.set(2048, 2048);
+    dirLight.shadow.camera.near = 2;
+    dirLight.shadow.camera.far = 45;
+    dirLight.shadow.camera.left = -10;
+    dirLight.shadow.camera.right = 10;
+    dirLight.shadow.camera.top = 10;
+    dirLight.shadow.camera.bottom = -10;
+    scene.add(dirLight);
+    const rimLight = new THREE.DirectionalLight(0x38bdf8, 0.55);
+    rimLight.position.set(-10, 8, -8);
+    scene.add(rimLight);
+
+    // Coordinate conversion from CAD (mm, X=0..12000, Y=0..6500, Z_up) -> Three.js (meters, Y_up, centered)
+    // CAD X -> Three X (x/1000 - 6.0)
+    // CAD Z -> Three Y (z/1000)
+    // CAD Y -> Three Z (-(y/1000 - 3.25))  (so Rail A Y=1.85 is foreground +Z=+1.40, Rail B Y=4.65 is background -Z=-1.40)
+    const cx = x => x / 1000 - 6.0;
+    const cy = z => z / 1000;
+    const cz = y => -(y / 1000 - 3.25);
+
+    const CL = 0.80;
+    const ZA = cz(1850); // +1.40 (foreground, Schiene A)
+    const ZB = cz(4650); // -1.40 (background, Schiene B)
+    const ZM = cz(3250); // 0.00 (center)
+
+    // Materials
+    const matConcrete = new THREE.MeshStandardMaterial({ color: 0x8b95a5, roughness: 0.92, metalness: 0.02 });
+    const matGravel   = new THREE.MeshStandardMaterial({ color: 0x1a2436, roughness: 0.96, metalness: 0.0 });
+    const matPipeHD   = new THREE.MeshStandardMaterial({ color: 0xeab308, roughness: 0.35, metalness: 0.35, transparent: true, opacity: 0.36 });
+    const matPipeMD   = new THREE.MeshStandardMaterial({ color: 0xfacc15, roughness: 0.35, metalness: 0.35, transparent: true, opacity: 0.36 });
+    const matPipeVent = new THREE.MeshStandardMaterial({ color: 0x94a3b8, roughness: 0.4, metalness: 0.72 });
+    const matFlange   = new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.45, metalness: 0.75 });
+    const matValve    = new THREE.MeshStandardMaterial({ color: 0x1d4e89, roughness: 0.38, metalness: 0.45 });
+    const matWheel    = new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.5, metalness: 0.3 });
+    const matFilter   = new THREE.MeshStandardMaterial({ color: 0x0369a1, roughness: 0.34, metalness: 0.4, transparent: true, opacity: 0.62 });
+    const matCartr    = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, roughness: 0.7, metalness: 0.1 });
+    const matPreShell = new THREE.MeshStandardMaterial({ color: 0xcbd5e1, roughness: 0.25, metalness: 0.82, transparent: true, opacity: 0.58 });
+    const matBurnerA  = new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.45, metalness: 0.55, emissive: 0x9a3412, emissiveIntensity: 0.45 });
+    const matBurnerB  = new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.45, metalness: 0.55, emissive: 0x9a3412, emissiveIntensity: 0.0 });
+    const matCoil     = new THREE.MeshStandardMaterial({ color: 0xf97316, roughness: 0.35, metalness: 0.6, emissive: 0xc2410c, emissiveIntensity: 0.35 });
+    const matSSV      = new THREE.MeshStandardMaterial({ color: 0xdc2626, roughness: 0.36, metalness: 0.35 });
+    const matPCV      = new THREE.MeshStandardMaterial({ color: 0x2563eb, roughness: 0.35, metalness: 0.4 });
+    const matPSV      = new THREE.MeshStandardMaterial({ color: 0xd97706, roughness: 0.38, metalness: 0.45 });
+    const matKKS      = new THREE.MeshStandardMaterial({ color: 0x1e3a5f, roughness: 0.5, metalness: 0.25 });
+    const matKKSRing  = new THREE.MeshStandardMaterial({ color: 0xef4444, roughness: 0.4, metalness: 0.15 });
+    const matSteel    = new THREE.MeshStandardMaterial({ color: 0x64748b, roughness: 0.48, metalness: 0.7 });
+    const matCabinet  = new THREE.MeshStandardMaterial({ color: 0xdbe4ee, roughness: 0.28, metalness: 0.78 });
+    const matFrost    = new THREE.MeshStandardMaterial({ color: 0x7dd3fc, roughness: 0.25, metalness: 0.1, emissive: 0x38bdf8, emissiveIntensity: 0.65, transparent: true, opacity: 0.0 });
+
+    const glassMaterials = [matPipeHD, matPipeMD, matFilter, matPreShell];
+
+    // Helpers
+    function addBox(w, h, d, x, y, z, mat) {
+      const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
+      m.position.set(x, y, z);
+      m.castShadow = true; m.receiveShadow = true;
+      scene.add(m);
+      return m;
+    }
+    function addCylX(rTop, rBot, len, xStart, y, z, mat) {
+      const m = new THREE.Mesh(new THREE.CylinderGeometry(rTop, rBot, len, 22), mat);
+      m.rotation.z = -Math.PI / 2;
+      m.position.set(xStart + len / 2, y, z);
+      m.castShadow = true; m.receiveShadow = true;
+      scene.add(m);
+      return m;
+    }
+    function addCylY(rTop, rBot, len, x, yBot, z, mat) {
+      const m = new THREE.Mesh(new THREE.CylinderGeometry(rTop, rBot, len, 22), mat);
+      m.position.set(x, yBot + len / 2, z);
+      m.castShadow = true; m.receiveShadow = true;
+      scene.add(m);
+      return m;
+    }
+    function addCylZ(r, len, x, y, zCenter, mat) {
+      const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, len, 22), mat);
+      m.rotation.x = Math.PI / 2;
+      m.position.set(x, y, zCenter);
+      m.castShadow = true; m.receiveShadow = true;
+      scene.add(m);
+      return m;
+    }
+    function addSphere(r, x, y, z, mat) {
+      const m = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 16), mat);
+      m.position.set(x, y, z);
+      scene.add(m);
+      return m;
+    }
+    function addSupport(x, z, pipeR) {
+      const h = CL - pipeR;
+      addBox(0.32, 0.025, 0.32, x, 0.0125, z, matSteel);
+      addCylY(0.055, 0.055, h - 0.04, x, 0.025, z, matSteel);
+      addBox(0.22, 0.03, pipeR * 1.6, x, h - 0.015, z, matSteel);
+    }
+
+    const valveWheels = {};
+    function addBallValve(tag, x1, len, z, flR, bodyR, wheelSign) {
+      const x = cx(x1);
+      const L = len / 1000;
+      addCylX(flR, flR, 0.055, x, CL, z, matFlange);
+      addCylX(flR, flR, 0.055, x + L - 0.055, CL, z, matFlange);
+      addCylX(bodyR, bodyR, L - 0.11, x + 0.055, CL, z, matValve);
+      const xm = x + L / 2;
+      addCylY(0.05, 0.05, 0.18, xm, CL + bodyR, z, matValve);
+      addBox(0.22, 0.15, 0.22, xm, CL + bodyR + 0.25, z, matValve);
+      const wheelGroup = new THREE.Group();
+      wheelGroup.position.set(xm, CL + bodyR + 0.26, z + wheelSign * 0.24);
+      const rim = new THREE.Mesh(new THREE.TorusGeometry(0.18, 0.022, 10, 24), matWheel);
+      const sp1 = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.36, 8), matSteel);
+      const sp2 = sp1.clone(); sp2.rotation.z = Math.PI / 2;
+      wheelGroup.add(rim, sp1, sp2);
+      scene.add(wheelGroup);
+      valveWheels[tag] = wheelGroup;
+      addCylZ(0.02, 0.24, xm, CL + bodyR + 0.26, z + wheelSign * 0.12, matSteel);
+    }
+
+    // Ground, Grid & Concrete Foundation (12.0 x 6.5 x 0.4 m)
+    const ground = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), matGravel);
+    ground.rotation.x = -Math.PI / 2;
+    ground.position.y = -0.39;
+    ground.receiveShadow = true;
+    scene.add(ground);
+    const grid = new THREE.GridHelper(32, 32, 0x26354d, 0x162033);
+    grid.position.y = -0.38;
+    scene.add(grid);
+
+    addBox(12.0, 0.40, 6.5, 0, -0.20, 0, matConcrete);
+    // ATEX Cabinet (Nordrand -> negative Z)
+    addBox(1.25, 0.15, 0.52, cx(6000), 0.075, cz(5940), matSteel);
+    addBox(1.20, 1.65, 0.48, cx(6000), 0.975, cz(5940), matCabinet);
+    addBox(1.30, 0.05, 0.62, cx(6000), 1.825, cz(5940), matSteel);
+
+    // Inlet Underground + KKS IJ-101 + XV-101 + Header H-101
+    const r200 = 0.11, r250 = 0.136, r150 = 0.084;
+    addCylX(r200, r200, 1.6, cx(-1000), -1.2, ZM, matPipeHD);
+    addSphere(r200, cx(600), -1.2, ZM, matPipeHD);
+    addCylY(r200, r200, 2.0, cx(600), -1.2, ZM, matPipeHD);
+    addCylY(0.155, 0.155, 0.80, cx(600), -0.20, ZM, matKKS);
+    addCylY(0.168, 0.168, 0.08, cx(600), 0.16, ZM, matKKSRing);
+    addSphere(r200, cx(600), CL, ZM, matPipeHD);
+    addCylX(r200, r200, 0.20, cx(600), CL, ZM, matPipeHD);
+    addBallValve('XV-101', 800, 660, ZM, 0.21, 0.18, 1);
+    addCylX(r200, r200, 0.19, cx(1460), CL, ZM, matPipeHD);
+    addSupport(cx(1550), ZM, r200);
+
+    // Header H-101
+    addCylZ(r200, 2.80, cx(1650), CL, ZM, matPipeHD);
+    addSphere(r200, cx(1650), CL, ZA, matPipeHD);
+    addSphere(r200, cx(1650), CL, ZB, matPipeHD);
+    addSupport(cx(1650), ZA - 0.35, r200);
+    addSupport(cx(1650), ZB + 0.35, r200);
+
+    // Two Parallel 100% Rails (A foreground, B background)
+    const frostShells = [];
+    [['A', ZA, 1, matBurnerA], ['B', ZB, -1, matBurnerB]].forEach(([suf, z, wSign, mBurn]) => {
+      addCylX(r200, r200, 0.35, cx(1650), CL, z, matPipeHD);
+      addBallValve(`XV-102${suf}`, 2000, 660, z, 0.21, 0.18, wSign);
+      addCylX(r200, r200, 0.24, cx(2660), CL, z, matPipeHD);
+
+      // Filter F-101 (X=2900..4000)
+      addCylX(0.21, 0.21, 0.055, cx(2900), CL, z, matFlange);
+      addCylX(r200, r200, 1.0, cx(2950), CL, z, matPipeHD);
+      addCylX(0.21, 0.21, 0.055, cx(3945), CL, z, matFlange);
+      addCylY(0.254, 0.254, 1.46, cx(3450), 0.28, z, matFilter);
+      addCylY(0.14, 0.14, 0.92, cx(3450), 0.55, z, matCartr); // internal cartridge
+      addCylY(0.29, 0.29, 0.11, cx(3450), 1.74, z, matFlange);
+      addCylY(0.23, 0.23, 0.28, cx(3450), 0.0, z, matSteel);
+
+      // Pipe + HD Vent Stack
+      addCylX(r200, r200, 0.40, cx(4000), CL, z, matPipeHD);
+      addCylY(0.032, 0.032, 2.40, cx(4200), CL, z, matPipeVent);
+      addCylY(0.01, 0.08, 0.07, cx(4200), 3.22, z, matPipeVent);
+
+      // Preheater E-101 (X=4400..7000)
+      addCylX(0.21, 0.21, 0.055, cx(4400), CL, z, matFlange);
+      addCylX(r200, r200, 2.50, cx(4450), CL, z, matCoil);
+      addCylX(0.39, 0.39, 2.20, cx(4600), CL, z, matPreShell);
+      addCylX(0.41, 0.41, 0.04, cx(4560), CL, z, matFlange);
+      addCylX(0.41, 0.41, 0.04, cx(6800), CL, z, matFlange);
+      addCylX(0.21, 0.21, 0.055, cx(6945), CL, z, matFlange);
+      // Expansion drum + Burner + Chimney + Saddles
+      addCylX(0.21, 0.21, 1.30, cx(5050), CL + 0.72, z, matPreShell);
+      addCylY(0.065, 0.065, 0.25, cx(5250), CL + 0.36, z, matSteel);
+      addCylY(0.065, 0.065, 0.25, cx(6150), CL + 0.36, z, matSteel);
+      addBox(1.10, 0.82, 0.48, cx(5650), 0.59, z + wSign * 0.63, mBurn);
+      addCylY(0.10, 0.10, 2.40, cx(5650), 1.0, z + wSign * 0.63, matSteel);
+      addBox(0.26, 0.46, 0.68, cx(5080), 0.23, z, matSteel);
+      addBox(0.26, 0.46, 0.68, cx(6320), 0.23, z, matSteel);
+
+      // Pipe -> SSV-101 (HON 711, red)
+      addCylX(r200, r200, 0.40, cx(7000), CL, z, matPipeHD);
+      addCylX(0.21, 0.21, 0.055, cx(7400), CL, z, matFlange);
+      addCylX(0.195, 0.195, 0.49, cx(7455), CL, z, matSSV);
+      addCylX(0.21, 0.21, 0.055, cx(7945), CL, z, matFlange);
+      addBox(0.28, 0.32, 0.28, cx(7700), CL + 0.35, z, matSSV);
+
+      // Reducer DN200 -> DN150
+      addCylX(r150, r200, 0.20, cx(8000), CL, z, matPipeHD);
+
+      // Regulator PCV-101 (HON 512, blue)
+      addCylX(0.18, 0.18, 0.05, cx(8200), CL, z, matFlange);
+      addCylX(0.16, 0.16, 0.40, cx(8250), CL, z, matPCV);
+      addCylX(0.18, 0.18, 0.05, cx(8650), CL, z, matFlange);
+      addCylY(0.055, 0.055, 0.14, cx(8450), CL + 0.16, z, matPCV);
+      addCylY(0.17, 0.17, 0.16, cx(8450), CL + 0.30, z, matPCV);
+      addSupport(cx(8450), z, 0.16);
+
+      // Diffuser DN150 -> DN250 + MD Pipe + Frost glow sheath
+      addCylX(r250, r150, 0.30, cx(8700), CL, z, matPipeMD);
+      addCylX(r250, r250, 0.55, cx(9000), CL, z, matPipeMD);
+      const fs = addCylX(r250 + 0.025, r250 + 0.025, 1.45, cx(8900), CL, z, matFrost);
+      frostShells.push(fs);
+
+      // PSV-101 + Stack
+      addCylY(0.032, 0.032, 0.18, cx(9250), CL + r250, z, matPipeMD);
+      addCylY(0.09, 0.09, 0.34, cx(9250), CL + r250 + 0.18, z, matPSV);
+      addCylX(0.045, 0.045, 0.22, cx(9250), CL + r250 + 0.26, z, matPipeVent);
+      addCylY(0.045, 0.045, 2.02, cx(9470), CL + r250 + 0.26, z, matPipeVent);
+      addCylY(0.01, 0.095, 0.07, cx(9470), 3.22, z, matPipeVent);
+
+      // Outlet Rail Valve XV-103 + Pipe -> H-102
+      addBallValve(`XV-103${suf}`, 9550, 568, z, 0.22, 0.195, wSign);
+      addCylX(r250, r250, 0.332, cx(10118), CL, z, matPipeMD);
+    });
+
+    // Outlet Header H-102 + XV-104 + KKS IJ-102 + Underground Outlet
+    addCylZ(r250, 2.80, cx(10450), CL, ZM, matPipeMD);
+    addSphere(r250, cx(10450), CL, ZA, matPipeMD);
+    addSphere(r250, cx(10450), CL, ZB, matPipeMD);
+    addSupport(cx(10450), ZA - 0.35, r250);
+    addSupport(cx(10450), ZB + 0.35, r250);
+    addCylX(r250, r250, 0.20, cx(10450), CL, ZM, matPipeMD);
+    addBallValve('XV-104', 10650, 568, ZM, 0.22, 0.195, 1);
+    addCylX(r250, r250, 0.282, cx(11218), CL, ZM, matPipeMD);
+    frostShells.push(addCylX(r250 + 0.025, r250 + 0.025, 0.90, cx(10550), CL, ZM, matFrost));
+    addSphere(r250, cx(11500), CL, ZM, matPipeMD);
+    addCylY(r250, r250, 2.0, cx(11500), -1.2, ZM, matPipeMD);
+    addCylY(0.182, 0.182, 0.80, cx(11500), -0.20, ZM, matKKS);
+    addCylY(0.195, 0.195, 0.08, cx(11500), 0.16, ZM, matKKSRing);
+    addSphere(r250, cx(11500), -1.2, ZM, matPipeMD);
+    addCylX(r250, r250, 1.5, cx(11500), -1.2, ZM, matPipeMD);
+
+    // -----------------------------------------------------------------------
+    // 3D Flow Path & Animated Temperature-Mapped Particle System
+    // -----------------------------------------------------------------------
+    function buildRailPath(zRail) {
+      const pts = [
+        new THREE.Vector3(cx(-1000), -1.2, ZM),
+        new THREE.Vector3(cx(600), -1.2, ZM),
+        new THREE.Vector3(cx(600), CL, ZM),
+        new THREE.Vector3(cx(1650), CL, ZM),
+        new THREE.Vector3(cx(1650), CL, zRail),
+        new THREE.Vector3(cx(4600), CL, zRail),
+        new THREE.Vector3(cx(6800), CL, zRail),
+        new THREE.Vector3(cx(8450), CL, zRail),
+        new THREE.Vector3(cx(10450), CL, zRail),
+        new THREE.Vector3(cx(10450), CL, ZM),
+        new THREE.Vector3(cx(11500), CL, ZM),
+        new THREE.Vector3(cx(11500), -1.2, ZM),
+        new THREE.Vector3(cx(13000), -1.2, ZM),
+      ];
+      // Compute cumulative arc length
+      const segs = [];
+      let total = 0;
+      for (let i = 0; i < pts.length - 1; i++) {
+        const len = pts[i].distanceTo(pts[i + 1]);
+        segs.push({ a: pts[i], b: pts[i + 1], start: total, len });
+        total += len;
+      }
+      return { segs, total };
+    }
+    const pathA = buildRailPath(ZA);
+    const pathB = buildRailPath(ZB);
+
+    function samplePath(path, dist, offsetR, offsetAng) {
+      const d = ((dist % path.total) + path.total) % path.total;
+      let seg = path.segs[path.segs.length - 1];
+      for (let i = 0; i < path.segs.length; i++) {
+        if (d <= path.segs[i].start + path.segs[i].len) { seg = path.segs[i]; break; }
+      }
+      const t = (d - seg.start) / Math.max(seg.len, 1e-5);
+      const pos = new THREE.Vector3().lerpVectors(seg.a, seg.b, t);
+      const dir = new THREE.Vector3().subVectors(seg.b, seg.a).normalize();
+      const up = Math.abs(dir.y) > 0.9 ? new THREE.Vector3(1, 0, 0) : new THREE.Vector3(0, 1, 0);
+      const u = new THREE.Vector3().crossVectors(dir, up).normalize();
+      const v = new THREE.Vector3().crossVectors(dir, u).normalize();
+      pos.addScaledVector(u, Math.cos(offsetAng) * offsetR);
+      pos.addScaledVector(v, Math.sin(offsetAng) * offsetR);
+      return { pos, xCad: (pos.x + 6.0) * 1000 };
+    }
+
+    // Glowing round particle sprite texture
+    const spCanvas = document.createElement('canvas');
+    spCanvas.width = 64; spCanvas.height = 64;
+    const sctx = spCanvas.getContext('2d');
+    const grad = sctx.createRadialGradient(32, 32, 2, 32, 32, 30);
+    grad.addColorStop(0, 'rgba(255,255,255,1)');
+    grad.addColorStop(0.35, 'rgba(255,255,255,0.85)');
+    grad.addColorStop(1, 'rgba(255,255,255,0)');
+    sctx.fillStyle = grad;
+    sctx.fillRect(0, 0, 64, 64);
+    const spTex = new THREE.CanvasTexture(spCanvas);
+
+    const N_PARTICLES = 520;
+    const pPos = new Float32Array(N_PARTICLES * 3);
+    const pCol = new Float32Array(N_PARTICLES * 3);
+    const pMeta = [];
+    for (let i = 0; i < N_PARTICLES; i++) {
+      pMeta.push({
+        dist: (i / N_PARTICLES) * pathA.total + Math.random() * 0.25,
+        rail: i % 2 === 0 ? 'A' : 'B',
+        rad: 0.015 + Math.random() * 0.055,
+        ang: Math.random() * Math.PI * 2,
+        speedMul: 0.88 + Math.random() * 0.24,
+      });
+    }
+    const pGeo = new THREE.BufferGeometry();
+    pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+    pGeo.setAttribute('color', new THREE.BufferAttribute(pCol, 3));
+    const pMat = new THREE.PointsMaterial({
+      size: 0.24, map: spTex, vertexColors: true,
+      transparent: true, opacity: 0.95, depthWrite: false, blending: THREE.AdditiveBlending
+    });
+    const particles = new THREE.Points(pGeo, pMat);
+    scene.add(particles);
+
+    // -----------------------------------------------------------------------
+    // Real-Gas Physics State (calibrated to 01_auslegung/calc_gdra.py)
+    // -----------------------------------------------------------------------
+    const sim = { mDot: 15.0, p1: 60.0, t1: 0.0, rail: 'A', heatOn: true, glass: true };
+    const physics = { vn: 68914, vHD: 8.0, vMD: 10.9, tPre: 20.5, t2: 5.0, qNet: 836.3, kgPct: 23.1 };
+
+    function updatePhysics() {
+      const p2 = 30.0;
+      const p1a = sim.p1 + 1.013;
+      const p2a = p2 + 1.013;
+      const T1K = sim.t1 + 273.15;
+      // Calibrated Z & density (matches PR-EOS within ~1%)
+      const Z1 = 1.0 - 0.00245 * sim.p1 * (290 / T1K);
+      const Z2 = 0.927;
+      const R_s = 8314.46 / 17.504;
+      const rho1 = (p1a * 1e5) / (Z1 * R_s * T1K);
+      const vn = (sim.mDot * 3600) / 0.7836;
+
+      // Joule-Thomson coefficient calibrated to Peng-Robinson EOS (calc_gdra.py)
+      const muJT = 0.543 * (273.15 / T1K) * (0.918 + 0.00137 * sim.p1);
+      const dT_JT = muJT * (sim.p1 - p2) * 1.146;
+      const t2Unheated = sim.t1 - dT_JT;
+
+      let tPre = sim.t1;
+      let t2 = t2Unheated;
+      let qNet = 0.0;
+      if (sim.heatOn && t2Unheated < 5.0) {
+        t2 = 5.0;
+        tPre = 5.0 + dT_JT * 0.828;
+        const cp = 2.34 + 0.0063 * sim.p1; // kJ/(kg*K) calibrated to PR-EOS (836.3 kW at Fall A)
+        qNet = sim.mDot * cp * (tPre - sim.t1);
+      }
+
+      const rho2 = (p2a * 1e5) / (Z2 * R_s * (t2 + 273.15));
+      const railDiv = sim.rail === 'AB' ? 2.0 : 1.0;
+      const A_HD = Math.PI * Math.pow(0.2031 / 2, 2); // DN200 inner dia 203.1 mm
+      const A_MD = Math.PI * Math.pow(0.2604 / 2, 2); // DN250 inner dia 260.4 mm
+      const vHD = (sim.mDot / railDiv) / (rho1 * A_HD);
+      const vMD = (sim.mDot / railDiv) / (rho2 * A_MD);
+
+      const p1Reg = Math.max(p1a - 0.8, p2a + 1.0);
+      const kgReq = (vn / railDiv) / (Math.sqrt(p2a * (p1Reg - p2a)) * Math.sqrt(273.15 / (tPre + 273.15)) * Math.sqrt(0.83 / 0.7836));
+      const kgPct = (kgReq / 10000.0) * 100.0;
+
+      Object.assign(physics, { vn, vHD, vMD, tPre, t2, qNet, kgPct });
+
+      // Update UI HUD
+      document.getElementById('valFlow').textContent = `${sim.mDot.toFixed(1).replace('.', ',')} kg/s`;
+      document.getElementById('valP1').textContent = `${sim.p1.toFixed(0)} bar(ü)`;
+      document.getElementById('valT1').textContent = `${sim.t1.toFixed(0)} °C`;
+      document.getElementById('valRail').textContent = sim.rail === 'AB' ? 'A + B (50/50)' : `Schiene ${sim.rail}`;
+      document.getElementById('valHeatMode').textContent = sim.heatOn ? 'Automatik (T₂ ≥ 5 °C)' : 'AUS (JT-Störfall)';
+
+      document.getElementById('hudVn').textContent = `${Math.round(vn).toLocaleString('de-DE')} Nm³/h`;
+      document.getElementById('hudVel').textContent = `${vHD.toFixed(1).replace('.', ',')} / ${vMD.toFixed(1).replace('.', ',')} m/s`;
+      document.getElementById('hudTpre').textContent = `${tPre.toFixed(1).replace('.', ',')} °C`;
+      const elT2 = document.getElementById('hudT2');
+      elT2.textContent = `${t2 >= 0 ? '+' : ''}${t2.toFixed(1).replace('.', ',')} °C`;
+      elT2.style.color = t2 < 0 ? '#60a5fa' : (t2 < 5 ? '#fbbf24' : '#4ade80');
+      document.getElementById('hudQ').textContent = `${Math.round(qNet).toLocaleString('de-DE')} kW`;
+      document.getElementById('hudKg').textContent = `${kgPct.toFixed(1).replace('.', ',')} %`;
+
+      // Frost warning & burner visual glow
+      const isFrost = t2 < 0;
+      document.getElementById('frostAlert').classList.toggle('show', isFrost);
+      matFrost.opacity = isFrost ? 0.42 : 0.0;
+
+      const heatGlow = sim.heatOn ? Math.min(qNet / 900.0, 1.0) * 0.9 : 0.0;
+      matBurnerA.emissiveIntensity = (sim.rail === 'A' || sim.rail === 'AB') ? heatGlow : 0.0;
+      matBurnerB.emissiveIntensity = (sim.rail === 'B' || sim.rail === 'AB') ? heatGlow : 0.0;
+      matCoil.emissiveIntensity = heatGlow * 0.65;
+    }
+
+    // Color interpolation helper by temperature
+    const colCold  = new THREE.Color(0x38bdf8);
+    const colWarm  = new THREE.Color(0xfb923c);
+    const colSafe  = new THREE.Color(0x22c55e);
+    const colFrost = new THREE.Color(0xa5f3fc);
+    const tmpCol   = new THREE.Color();
+
+    function colorForPosition(xCad) {
+      if (xCad < 4600) {
+        return tmpCol.copy(colCold);
+      } else if (xCad < 6800) {
+        const f = (xCad - 4600) / 2200;
+        return sim.heatOn && physics.qNet > 10 ? tmpCol.copy(colCold).lerp(colWarm, f) : tmpCol.copy(colCold);
+      } else if (xCad < 8450) {
+        return sim.heatOn && physics.qNet > 10 ? tmpCol.copy(colWarm) : tmpCol.copy(colCold);
+      } else {
+        if (physics.t2 < 0) return tmpCol.copy(colFrost);
+        return tmpCol.copy(colSafe);
+      }
+    }
+
+    // Controls bindings
+    const slFlow = document.getElementById('slFlow');
+    const slP1 = document.getElementById('slP1');
+    const slT1 = document.getElementById('slT1');
+    const badge = document.getElementById('twinRegimeBadge');
+
+    slFlow.addEventListener('input', () => { sim.mDot = parseFloat(slFlow.value); badge.textContent = 'Manuell'; updatePhysics(); });
+    slP1.addEventListener('input', () => { sim.p1 = parseFloat(slP1.value); badge.textContent = 'Manuell'; updatePhysics(); });
+    slT1.addEventListener('input', () => { sim.t1 = parseFloat(slT1.value); badge.textContent = 'Manuell'; updatePhysics(); });
+
+    const presets = {
+      A: { m: 15, p1: 60, t1: 0, lbl: 'Fall A · Winter' },
+      B: { m: 15, p1: 40, t1: 15, lbl: 'Fall B · Sommer' },
+      C: { m: 5, p1: 60, t1: 15, lbl: 'Fall C · Teillast' },
+      N: { m: 10, p1: 50, t1: 8, lbl: 'Fall N · Nominal' }
+    };
+    document.querySelectorAll('[data-preset]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-preset]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const pr = presets[btn.dataset.preset];
+        sim.mDot = pr.m; sim.p1 = pr.p1; sim.t1 = pr.t1;
+        slFlow.value = pr.m; slP1.value = pr.p1; slT1.value = pr.t1;
+        badge.textContent = pr.lbl;
+        updatePhysics();
+      });
+    });
+
+    document.querySelectorAll('[data-rail]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-rail]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        sim.rail = btn.dataset.rail;
+        updatePhysics();
+      });
+    });
+
+    document.querySelectorAll('[data-heat]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-heat]').forEach(b => b.classList.remove('active', 'active-warn'));
+        sim.heatOn = btn.dataset.heat === 'on';
+        btn.classList.add(sim.heatOn ? 'active' : 'active-warn');
+        updatePhysics();
+      });
+    });
+
+    // Glass mode toggle
+    const btnGlass = document.getElementById('btnGlassMode');
+    btnGlass.addEventListener('click', () => {
+      sim.glass = !sim.glass;
+      btnGlass.textContent = sim.glass ? 'Glasrohre: AN' : 'Glasrohre: AUS';
+      matPipeHD.opacity = sim.glass ? 0.36 : 1.0;
+      matPipeMD.opacity = sim.glass ? 0.36 : 1.0;
+      matFilter.opacity = sim.glass ? 0.62 : 1.0;
+      matPreShell.opacity = sim.glass ? 0.58 : 1.0;
+      glassMaterials.forEach(m => { m.transparent = sim.glass; m.needsUpdate = true; });
+    });
+
+    // Camera Presets (smooth transition)
+    let camTargetPos = null, camTargetLook = null;
+    const camPresets = {
+      iso:     { pos: [11.2, 7.2, 10.6], look: [0, 0.9, 0] },
+      top:     { pos: [0.01, 15.8, 0.1], look: [0, 0.5, 0] },
+      front:   { pos: [0.0, 2.2, 13.8],  look: [0, 0.8, 0] },
+      closeup: { pos: [2.6, 2.7, 5.1],   look: [1.5, 0.9, ZA] },
+    };
+    document.querySelectorAll('[data-cam]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-cam]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const cp = camPresets[btn.dataset.cam];
+        camTargetPos = new THREE.Vector3(...cp.pos);
+        camTargetLook = new THREE.Vector3(...cp.look);
+      });
+    });
+
+    updatePhysics();
+
+    // Animation Loop
+    const clock = new THREE.Clock();
+    function animate() {
+      requestAnimationFrame(animate);
+      const dt = Math.min(clock.getDelta(), 0.05);
+
+      if (camTargetPos) {
+        camera.position.lerp(camTargetPos, 0.08);
+        controls.target.lerp(camTargetLook, 0.08);
+        if (camera.position.distanceTo(camTargetPos) < 0.05) camTargetPos = null;
+      }
+
+      // Smoothly animate particles along active rail(s)
+      const posAttr = pGeo.attributes.position;
+      const colAttr = pGeo.attributes.color;
+      // Visual speed mapped cleanly to actual gas velocity (m/s)
+      const baseSpeed = 0.22 * (physics.vHD * 0.55 + physics.vMD * 0.45);
+
+      for (let i = 0; i < N_PARTICLES; i++) {
+        const pm = pMeta[i];
+        const useRail = sim.rail === 'AB' ? pm.rail : sim.rail;
+        const path = useRail === 'A' ? pathA : pathB;
+        // Local velocity boost in DN150 regulator throat & MD section
+        const sampleNow = samplePath(path, pm.dist, pm.rad, pm.ang);
+        let localMul = 1.0;
+        if (sampleNow.xCad > 8000 && sampleNow.xCad < 8850) localMul = 1.65;
+        else if (sampleNow.xCad >= 8850) localMul = Math.max(0.6, physics.vMD / Math.max(physics.vHD, 1.0));
+
+        pm.dist = (pm.dist + dt * baseSpeed * pm.speedMul * localMul) % path.total;
+        const s = samplePath(path, pm.dist, pm.rad, pm.ang);
+        posAttr.setXYZ(i, s.pos.x, s.pos.y, s.pos.z);
+
+        const col = colorForPosition(s.xCad);
+        colAttr.setXYZ(i, col.r, col.g, col.b);
+      }
+      posAttr.needsUpdate = true;
+      colAttr.needsUpdate = true;
+
+      // Subtle handwheel visual indicator (active rail valves open / turned)
+      const rotA = (sim.rail === 'A' || sim.rail === 'AB') ? 0 : Math.PI / 2;
+      const rotB = (sim.rail === 'B' || sim.rail === 'AB') ? 0 : Math.PI / 2;
+      if (valveWheels['XV-102A']) valveWheels['XV-102A'].rotation.z += (rotA - valveWheels['XV-102A'].rotation.z) * 0.1;
+      if (valveWheels['XV-103A']) valveWheels['XV-103A'].rotation.z += (rotA - valveWheels['XV-103A'].rotation.z) * 0.1;
+      if (valveWheels['XV-102B']) valveWheels['XV-102B'].rotation.z += (rotB - valveWheels['XV-102B'].rotation.z) * 0.1;
+      if (valveWheels['XV-103B']) valveWheels['XV-103B'].rotation.z += (rotB - valveWheels['XV-103B'].rotation.z) * 0.1;
+
+      controls.update();
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    // Responsive Resize
+    const ro = new ResizeObserver(() => {
+      if (!wrap.clientWidth || !wrap.clientHeight) return;
+      camera.aspect = wrap.clientWidth / wrap.clientHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(wrap.clientWidth, wrap.clientHeight);
+    });
+    ro.observe(wrap);
   </script>
 </body>
 </html>

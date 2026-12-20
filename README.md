@@ -36,7 +36,7 @@ Dieses Repository dokumentiert den **End-to-End-Erstlauf** einer vollständig KI
 | [`08_3d_druck/`](08_3d_druck/) | Druckfertiges 1:60-OrcaSlicer-Projekt ([gdra_modell.3mf](08_3d_druck/gdra_modell.3mf), [druckhinweise.md](08_3d_druck/druckhinweise.md)) | **SolidCraft CLI** (DfAM) + OrcaSlicer Config |
 | [`09_marketing/`](09_marketing/) | [gdra_marketing_iso.png](09_marketing/gdra_marketing_iso.png) & SolidCraft-Referenz | **SolidCraft** + Image Generator |
 | [`10_report/`](10_report/) | [report.md](10_report/report.md), [metrics.json](10_report/metrics.json), [verify_deliverables.py](10_report/verify_deliverables.py) | Automatisierte Prüf-Suite |
-| [`docs/`](docs/) | Interaktive **GitHub-Pages-Website** ([index.html](docs/index.html)) inkl. Lightbox, Charts & Filtertabelle | HTML5 / CSS3 / JS + Matplotlib |
+| [`docs/`](docs/) | Interaktive **GitHub-Pages-Website** ([index.html](docs/index.html)) mit **animiertem Three.js 3D-Strömungsmodell** (variabler Durchfluss, Druck, Temp., Schienenwahl & JT-Störfall), Lightbox, Charts & Filtertabelle | HTML5 / Three.js WebGL + Matplotlib |
 
 ---
 
