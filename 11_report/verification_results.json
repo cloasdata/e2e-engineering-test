@@ -1,0 +1,107 @@
+{
+  "passed": 20,
+  "total": 20,
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "deliverables_existence",
+      "passed": true,
+      "detail": "26/26 vorhanden"
+    },
+    {
+      "check": "size_under_10mb:04_cad_3d/gdra_skid.stl",
+      "passed": true,
+      "detail": "5.83 MB (< 10.0 MB)"
+    },
+    {
+      "check": "size_under_10mb:04_cad_3d/gdra_skid.3mf",
+      "passed": true,
+      "detail": "3.01 MB (< 10.0 MB)"
+    },
+    {
+      "check": "size_under_10mb:08_3d_druck/gdra_skid_modell.3mf",
+      "passed": true,
+      "detail": "1.55 MB (< 10.0 MB)"
+    },
+    {
+      "check": "orcaslicer_3mf_has_gcode",
+      "passed": true,
+      "detail": "Entries=18, G-Code eingebettet=True"
+    },
+    {
+      "check": "gas_velocity_limit_20ms",
+      "passed": true,
+      "detail": "max v_in=13.99 m/s, max v_out=17.93 m/s (<= 20 m/s)"
+    },
+    {
+      "check": "hw_velocity_limit_2ms",
+      "passed": true,
+      "detail": "v_hw=1.39 m/s (<= 2.0 m/s)"
+    },
+    {
+      "check": "skid_stvzo_width_2550mm",
+      "passed": true,
+      "detail": "SKID-01A=2400 mm, SKID-01B=2000 mm (<= 2550 mm)"
+    },
+    {
+      "check": "centerline_800mm",
+      "passed": true,
+      "detail": "CL=800 mm über OKF"
+    },
+    {
+      "check": "wall_thickness_EN13480_3",
+      "passed": true,
+      "detail": "7 Rohrklassen geprüft"
+    },
+    {
+      "check": "tag_parity_pid_svg",
+      "passed": true,
+      "detail": "33/33 Core-Tags im P&ID"
+    },
+    {
+      "check": "tag_parity_2d_draufsicht",
+      "passed": true,
+      "detail": "33/33 Core-Tags in 2D-Draufsicht"
+    },
+    {
+      "check": "tag_parity_isometrie_strang_a",
+      "passed": true,
+      "detail": "13/13 Strang-A-Tags in Isometrie"
+    },
+    {
+      "check": "excel_6_sheets",
+      "passed": true,
+      "detail": "Blätter: ['Übersicht', 'Geräte', 'Armaturen', 'Instrumentierung', 'Rohrleitungen', 'Skid_Stahlbau']"
+    },
+    {
+      "check": "tag_parity_excel",
+      "passed": true,
+      "detail": "64/64 SSOT-Tags in Excel"
+    },
+    {
+      "check": "excel_live_formulas_no_errors",
+      "passed": true,
+      "detail": "25 Live-Formeln, 0 Fehlerzellen"
+    },
+    {
+      "check": "pdf_valid:02_fliessbild/ri_fliessbild.pdf",
+      "passed": true,
+      "detail": "1 Seite(n) lesbar"
+    },
+    {
+      "check": "pdf_valid:05_zeichnungen_2d/draufsicht.pdf",
+      "passed": true,
+      "detail": "1 Seite(n) lesbar"
+    },
+    {
+      "check": "pdf_valid:06_isometrie/isometrie_strang_a.pdf",
+      "passed": true,
+      "detail": "1 Seite(n) lesbar"
+    },
+    {
+      "check": "web_sim_features",
+      "passed": true,
+      "detail": "Three.js WebGL + PCV-101 Schnittansicht + Gas/WW-Partikel + JT-Effekt enthalten"
+    }
+  ]
+}
