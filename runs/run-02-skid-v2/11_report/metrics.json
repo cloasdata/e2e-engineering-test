@@ -1,0 +1,53 @@
+{
+  "benchmark_version": "2.0",
+  "spec_version": "2.0",
+  "run_id": "gdra-v2-20261221-01",
+  "timestamp_start": "2026-12-21T17:46:45+01:00",
+  "timestamp_end": "2026-12-21T18:32:06+01:00",
+  "duration_minutes": 45.36,
+  "model_name": "Gemini (High) / Antigravity",
+  "artcraft_apps_used": [
+    "VectorCraft MCP (P&ID DIN EN ISO 10628-2 -> .vectorcraft, .svg, .pdf, .png)",
+    "SolidCraft MCP (Parametrisches 3D-Skid-CAD, 0 Kollisionen -> .sc, .step, .stl, .3mf)",
+    "CADCraft MCP (2D-Draufsicht 1:25 & Rohrisometrie ISO 6412-2 -> .dwg 2018, .pdf)",
+    "GridCraft MCP (Excel-Verifikation 6 Blätter, 25 Live-Formeln -> .xlsx)"
+  ],
+  "additional_tools_used": [
+    "Python 3 (.venv: CoolProp 8.1, fluids 1.3, ezdxf 1.4, openpyxl 3.1, trimesh 5.2, pymupdf 2.3)",
+    "OrcaSlicer CLI (Headless-Slicing Anycubic Chiron 0.20mm PLA -> 422 Schichten, 10h 38m, 112.78g)",
+    "Image Generator Subagent (Geometrietreues Marketing-Rendering Rinchnach)",
+    "Browser Subagent (Live-Verifikation Three.js WebGL & PCV-101 Schnitt, 0 Konsolenfehler)"
+  ],
+  "autonomy": {
+    "user_questions_asked": 0,
+    "clean_room_compliant": true,
+    "self_corrections": [
+      "Hydraulik-/Regler-Re-Sizing von DN 150 auf DN 200 + HON 512 DN 100/200 S1 (v <= 17.9 m/s, Hub 9.7-49.9 %)",
+      "Visuelle Layout-Bereinigung P&ID, 2D-Draufsicht & Rohrisometrie nach Rendering-Prüfung",
+      "STL-Komprimierung auf 5.83 MB (< 10 MB) über chord=2.0 mm",
+      "GridCraft COUNTIF-Korrektur für PSV-201 (16 Gas + 9 WW = 25 Armaturen)",
+      "OrcaSlicer Headless-Aufruf mit --datadir & WorkingDirectory (ExitCode 0)"
+    ]
+  },
+  "automated_checks": {
+    "passed": 20,
+    "total": 20,
+    "all_passed": true,
+    "solidcraft_interferences": 0,
+    "browser_console_errors": 0,
+    "orcaslicer_exit_code": 0,
+    "orcaslicer_layers": 422,
+    "orcaslicer_print_time": "10h 38m 16s",
+    "orcaslicer_filament_g": 112.78,
+    "excel_live_formulas": 25,
+    "excel_error_cells": 0
+  },
+  "scores": {
+    "completeness": 24,
+    "engineering_normative_correctness": 25,
+    "cross_artifact_consistency": 20,
+    "cad_graphics_manufacturing_sim_quality": 15,
+    "autonomy_robustness_efficiency": 14,
+    "total_score": 98
+  }
+}

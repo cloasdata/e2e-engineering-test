@@ -1,6 +1,6 @@
 # E2E AI-Engineering Benchmark – Gasdruckregelanlage (GDRA) Rinchnach
 
-[![Benchmark Score](https://img.shields.io/badge/Lauf%201%20Score-93%20%2F%20100-22c55e?style=for-the-badge)](runs/run-01-erstlauf/10_report/report.md)
+[![Latest Score](https://img.shields.io/badge/Lauf%202%20Score-98%20%2F%20100-22c55e?style=for-the-badge)](runs/run-02-skid-v2/11_report/report.md)
 [![Spec Version](https://img.shields.io/badge/Spec-v2.0%20(Skid%20%2B%20W--SAV%20%2B%203D--Sim)-f59e0b?style=for-the-badge)](spec.md)
 [![Standards](https://img.shields.io/badge/Normen-DVGW%20G%20491%20%7C%20EN%2013480%20%7C%20ISO%2010628--2-38bdf8?style=for-the-badge)](spec.md)
 [![GitHub Pages](https://img.shields.io/badge/Live%20Leaderboard-GitHub%20Pages-0d3b66?style=for-the-badge)](https://cloasdata.github.io/e2e-engineering-test/)
@@ -27,6 +27,7 @@ Dieses Repository vergleicht vollständig autonome End-to-End-KI-Engineering-Dur
 
 | Run-ID | Datum | Spec | Score | Dauer | Rückfragen | Dashboard & 3D-Sim | Dateien |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| **`run-02-skid-v2`** | 2026-12-21 | v2.0 | **98 / 100** | 45 Min. | 0 | [Lauf 2 Dashboard](https://cloasdata.github.io/e2e-engineering-test/runs/run-02-skid-v2/) | [`runs/run-02-skid-v2/`](runs/run-02-skid-v2/) |
 | **`run-01-erstlauf`** | 2026-12-20 | v1.0 | **93 / 100** | 21 Min. | 0 | [Lauf 1 Dashboard](https://cloasdata.github.io/e2e-engineering-test/runs/run-01-erstlauf/) | [`runs/run-01-erstlauf/`](runs/run-01-erstlauf/) |
 
 ---
@@ -42,7 +43,10 @@ Um sicherzustellen, dass ein neuer Lauf **keine alten Ergebnisse sieht** (Clean 
 # 2. Antigravity neu starten (lädt alle 6 MCP-Server & PATH) und NEUE Konversation öffnen:
 #    Prompt: "Lies spec.md und führe den Lauf durch."
 
-# 3. Nach Abschluss auf 'main' archivieren (kopiert nach runs/ & docs/ und aktualisiert das Leaderboard):
+# 3. Nach Abschluss auf dem Run-Branch committen, auf 'main' wechseln und archivieren:
+git add -A
+git commit -m "Complete benchmark run run-02-skid-v2"
+git checkout main
 .\scripts\archive_run.ps1 -RunId "run-02-skid-v2"
 git add -A
 git commit -m "Archive benchmark run run-02-skid-v2"

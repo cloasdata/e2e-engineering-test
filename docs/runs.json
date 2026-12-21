@@ -1,24 +1,46 @@
-[
-  {
-    "run_id": "run-01-erstlauf",
-    "title": "Erstlauf (v1.0) – GDRA Rinchnach",
-    "date": "2026-12-20",
-    "spec_version": "1.0",
-    "model": "Gemini Neon (High)",
-    "duration_minutes": 21,
-    "clarifications": 0,
-    "total_score": 93,
-    "scores": {
-      "completeness": 24,
-      "engineering": 23,
-      "consistency": 19,
-      "quality": 13,
-      "autonomy": 14
+﻿[
+    {
+        "run_id":  "run-01-erstlauf",
+        "title":  "Erstlauf (v1.0) – GDRA Rinchnach",
+        "date":  "2026-12-20",
+        "spec_version":  "1.0",
+        "model":  "Gemini Neon (High)",
+        "duration_minutes":  21,
+        "clarifications":  0,
+        "total_score":  93,
+        "scores":  {
+                       "completeness":  24,
+                       "engineering":  23,
+                       "consistency":  19,
+                       "quality":  13,
+                       "autonomy":  14
+                   },
+        "highlights":  "Erstlauf-Baseline: PR-EOS Realgas (thermo), 20/20 Tag-Parität, VectorCraft P\u0026ID, SolidCraft 199-Körper-3D-CAD, CADCraft DWG/PDF, GridCraft Excel, 1:60 3MF, Marketing-Render \u0026 Three.js 3D-Strömungssimulation.",
+        "tooling":  "VectorCraft MCP, SolidCraft CLI, CADCraft CLI, GridCraft CLI, Python 3.14",
+        "page_url":  "runs/run-01-erstlauf/index.html",
+        "repo_path":  "runs/run-01-erstlauf",
+        "thumb":  "runs/run-01-erstlauf/assets/marketing_iso.png"
     },
-    "highlights": "Erstlauf-Baseline: PR-EOS Realgas (thermo), 20/20 Tag-Parität, VectorCraft P&ID, SolidCraft 199-Körper-3D-CAD, CADCraft DWG/PDF, GridCraft Excel, 1:60 3MF, Marketing-Render & Three.js 3D-Strömungssimulation.",
-    "tooling": "VectorCraft MCP, SolidCraft CLI, CADCraft CLI, GridCraft CLI, Python 3.14",
-    "page_url": "runs/run-01-erstlauf/index.html",
-    "repo_path": "runs/run-01-erstlauf",
-    "thumb": "runs/run-01-erstlauf/assets/marketing_iso.png"
-  }
+    {
+        "run_id":  "run-02-skid-v2",
+        "title":  "run-02-skid-v2 (v2.0) – GDRA Rinchnach",
+        "date":  "2026-12-21",
+        "spec_version":  "2.0",
+        "model":  "Gemini (High) / Antigravity",
+        "duration_minutes":  45,
+        "clarifications":  0,
+        "total_score":  98,
+        "scores":  {
+                       "completeness":  24,
+                       "engineering":  25,
+                       "consistency":  20,
+                       "quality":  15,
+                       "autonomy":  14
+                   },
+        "highlights":  "Spec v2.0 Clean-Room-Lauf: DVGW-Recherche, Warmwasser 90/70 C + W-SAV, Skidbauweise (0 Kollisionen), OrcaSlicer Headless-Slicing (Anycubic Chiron) \u0026 3D-PCV-Strömungssimulation.",
+        "tooling":  "VectorCraft MCP, SolidCraft MCP, CADCraft MCP, GridCraft MCP",
+        "page_url":  "runs/run-02-skid-v2/index.html",
+        "repo_path":  "runs/run-02-skid-v2",
+        "thumb":  "runs/run-02-skid-v2/assets/gdra_marketing_iso.png"
+    }
 ]

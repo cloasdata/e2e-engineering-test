@@ -1,0 +1,11 @@
+thermo==0.6.1
+fluids==1.3.1
+CoolProp==8.1.0
+openpyxl==3.1.5
+matplotlib==3.11.2
+ezdxf==1.4.5
+pillow==13.0.0
+pymupdf==2.3
+trimesh==5.2.5
+scipy==1.18.1
+numpy==2.5.5

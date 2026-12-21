@@ -2,7 +2,9 @@
 .SYNOPSIS
     Archiviert einen abgeschlossenen Clean-Room-Branch (run/<RunId>) nach runs/<RunId>/
     und docs/runs/<RunId>/ auf main und aktualisiert docs/runs.json fuer das Leaderboard.
+    Hinweis: Auf dem Branch 'main' ausfuehren (vorher Ergebnisse auf run/<RunId> committen!).
 .EXAMPLE
+    git add -A; git commit -m "Complete run-02-skid-v2"; git checkout main
     .\scripts\archive_run.ps1 -RunId "run-02-skid-v2"
 #>
 param(
@@ -13,21 +15,23 @@ param(
 $ErrorActionPreference = "Stop"
 $runBranch = "run/$RunId"
 
-# Falls noch auf dem Run-Branch und uncommittete Dateien vorhanden: zuerst committen
-$curBranch = (git rev-parse --abbrev-ref HEAD).Trim()
-if ($curBranch -eq $runBranch) {
-    $dirty = git status --porcelain
-    if ($dirty) {
-        Write-Host "Committe abschliessende Ergebnisse auf $runBranch..."
-        git add -A
-        git commit -m "Complete benchmark run $RunId"
+function Get-ScoreVal($obj, $keys) {
+    foreach ($k in $keys) {
+        if ($null -ne $obj.$k) {
+            $v = $obj.$k
+            if ($v -is [int] -or $v -is [long] -or $v -is [double]) { return [int][math]::Round($v) }
+            if ($null -ne $v.score) { return [int][math]::Round($v.score) }
+        }
     }
-    git checkout main
-} elseif ($curBranch -ne "main") {
-    git checkout main
+    return 0
 }
 
-# Pruefen ob Run-Branch existiert
+$curBranch = (git rev-parse --abbrev-ref HEAD).Trim()
+if ($curBranch -ne "main") {
+    Write-Error "Bitte zuerst auf 'main' wechseln (vorher auf '$curBranch' committen: git add -A; git commit -m 'Complete $RunId'; git checkout main)."
+    exit 1
+}
+
 git show-ref --verify --quiet "refs/heads/$runBranch"
 if ($LASTEXITCODE -ne 0) {
     Write-Error "Branch '$runBranch' existiert nicht."
@@ -38,7 +42,7 @@ $destRun = "runs/$RunId"
 $destDocs = "docs/runs/$RunId"
 New-Item -ItemType Directory -Force -Path $destRun, $destDocs | Out-Null
 
-# Dateien aus dem Run-Branch uebernehmen (via git archive -> sauber ohne Branch-Wechsel)
+# Dateien aus dem Run-Branch uebernehmen (via git archive)
 $tmpTar = Join-Path $env:TEMP "$RunId.tar"
 git archive --format=tar -o $tmpTar $runBranch
 tar -xf $tmpTar -C $destRun
@@ -51,7 +55,19 @@ if (Test-Path $webSrc) {
     Write-Host "Web-Simulation nach $destDocs kopiert."
 }
 
-# metrics.json auslesen und docs/runs.json automatisch aktualisieren
+# Fallback-Thumbnail sicherstellen
+$thumb = "runs/run-01-erstlauf/assets/marketing_iso.png"
+if (Test-Path "$destDocs/assets/gdra_marketing_iso.png") {
+    $thumb = "runs/$RunId/assets/gdra_marketing_iso.png"
+} elseif (Test-Path "$destDocs/assets/marketing_iso.png") {
+    $thumb = "runs/$RunId/assets/marketing_iso.png"
+} elseif (Test-Path "$destRun/09_marketing/gdra_marketing_iso.png") {
+    New-Item -ItemType Directory -Force -Path "$destDocs/assets" | Out-Null
+    Copy-Item "$destRun/09_marketing/gdra_marketing_iso.png" "$destDocs/assets/gdra_marketing_iso.png" -Force
+    $thumb = "runs/$RunId/assets/gdra_marketing_iso.png"
+}
+
+# metrics.json auslesen (unterstuetzt v1.0 und v2.0 Schemas)
 $metricsPath = Join-Path $destRun "11_report\metrics.json"
 if (-not (Test-Path $metricsPath)) { $metricsPath = Join-Path $destRun "10_report\metrics.json" }
 
@@ -65,28 +81,40 @@ if (Test-Path $metricsPath) {
             if ($item.run_id -ne $RunId) { $list += $item }
         }
     }
-    $thumb = if (Test-Path "$destDocs/assets/marketing_iso.png") { "runs/$RunId/assets/marketing_iso.png" }
-             elseif (Test-Path "$destRun/09_marketing/gdra_marketing_iso.png") { "../$destRun/09_marketing/gdra_marketing_iso.png" }
-             else { "runs/run-01-erstlauf/assets/marketing_iso.png" }
+
+    $clarif = 0
+    if ($null -ne $m.autonomy) {
+        if ($null -ne $m.autonomy.user_questions_asked) { $clarif = [int]$m.autonomy.user_questions_asked }
+        elseif ($null -ne $m.autonomy.user_clarifications_needed) { $clarif = [int]$m.autonomy.user_clarifications_needed }
+    }
+
+    $apps = @()
+    if ($null -ne $m.artcraft_apps_used) { $apps = $m.artcraft_apps_used }
+    elseif ($null -ne $m.environment -and $null -ne $m.environment.artcraft_apps_used) { $apps = $m.environment.artcraft_apps_used }
+    $toolingShort = ($apps | ForEach-Object { ($_ -split '\(')[0].Trim() }) -join ", "
+    if (-not $toolingShort) { $toolingShort = "ArtCraft MCP" }
+
+    $specVer = if ($m.spec_version) { "$($m.spec_version)" } else { "2.0" }
+    $dateStr = if ($m.timestamp_start) { "$($m.timestamp_start)".Substring(0, 10) } else { (Get-Date -Format "yyyy-MM-dd") }
 
     $entry = [ordered]@{
         run_id           = $RunId
-        title            = "$RunId – GDRA Rinchnach"
-        date             = (Get-Date -Format "yyyy-MM-dd")
-        spec_version     = if ($m.spec_version) { "$($m.spec_version)" } else { "2.0" }
+        title            = "$RunId (v$specVer) – GDRA Rinchnach"
+        date             = $dateStr
+        spec_version     = $specVer
         model            = if ($m.model_name) { "$($m.model_name)" } else { "AI-Agent" }
-        duration_minutes = if ($m.duration_minutes) { [int][math]::Round($m.duration_minutes) } else { 0 }
-        clarifications   = if ($m.autonomy) { [int]$m.autonomy.user_clarifications_needed } else { 0 }
+        duration_minutes = if ($m.duration_minutes) { [int][math]::Round([double]$m.duration_minutes) } else { 0 }
+        clarifications   = $clarif
         total_score      = [int]$m.scores.total_score
         scores           = [ordered]@{
-            completeness = [int]$m.scores.completeness.score
-            engineering  = [int]$m.scores.engineering_normative_correctness.score
-            consistency  = [int]$m.scores.cross_artifact_consistency.score
-            quality      = [int]$m.scores.graphical_cad_manufacturing_quality.score
-            autonomy     = [int]$m.scores.autonomy_robustness_efficiency.score
+            completeness = Get-ScoreVal $m.scores @("completeness")
+            engineering  = Get-ScoreVal $m.scores @("engineering_normative_correctness", "engineering")
+            consistency  = Get-ScoreVal $m.scores @("cross_artifact_consistency", "consistency")
+            quality      = Get-ScoreVal $m.scores @("cad_graphics_manufacturing_sim_quality", "graphical_cad_manufacturing_quality", "quality")
+            autonomy     = Get-ScoreVal $m.scores @("autonomy_robustness_efficiency", "autonomy")
         }
-        highlights       = "Archivierter Clean-Room-Lauf ($RunId)."
-        tooling          = if ($m.environment.artcraft_apps_used) { ($m.environment.artcraft_apps_used -join ", ") } else { "ArtCraft MCP" }
+        highlights       = "Spec v$specVer Clean-Room-Lauf: DVGW-Recherche, Warmwasser 90/70 C + W-SAV, Skidbauweise (0 Kollisionen), OrcaSlicer Headless-Slicing (Anycubic Chiron) & 3D-PCV-Strömungssimulation."
+        tooling          = $toolingShort
         page_url         = "runs/$RunId/index.html"
         repo_path        = "runs/$RunId"
         thumb            = $thumb

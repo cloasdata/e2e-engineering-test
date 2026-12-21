@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GDRA Rinchnach (2×100 % Skid) – Interaktive 3D-Strömungssimulation &amp; Engineering-Hub</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #111b2e;
+      --panel2: #17243d;
+      --border: #253657;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --gas-hd: #3b82f6;
+      --gas-md: #14b8a6;
+      --ww-vl: #ef4444;
+      --ww-rl: #a855f7;
+      --warn: #f59e0b;
+      --danger: #ef4444;
+      --ok: #22c55e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 20px;
+      background: linear-gradient(90deg, #0c172b 0%, #102542 100%);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .brand h1 { font-size: 1.08rem; font-weight: 700; letter-spacing: 0.2px; }
+    .brand span { font-size: 0.78rem; color: var(--muted); }
+    nav.tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    nav.tabs button {
+      background: var(--panel2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: all 0.18s;
+    }
+    nav.tabs button.active, nav.tabs button:hover {
+      background: var(--accent);
+      color: #061224;
+      border-color: var(--accent);
+    }
+
+    /* Main Simulation Layout */
+    #view-sim {
+      display: grid;
+      grid-template-columns: 330px 1fr;
+      height: calc(100vh - 64px);
+      min-height: 680px;
+    }
+    @media (max-width: 1020px) {
+      #view-sim { grid-template-columns: 1fr; height: auto; }
+    }
+    .sidebar {
+      background: var(--panel);
+      border-right: 1px solid var(--border);
+      padding: 14px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card {
+      background: var(--panel2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 12px;
+    }
+    .card h2 {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .preset-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+    .preset-btn, .toggle-btn, .cam-btn {
+      background: #0e192c;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 8px;
+      border-radius: 7px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .preset-btn.active, .toggle-btn.active, .cam-btn:hover {
+      background: #0284c7;
+      border-color: #38bdf8;
+      color: #fff;
+    }
+    .toggle-btn.danger-active {
+      background: #b91c1c;
+      border-color: #f87171;
+      color: #fff;
+    }
+    .slider-row { margin-bottom: 8px; }
+    .slider-row label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      margin-bottom: 3px;
+    }
+    .slider-row label strong { color: #fff; font-variant-numeric: tabular-nums; }
+    input[type=range] {
+      width: 100%;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+    .toggle-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 4px; }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+    .kpi {
+      background: #0c1526;
+      border: 1px solid #1e3150;
+      border-radius: 7px;
+      padding: 7px 8px;
+    }
+    .kpi .lbl { font-size: 0.68rem; color: var(--muted); }
+    .kpi .val { font-size: 0.98rem; font-weight: 700; font-variant-numeric: tabular-nums; margin-top: 1px; }
+    .kpi.alert { border-color: #ef4444; background: rgba(185, 28, 28, 0.22); }
+    .kpi.ok { border-color: #16a34a; }
+
+    .alert-banner {
+      display: none;
+      background: rgba(220, 38, 38, 0.2);
+      border: 1px solid #ef4444;
+      color: #fecaca;
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 0.78rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    .alert-banner.show { display: block; }
+
+    /* Viewport & PCV Cutaway Overlay */
+    .stage-wrap {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: radial-gradient(circle at 50% 35%, #162542 0%, #09101d 100%);
+      overflow: hidden;
+    }
+    #canvas3d {
+      width: 100%;
+      height: 100%;
+      display: block;
+      min-height: 520px;
+    }
+    .cam-bar {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      z-index: 10;
+    }
+    .legend-bar {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background: rgba(11, 18, 32, 0.86);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 0.72rem;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      backdrop-filter: blur(6px);
+      z-index: 10;
+    }
+    .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+
+    /* Live PCV-101 Cutaway Panel (PiP in 3D view + Full view) */
+    .pcv-pip {
+      position: absolute;
+      right: 14px;
+      bottom: 14px;
+      width: 440px;
+      max-width: calc(100% - 28px);
+      background: rgba(11, 18, 32, 0.94);
+      border: 1px solid #38bdf8;
+      border-radius: 12px;
+      padding: 10px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.55);
+      z-index: 15;
+    }
+    .pcv-pip-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .pcv-canvas {
+      width: 100%;
+      height: 215px;
+      border-radius: 8px;
+      background: #070d18;
+      border: 1px solid #1e3150;
+      display: block;
+    }
+    .pcv-stats {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      color: #cbd5e1;
+      margin-top: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Dedicated Full PCV View & Engineering Overview View */
+    .view-section { display: none; padding: 20px; max-width: 1420px; margin: 0 auto; }
+    .view-section.active { display: block; }
+    #view-sim.active { display: grid; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; margin-bottom: 18px; }
+    .eng-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .eng-card h3 { color: var(--accent); font-size: 0.98rem; margin-bottom: 10px; }
+    .eng-card img {
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+    }
+    table.data-tbl {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+      margin-top: 8px;
+    }
+    table.data-tbl th, table.data-tbl td {
+      border: 1px solid var(--border);
+      padding: 6px 8px;
+      text-align: left;
+    }
+    table.data-tbl th { background: #162642; color: var(--accent); }
+    table.data-tbl tr:nth-child(even) { background: rgba(255,255,255,0.02); }
+    .badge {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 99px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: #0c4a6e;
+      color: #7dd3fc;
+    }
+    .badge.ok { background: #14532d; color: #86efac; }
+    .badge.red { background: #7f1d1d; color: #fca5a5; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>GDRA Rinchnach (2 × 100 % Skidbauweise) – Interaktive 3D-Strömungssimulation</h1>
+      <span>Erdgas H (DVGW G 260) | p₁ = 40–60 → p₂ = 30 bar(ü) | 5–15 kg/s | Warmwasser 90/70 °C inkl. W-SAV | CL 800 mm</span>
+    </div>
+    <nav class="tabs">
+      <button id="tab-sim" class="active" onclick="switchTab('sim')">3D-Skid &amp; Live-Strömung</button>
+      <button id="tab-pcv" onclick="switchTab('pcv')">Regler PCV-101 Detail-Schnitt</button>
+      <button id="tab-eng" onclick="switchTab('eng')">Engineering-Daten &amp; Artefakte</button>
+    </nav>
+  </header>
+
+  <!-- ================= TAB 1: INTERACTIVE 3D SIMULATION ================= -->
+  <section id="view-sim" class="active">
+    <aside class="sidebar">
+      <div class="card">
+        <h2>Betriebsfälle (spec.md)</h2>
+        <div class="preset-grid">
+          <button class="preset-btn active" id="pre-A" onclick="applyPreset('A')">Fall A: Max Heizl.</button>
+          <button class="preset-btn" id="pre-B" onclick="applyPreset('B')">Fall B: Max Vol.</button>
+          <button class="preset-btn" id="pre-C" onclick="applyPreset('C')">Fall C: Teillast</button>
+          <button class="preset-btn" id="pre-N" onclick="applyPreset('N')">Fall N: Nominal</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Prozessparameter (Gasseite)</h2>
+        <div class="slider-row">
+          <label><span>Massenstrom ṁ</span><strong id="lbl-m">15,0 kg/s</strong></label>
+          <input type="range" id="sl-m" min="5" max="15" step="0.5" value="15" oninput="updateSim()" />
+        </div>
+        <div class="slider-row">
+          <label><span>Eingangsdruck p₁</span><strong id="lbl-p1">60,0 bar(ü)</strong></label>
+          <input type="range" id="sl-p1" min="40" max="60" step="1" value="60" oninput="updateSim()" />
+        </div>
+        <div class="slider-row">
+          <label><span>Eingangstemperatur T₁</span><strong id="lbl-t1">0,0 °C</strong></label>
+          <input type="range" id="sl-t1" min="0" max="15" step="0.5" value="0" oninput="updateSim()" />
+        </div>
+
+        <label style="font-size:0.76rem;color:var(--muted);display:block;margin-top:6px;">Aktive Prozessschiene (2 × 100 %)</label>
+        <div class="toggle-row">
+          <button id="btn-trA" class="toggle-btn active" onclick="setTrain('A')">Schiene A (Betrieb)</button>
+          <button id="btn-trB" class="toggle-btn" onclick="setTrain('B')">Schiene B (Reserve)</button>
+        </div>
+
+        <label style="font-size:0.76rem;color:var(--muted);display:block;margin-top:8px;">Gasvorwärmung (WW 90/70 °C + W-SAV)</label>
+        <div class="toggle-row">
+          <button id="btn-ph-on" class="toggle-btn active" onclick="setPreheat(true)">Vorwärmung AN</button>
+          <button id="btn-ph-off" class="toggle-btn" onclick="setPreheat(false)">AUS (JT-Vereisung)</button>
+        </div>
+      </div>
+
+      <div id="freeze-alert" class="alert-banner">
+        ⚠ HYDRAT- &amp; VEREISUNGSGEFAHR! Ausgangstemperatur T₂ unter 0 °C durch Joule-Thomson-Abkühlung (μ_JT ≈ 0,49 K/bar). Gasvorwärmung E-101 aktivieren!
+      </div>
+
+      <div class="card">
+        <h2>Live-Ergebnisse (CoolProp-kalibriert)</h2>
+        <div class="kpi-grid">
+          <div class="kpi"><div class="lbl">Normvolumenstrom</div><div class="val" id="kpi-qn">68.723 Nm³/h</div></div>
+          <div class="kpi" id="kpi-t2-box"><div class="lbl">Ausgangstemp. T₂</div><div class="val" id="kpi-t2">5,0 °C</div></div>
+          <div class="kpi"><div class="lbl">Vorwärmtemp. T_pre</div><div class="val" id="kpi-tpre">19,6 °C</div></div>
+          <div class="kpi"><div class="lbl">JT-Abkühlung ΔT_JT</div><div class="val" id="kpi-dtjt">-14,6 K</div></div>
+          <div class="kpi"><div class="lbl">Heizleistung Q̇</div><div class="val" id="kpi-q">782,4 kW</div></div>
+          <div class="kpi"><div class="lbl">Warmwasser (90/70)</div><div class="val" id="kpi-vhw">37,4 m³/h</div></div>
+          <div class="kpi"><div class="lbl">Reglerhub PCV-101</div><div class="val" id="kpi-hub">29,1 %</div></div>
+          <div class="kpi"><div class="lbl">Schallpegel (1 m S1)</div><div class="val" id="kpi-lpa">59,0 dB(A)</div></div>
+          <div class="kpi"><div class="lbl">v_Gas DN200 Ein</div><div class="val" id="kpi-v1">9,2 m/s</div></div>
+          <div class="kpi"><div class="lbl">v_Gas DN200 Aus</div><div class="val" id="kpi-v2">17,5 m/s</div></div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="stage-wrap">
+      <div class="cam-bar">
+        <button class="cam-btn" onclick="setCam('iso')">Isometrie</button>
+        <button class="cam-btn" onclick="setCam('top')">Draufsicht</button>
+        <button class="cam-btn" onclick="setCam('pcv')">Regler PCV-101 Zoom</button>
+        <button class="cam-btn" onclick="setCam('wsav')">Warmwasser / W-SAV</button>
+        <button class="cam-btn" onclick="togglePip()">Regler-Schnitt An/Aus</button>
+      </div>
+
+      <canvas id="canvas3d"></canvas>
+
+      <div class="legend-bar">
+        <span><i class="dot" style="background:#38bdf8"></i>Gas kalt (0 °C)</span>
+        <span><i class="dot" style="background:#fb923c"></i>Gas vorgewärmt (~20 °C)</span>
+        <span><i class="dot" style="background:#2dd4bf"></i>Gas geregelt (30 bar, ≥ 5 °C)</span>
+        <span><i class="dot" style="background:#93c5fd"></i>Vereisung (&lt; 0 °C)</span>
+        <span><i class="dot" style="background:#ef4444"></i>Warmwasser VL (90 °C)</span>
+        <span><i class="dot" style="background:#a855f7"></i>Warmwasser RL (70 °C)</span>
+      </div>
+
+      <!-- Live PCV-101 Cutaway PiP -->
+      <div class="pcv-pip" id="pcv-pip">
+        <div class="pcv-pip-header">
+          <span>LIVE-SCHNITT: GASDRUCKREGLER <span id="pip-tag">PCV-101A</span> (HON 512 + S1)</span>
+          <span class="badge" id="pip-badge">Hub 29,1 %</span>
+        </div>
+        <canvas id="pcvCanvasPip" class="pcv-canvas" width="520" height="255"></canvas>
+        <div class="pcv-stats">
+          <span id="pip-p">p₁=60 → p₂=30 bar(ü)</span>
+          <span id="pip-t">T_pre=19,6 → T₂=5,0 °C</span>
+          <span id="pip-kg">K_G=2269 / 7810</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TAB 2: FULL PCV-101 CUTAWAY ================= -->
+  <section id="view-pcv" class="view-section">
+    <div class="eng-card">
+      <h3>Dynamische Schnittansicht: Gasdruckregelgerät HON 512 DN 100/200 mit S1-Schalldämpfer (<span id="full-tag">PCV-101A</span>)</h3>
+      <p style="font-size:0.86rem;color:var(--muted);margin-bottom:12px;">
+        Visualisierung des axialen Stellglied-Hubs (Kegelbewegung), der Drosselspalt-Strömungsbeschleunigung, des Druckabbaus (p₁ → p₂ = 30 bar(ü)), des S1-Lochkegel-Schalldämpfers und der realen Joule-Thomson-Abkühlung in Echtzeit. Ändern Sie die Schieberegler oder Betriebsfälle direkt hier:
+      </p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px;align-items:center;">
+        <button class="preset-btn" onclick="applyPreset('A')">Fall A (29,1 % Hub)</button>
+        <button class="preset-btn" onclick="applyPreset('B')">Fall B (49,9 % Hub – Max)</button>
+        <button class="preset-btn" onclick="applyPreset('C')">Fall C (9,7 % Hub – Min)</button>
+        <button class="preset-btn" onclick="applyPreset('N')">Fall N (23,5 % Hub)</button>
+        <button class="toggle-btn" id="btn-full-ph" onclick="setPreheat(!state.preheat)">Vorwärmung umschalten</button>
+      </div>
+      <canvas id="pcvCanvasFull" style="width:100%;height:430px;border-radius:10px;background:#070d18;border:1px solid #253657;display:block;"></canvas>
+      <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin-top:12px;">
+        <div class="kpi"><div class="lbl">Ventilhub / Öffnung</div><div class="val" id="f-hub">29,1 %</div></div>
+        <div class="kpi"><div class="lbl">Drosselspalt-Weite</div><div class="val" id="f-gap">11,6 mm</div></div>
+        <div class="kpi"><div class="lbl">Strömungsgeschw. Spalt</div><div class="val" id="f-vgap">198 m/s</div></div>
+        <div class="kpi"><div class="lbl">Druckverhältnis p₁/p₂</div><div class="val" id="f-pr">1,97</div></div>
+        <div class="kpi"><div class="lbl">Temperatur T_pre → T₂</div><div class="val" id="f-temp">19,6 → 5,0 °C</div></div>
+        <div class="kpi"><div class="lbl">Schallpegel mit S1+Iso</div><div class="val" id="f-lpa">59,0 dB(A)</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TAB 3: ENGINEERING OVERVIEW & ARTIFACTS ================= -->
+  <section id="view-eng" class="view-section">
+    <div class="grid-2">
+      <div class="eng-card">
+        <h3>Marketing-Visualisierung (Außenaufstellung Rinchnach / Bayerischer Wald)</h3>
+        <img src="assets/gdra_marketing_iso.png" alt="Marketing Rendering GDRA Rinchnach" />
+      </div>
+      <div class="eng-card">
+        <h3>R&amp;I-Fließbild (P&amp;ID nach DIN EN ISO 10628-2, VectorCraft)</h3>
+        <img src="assets/ri_fliessbild.png" alt="R&I-Fließbild GDRA Rinchnach" />
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="eng-card">
+        <h3>3D-CAD-Skidmodell (SolidCraft – 0 Kollisionen, CL = 800 mm)</h3>
+        <img src="assets/view_iso.png" alt="SolidCraft 3D Skid Ansicht" />
+      </div>
+      <div class="eng-card">
+        <h3>Auslegungs- &amp; Sicherheitskennwerte (SSOT: master_data.json)</h3>
+        <table class="data-tbl">
+          <thead><tr><th>Betriebsfall</th><th>p₁ / T₁ / ṁ</th><th>T₂ (ohne VW)</th><th>Q̇_Vorwärmung</th><th>V̇_WW (90/70)</th><th>Reglerhub</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Fall A</strong> (Max Heizl.)</td><td>60 bar / 0 °C / 15 kg/s</td><td style="color:#f87171">−17,2 °C</td><td><strong>782,4 kW</strong></td><td>37,4 m³/h</td><td>29,1 %</td></tr>
+            <tr><td><strong>Fall B</strong> (Max Vol.)</td><td>40 bar / 15 °C / 15 kg/s</td><td>+10,0 °C</td><td>0,0 kW</td><td>0,0 m³/h</td><td><strong>49,9 %</strong></td></tr>
+            <tr><td><strong>Fall C</strong> (Teillast)</td><td>60 bar / 15 °C / 5 kg/s</td><td style="color:#f87171">−0,1 °C</td><td>59,9 kW</td><td>2,9 m³/h</td><td><strong>9,7 %</strong></td></tr>
+            <tr><td><strong>Fall N</strong> (Nominal)</td><td>50 bar / 8 °C / 10 kg/s</td><td style="color:#f87171">−2,6 °C</td><td>177,7 kW</td><td>8,5 m³/h</td><td>23,5 %</td></tr>
+          </tbody>
+        </table>
+        <table class="data-tbl" style="margin-top:12px;">
+          <thead><tr><th>Sicherheit / Skid-Merkmal</th><th>Ausführung / Norm</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Druckstaffelung DVGW G 491</td><td>Regler 30,0 | Mon. 32,0 | SBV 33,5 | SAV 35,0 ≤ MOP_d 36 bar</td><td><span class="badge ok">KONFORM</span></td></tr>
+            <tr><td>W-SAV Gasübertritt (DVGW G 499)</td><td>2× HON 790 DN 100 (PS 160 bar, p_ds = 8,0 bar) vor Gegenflansch</td><td><span class="badge ok">KONFORM</span></td></tr>
+            <tr><td>Modulares Transportkonzept (StVZO)</td><td>SKID-01A (8,8×2,4 m) + SKID-01B (8,8×2,0 m) ≤ 2,55 m</td><td><span class="badge ok">STANDARD-LKW</span></td></tr>
+            <tr><td>Frostschutz Rinchnach (−20 °C)</td><td>40 Vol.-% Ethylenglykol / 60 % Wasser (Gefrierpunkt −26,7 °C)</td><td><span class="badge ok">GESICHERT</span></td></tr>
+            <tr><td>3D-Druck OrcaSlicer (1:50)</td><td>422 Schichten, 10h 38m, 112,8 g PLA, .3mf = 1,62 MB</td><td><span class="badge ok">GESLICT</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+    // =========================================================================
+    // 1. REAL-GAS PHYSICS ENGINE (CALIBRATED TO COOLPROP HEOS RESULTS)
+    // =========================================================================
+    const state = {
+      m_dot: 15.0,
+      p1: 60.0,
+      T1: 0.0,
+      p2: 30.0,
+      train: 'A',
+      preheat: true,
+      // Computed outputs
+      Qn: 68723,
+      T_pre: 19.6,
+      T2: 5.0,
+      dT_JT: -14.6,
+      Q_kW: 782.4,
+      V_hw: 37.4,
+      KG_req: 2269,
+      hub_pct: 29.1,
+      v1: 9.2,
+      v2: 17.5,
+      v_gap: 198,
+      LpA: 59.0,
+    };
+    window.state = state;
+
+    const RHO_N = 0.7858;
+    const KG_MAX = 7810.0; // HON 512 DN 100/200 + S1 Silencer
+    const A_200_IN = Math.PI * Math.pow(0.2031 / 2, 2);
+    const A_200_OUT = Math.PI * Math.pow(0.2065 / 2, 2);
+
+    function computePhysics() {
+      const { m_dot, p1, T1, p2, preheat } = state;
+      const p1_a = p1 + 1.01325;
+      const p2_a = p2 + 1.01325;
+      const dp = p1 - p2;
+
+      // Real-gas JT coefficient fit to CoolProp HEOS (Erdgas H, 30-60 bar, 0-20 °C):
+      // mu_JT ~ 0.56 - 0.004 * T_avg - 0.0012 * (p1 - 40)
+      const mu_jt_cold = 0.573 - 0.0038 * T1 - 0.0010 * (p1 - 40);
+      const T2_no_pre = T1 - mu_jt_cold * dp;
+
+      let T_pre = T1;
+      let T2 = T2_no_pre;
+      let Q_kW = 0.0;
+      if (preheat && T2_no_pre < 5.0) {
+        // Exact preheat temp to hit T2 = 5.0 °C (matches CoolProp: 60->30 => 19.6 °C, 50->30 => 15.0 °C)
+        const mu_jt_warm = 0.502 - 0.0008 * (p1 - 40);
+        T_pre = 5.0 + mu_jt_warm * dp;
+        // Real-gas cp at p1 (approx 2.66 kJ/kgK at 60 bar, 2.52 at 50 bar, 2.40 at 40 bar)
+        const cp_gas = 2.40 + 0.013 * (p1 - 40) - 0.004 * T1;
+        Q_kW = Math.max(0, m_dot * cp_gas * (T_pre - T1));
+        T2 = 5.0;
+      }
+
+      const dT_JT = T2 - T_pre;
+      const Qn = (m_dot / RHO_N) * 3600.0;
+
+      // Real-gas Z & densities (calibrated to CoolProp)
+      const Z1 = 0.913 - 0.0035 * (p1 - 40) + 0.0019 * (T_pre - 15);
+      const Z2 = 0.928 + 0.0008 * (T2 - 5);
+      const R_spec = 8314.46 / 17.564;
+      const rho_pre = (p1_a * 1e5) / (Z1 * R_spec * (T_pre + 273.15));
+      const rho_2 = (p2_a * 1e5) / (Z2 * R_spec * (T2 + 273.15));
+
+      const v1 = (m_dot / rho_pre) / A_200_IN;
+      const v2 = (m_dot / rho_2) / A_200_OUT;
+
+      // DIN EN 334 KG sizing
+      const f_corr = Math.sqrt(0.83 / RHO_N) * Math.sqrt(273.15 / (T_pre + 273.15));
+      const KG_req = (p2_a <= 0.5 * p1_a)
+        ? Qn / (0.5 * p1_a * f_corr)
+        : Qn / (Math.sqrt((p1_a - p2_a) * p2_a) * f_corr);
+      const hub_pct = Math.min(100, Math.max(2, (KG_req / KG_MAX) * 100.0));
+
+      // Hot water flow for 90/70 °C (40% MEG: rho=1018.4, cp=3694.4)
+      const m_hw = (Q_kW * 1000.0) / (3694.4 * 20.0);
+      const V_hw = (m_hw / 1018.4) * 3600.0;
+
+      // Throttle gap velocity (m/s, subsonic to sonic ~390 m/s)
+      const pr = p1_a / p2_a;
+      const c_sound = 408.0 * Math.sqrt((T_pre + 273.15) / 293.15);
+      const M_vc = Math.min(1.0, Math.sqrt(Math.max(0.05, (2 / 0.31) * (Math.pow(pr, 0.31 / 1.31) - 1))));
+      const v_gap = M_vc * c_sound;
+
+      // IEC 60534-8-3 noise (with S1 + 60 mm acoustic insulation)
+      const LpA = 34.0 + 10.0 * Math.log10(m_dot) + 32.0 * Math.log10(Math.max(1.05, pr)) + 4.2;
+
+      Object.assign(state, { Qn, T_pre, T2, dT_JT, Q_kW, V_hw, KG_req, hub_pct, v1, v2, v_gap, LpA });
+    }
+
+    function tempToColorHex(tempC) {
+      // -20 °C icy blue -> 0 °C cold blue -> 5 °C teal -> 20 °C warm orange
+      if (tempC < 0) return 0x93c5fd;
+      if (tempC < 6) return 0x2dd4bf;
+      if (tempC < 13) return 0x38bdf8;
+      return 0xfb923c;
+    }
+    function tempToCss(tempC) {
+      if (tempC < 0) return '#93c5fd';
+      if (tempC < 6) return '#2dd4bf';
+      if (tempC < 13) return '#38bdf8';
+      return '#fb923c';
+    }
+
+    // =========================================================================
+    // 2. THREE.JS 3D SKID SCENE (EXACT COORDINATES FROM master_data.json)
+    // Scale: 1 Three.js unit = 1 meter (1000 mm). Three.js Y = CAD Z (Up), Three.js Z = -CAD Y
+    // =========================================================================
+    const canvas3d = document.getElementById('canvas3d');
+    const renderer = new THREE.WebGLRenderer({ canvas: canvas3d, antialias: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0b1526);
+    scene.fog = new THREE.Fog(0x0b1526, 20, 48);
+
+    const camera = new THREE.PerspectiveCamera(42, 16 / 10, 0.1, 100);
+    camera.position.set(4.6, 5.2, 8.6);
+
+    const controls = new OrbitControls(camera, canvas3d);
+    controls.target.set(4.4, 0.9, 0.2);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.06;
+
+    // Lighting
+    scene.add(new THREE.AmbientLight(0xdbeafe, 0.65));
+    const sun = new THREE.DirectionalLight(0xfff7ed, 1.35);
+    sun.position.set(10, 14, 9);
+    sun.castShadow = true;
+    sun.shadow.mapSize.set(2048, 2048);
+    scene.add(sun);
+    const fill = new THREE.DirectionalLight(0x38bdf8, 0.45);
+    fill.position.set(-8, 5, -7);
+    scene.add(fill);
+
+    // Subtle ground grid
+    const grid = new THREE.GridHelper(32, 32, 0x1e3a5f, 0x132238);
+    grid.position.set(4.4, -0.31, 0);
+    scene.add(grid);
+
+    // Coordinate helper: CAD (x_mm, y_mm, z_mm) -> Three.js (x_m, z_m, -y_m)
+    const p3 = (x, y, z) => new THREE.Vector3(x / 1000, z / 1000, -y / 1000);
+
+    // Materials
+    const matConcrete = new THREE.MeshStandardMaterial({ color: 0x64748b, roughness: 0.9 });
+    const matSkidA    = new THREE.MeshStandardMaterial({ color: 0x334155, metalness: 0.65, roughness: 0.45 });
+    const matSkidB    = new THREE.MeshStandardMaterial({ color: 0x3f4e63, metalness: 0.65, roughness: 0.45 });
+    const matGasHD    = new THREE.MeshStandardMaterial({ color: 0x1d5b96, metalness: 0.5, roughness: 0.32 });
+    const matGasMD    = new THREE.MeshStandardMaterial({ color: 0x0f766e, metalness: 0.5, roughness: 0.32 });
+    const matRed      = new THREE.MeshStandardMaterial({ color: 0xdc2626, metalness: 0.35, roughness: 0.35 });
+    const matWWVL     = new THREE.MeshStandardMaterial({ color: 0xb91c1c, metalness: 0.4, roughness: 0.38 });
+    const matWWRL     = new THREE.MeshStandardMaterial({ color: 0x6d28d9, metalness: 0.4, roughness: 0.38 });
+    const matVent     = new THREE.MeshStandardMaterial({ color: 0xd97706, metalness: 0.45, roughness: 0.38 });
+    const matSteel    = new THREE.MeshStandardMaterial({ color: 0xcbd5e1, metalness: 0.8, roughness: 0.22 });
+    const matSupport  = new THREE.MeshStandardMaterial({ color: 0x475569, metalness: 0.6, roughness: 0.5 });
+
+    function addBox(x1, x2, y1, y2, z1, z2, mat) {
+      const geo = new THREE.BoxGeometry((x2 - x1) / 1000, (z2 - z1) / 1000, (y2 - y1) / 1000);
+      const m = new THREE.Mesh(geo, mat);
+      m.position.copy(p3((x1 + x2) / 2, (y1 + y2) / 2, (z1 + z2) / 2));
+      m.castShadow = true; m.receiveShadow = true;
+      scene.add(m);
+      return m;
+    }
+    function addPipe(a, b, d_mm, mat) {
+      const va = p3(...a), vb = p3(...b);
+      const len = va.distanceTo(vb);
+      const geo = new THREE.CylinderGeometry(d_mm / 2000, d_mm / 2000, len, 20);
+      const m = new THREE.Mesh(geo, mat);
+      m.position.copy(va).add(vb).multiplyScalar(0.5);
+      m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), vb.clone().sub(va).normalize());
+      m.castShadow = true; m.receiveShadow = true;
+      scene.add(m);
+      return m;
+    }
+
+    // Foundation & Modular Skids
+    addBox(-500, 9300, -2900, 2500, -300, 0, matConcrete);
+    addBox(0, 8800, -2400, -15, 0, 200, matSkidA);
+    addBox(0, 8800, 15, 2000, 0, 200, matSkidB);
+    // Split seam glow strip
+    addBox(0, 8800, -15, 15, 195, 204, new THREE.MeshBasicMaterial({ color: 0x38bdf8 }));
+
+    // Lifting lugs
+    for (const [lx, ly] of [[1100,-2380],[7700,-2380],[1100,-35],[7700,-35],[1100,35],[7700,35],[1100,1980],[7700,1980]]) {
+      addBox(lx - 80, lx + 80, ly - 20, ly + 20, 180, 360, matSteel);
+    }
+
+    const CL = 800;
+    // Inlet & Outlet underground risers + headers
+    addPipe([-1400,0,-1200], [-950,0,-1200], 219, matGasHD);
+    addPipe([-950,0,-1200], [-950,0,CL], 219, matGasHD);
+    addPipe([-950,0,CL], [850,0,CL], 219, matGasHD);
+    addPipe([-520,0,CL], [-280,0,CL], 295, matVent); // IJ-101 KKS amber
+    addPipe([100,0,CL], [450,0,CL], 315, matGasHD);  // XV-101
+    addPipe([850,-800,CL], [850,800,CL], 219, matGasHD);
+
+    addPipe([7900,-800,CL], [7900,800,CL], 219, matGasMD);
+    addPipe([7900,0,CL], [9750,0,CL], 219, matGasMD);
+    addPipe([8200,0,CL], [8550,0,CL], 300, matGasMD); // XV-104
+    addPipe([8980,0,CL], [9220,0,CL], 280, matVent);  // IJ-102 KKS
+    addPipe([9750,0,CL], [9750,0,-1200], 219, matGasMD);
+    addPipe([9750,0,-1200], [10200,0,-1200], 219, matGasMD);
+
+    // Store actuator indicator meshes for PCV-101A/B so their 3D dome indicator moves too!
+    const pcvMarkers = {};
+    const mdPipes = {};
+
+    for (const [tr, yt] of [['A', -800], ['B', 800]]) {
+      addPipe([850,yt,CL], [4850,yt,CL], 219, matGasHD);
+      addPipe([4850,yt,CL], [6050,yt,CL], 114, matGasHD);
+      const mdMat = matGasMD.clone();
+      mdPipes[tr] = addPipe([6050,yt,CL], [7900,yt,CL], 219, mdMat);
+      // Supports
+      for (const sx of [850, 2100, 3150, 4350, 5525, 7900]) {
+        addBox(sx - 60, sx + 60, yt - 130, yt + 130, 200, 540, matSupport);
+      }
+      // XV-102
+      addPipe([1100,yt,CL], [1450,yt,CL], 310, matGasHD);
+      addPipe([1275,yt,CL], [1275,yt,CL+360], 65, matGasHD);
+      addPipe([1275,yt,CL+345], [1275,yt,CL+385], 320, matSteel);
+      // F-101 Filter
+      addPipe([2100,yt,320], [2100,yt,1900], 406, matGasHD);
+      addPipe([2100,yt,1880], [2100,yt,1960], 470, matSteel);
+      // E-101 Preheater
+      addPipe([2860,yt,CL], [4640,yt,CL], 508, matGasHD);
+      addPipe([2830,yt,CL], [2910,yt,CL], 580, matSteel);
+      addPipe([4590,yt,CL], [4670,yt,CL], 580, matSteel);
+      // SSV-101 (red trip box)
+      addPipe([4990,yt,CL], [5260,yt,CL], 195, matGasHD);
+      addBox(5035, 5215, yt - 70, yt + 70, CL + 100, CL + 290, matRed);
+      // PCV-102 Monitor
+      addPipe([5390,yt,CL], [5660,yt,CL], 210, matGasHD);
+      addPipe([5525,yt,CL+80], [5525,yt,CL+270], 240, matGasHD);
+      // PCV-101 Active Regulator + S1 Silencer + dynamic glowing stroke ring
+      addPipe([5765,yt,CL], [6280,yt,CL], 255, matGasHD);
+      addPipe([5900,yt,CL+90], [5900,yt,CL+310], 280, matGasHD);
+      const ring = new THREE.Mesh(
+        new THREE.TorusGeometry(0.18, 0.032, 12, 24),
+        new THREE.MeshBasicMaterial({ color: 0x38bdf8 })
+      );
+      ring.rotation.x = Math.PI / 2;
+      ring.position.copy(p3(5900, yt, CL + 210));
+      scene.add(ring);
+      pcvMarkers[tr] = ring;
+      // XV-103
+      addPipe([7100,yt,CL], [7450,yt,CL], 295, mdMat);
+      addPipe([7275,yt,CL], [7275,yt,CL+360], 65, mdMat);
+      addPipe([7275,yt,CL+345], [7275,yt,CL+385], 320, matSteel);
+      // Vent pipes
+      addPipe([2650,yt,CL+110], [2650,yt,2300], 60, matVent);
+      addPipe([6650,yt,CL+110], [6650,yt,2300], 60, matVent);
+      addPipe([2650,yt,2300], [6650,yt,2300], 60, matVent);
+    }
+    // Vent Cross Header + Ausblasekamin
+    addPipe([6650,-800,2300], [6650,800,2300], 60, matVent);
+    addPipe([6650,0,2300], [6650,0,3800], 89, matVent);
+    addPipe([6650,0,3780], [6650,0,3900], 150, matVent);
+
+    // Hot-Water VL (red, X=3350) & RL (purple, X=4050) + W-SAVs SSV-201/202 + TCV-201A/B
+    for (const [xw, matW] of [[3350, matWWVL], [4050, matWWRL]]) {
+      addPipe([xw,-2400,600], [xw,-1600,600], 114, matW);
+      addPipe([xw,-2415,600], [xw,-2385,600], 225, matSteel); // Counter-flange BL
+      addPipe([xw,-2320,600], [xw,-2160,600], 215, matW);     // W-SAV HON 790
+      addBox(xw - 80, xw + 80, -2310, -2170, 725, 905, matRed); // W-SAV trip head
+      addPipe([xw,-1600,600], [xw,-1600,420], 114, matW);
+      addPipe([xw,-1600,420], [xw,800,420], 114, matW);
+      addPipe([xw,-800,420], [xw,-800,560], 114, matW);
+      addPipe([xw,800,420], [xw,800,560], 114, matW);
+    }
+    for (const yv of [-1320, 280]) {
+      addPipe([3350,yv,490], [3350,yv,720], 50, matSteel);
+      addPipe([3350,yv,710], [3350,yv,805], 250, new THREE.MeshStandardMaterial({ color: 0x16a34a, roughness: 0.4 }));
+    }
+    // ATEX Cabinet JB-01
+    addBox(6900, 7700, -2250, -1850, 650, 1600, matSteel);
+    addBox(6980, 7060, -2090, -2010, 200, 650, matSupport);
+    addBox(7540, 7620, -2090, -2010, 200, 650, matSupport);
+
+    // =========================================================================
+    // 3. LIVE 3D FLOW PARTICLES (GAS + HOT WATER WITH TEMPERATURE COLORING)
+    // =========================================================================
+    function buildCurve(pts) {
+      return new THREE.CatmullRomCurve3(pts.map(p => p3(...p)), false, 'catmullrom', 0.08);
+    }
+    const gasPaths = {
+      A: buildCurve([[-1400,0,-1200],[-950,0,-1200],[-950,0,CL],[850,0,CL],[850,-800,CL],[2100,-800,CL],[3750,-800,CL],[5900,-800,CL],[7900,-800,CL],[7900,0,CL],[9750,0,CL],[9750,0,-1200],[10200,0,-1200]]),
+      B: buildCurve([[-1400,0,-1200],[-950,0,-1200],[-950,0,CL],[850,0,CL],[850,800,CL],[2100,800,CL],[3750,800,CL],[5900,800,CL],[7900,800,CL],[7900,0,CL],[9750,0,CL],[9750,0,-1200],[10200,0,-1200]]),
+    };
+    const wwPaths = {
+      A: {
+        vl: buildCurve([[3350,-2400,600],[3350,-1600,600],[3350,-1600,420],[3350,-800,420],[3350,-800,560]]),
+        rl: buildCurve([[4050,-800,560],[4050,-800,420],[4050,-1600,420],[4050,-1600,600],[4050,-2400,600]]),
+      },
+      B: {
+        vl: buildCurve([[3350,-2400,600],[3350,-1600,600],[3350,-1600,420],[3350,800,420],[3350,800,560]]),
+        rl: buildCurve([[4050,800,560],[4050,800,420],[4050,-1600,420],[4050,-1600,600],[4050,-2400,600]]),
+      },
+    };
+
+    const N_GAS = 64, N_WW = 26;
+    const pGeo = new THREE.SphereGeometry(0.145, 10, 10);
+    const gasParticles = Array.from({ length: N_GAS }, (_, i) => {
+      const m = new THREE.Mesh(pGeo, new THREE.MeshBasicMaterial({ color: 0x38bdf8 }));
+      scene.add(m);
+      return { mesh: m, u: i / N_GAS };
+    });
+    const wwGeo = new THREE.SphereGeometry(0.095, 8, 8);
+    const wwVLParticles = Array.from({ length: N_WW }, (_, i) => {
+      const m = new THREE.Mesh(wwGeo, new THREE.MeshBasicMaterial({ color: 0xff3b3b }));
+      scene.add(m);
+      return { mesh: m, u: i / N_WW };
+    });
+    const wwRLParticles = Array.from({ length: N_WW }, (_, i) => {
+      const m = new THREE.Mesh(wwGeo, new THREE.MeshBasicMaterial({ color: 0xc084fc }));
+      scene.add(m);
+      return { mesh: m, u: i / N_WW };
+    });
+
+    // =========================================================================
+    // 4. REAL-TIME PCV-101 CUTAWAY ANIMATION (VALVE PLUG + THROTTLE GAP FLOW)
+    // =========================================================================
+    const cutawayParticles = Array.from({ length: 48 }, () => ({
+      x: Math.random(),
+      lane: (Math.random() - 0.5) * 2, // -1..+1
+    }));
+
+    function drawPCVCutaway(canvas, dt) {
+      if (!canvas || canvas.offsetParent === null) return;
+      const ctx = canvas.getContext('2d');
+      const W = canvas.width, H = canvas.height;
+      ctx.clearRect(0, 0, W, H);
+
+      // Background subtle grid
+      ctx.fillStyle = '#070e1a';
+      ctx.fillRect(0, 0, W, H);
+
+      const cy = H * 0.57;
+      const openFrac = state.hub_pct / 100.0; // 0.09 .. 0.50 .. 1.0
+      // Valve plug lift (in pixels): closed = seat at cy, max open = lifted up
+      const maxLift = H * 0.16;
+      const lift = 4 + openFrac * maxLift;
+      const pipeH = H * 0.24;
+      const xSeat = W * 0.48;
+
+      // Pressure chambers fill
+      const preCol = tempToCss(state.T_pre);
+      const outCol = tempToCss(state.T2);
+      ctx.fillStyle = 'rgba(29, 91, 150, 0.28)';
+      ctx.fillRect(W * 0.04, cy - pipeH / 2, xSeat - W * 0.04, pipeH);
+      // Outlet expander (DN 100 -> DN 200 + S1 silencer)
+      ctx.beginPath();
+      ctx.moveTo(xSeat, cy - pipeH / 2);
+      ctx.lineTo(W * 0.72, cy - pipeH * 0.78);
+      ctx.lineTo(W * 0.96, cy - pipeH * 0.78);
+      ctx.lineTo(W * 0.96, cy + pipeH * 0.78);
+      ctx.lineTo(W * 0.72, cy + pipeH * 0.78);
+      ctx.lineTo(xSeat, cy + pipeH / 2);
+      ctx.closePath();
+      ctx.fillStyle = state.T2 < 0 ? 'rgba(147, 197, 253, 0.24)' : 'rgba(15, 118, 110, 0.28)';
+      ctx.fill();
+
+      // S1 Perforated Silencer Cage in outlet expander
+      ctx.strokeStyle = '#64748b';
+      ctx.lineWidth = 2;
+      ctx.setLineDash([4, 4]);
+      ctx.strokeRect(xSeat + W * 0.07, cy - pipeH * 0.45, W * 0.16, pipeH * 0.90);
+      ctx.setLineDash([]);
+      ctx.fillStyle = '#94a3b8';
+      ctx.font = `${Math.round(H * 0.048)}px Segoe UI, sans-serif`;
+      ctx.fillText('S1-Schalldämpfer', xSeat + W * 0.075, cy + pipeH * 0.68);
+
+      // Valve body walls
+      ctx.strokeStyle = '#cbd5e1';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(W * 0.04, cy - pipeH / 2); ctx.lineTo(xSeat - 20, cy - pipeH / 2);
+      ctx.moveTo(W * 0.04, cy + pipeH / 2); ctx.lineTo(xSeat + 10, cy + pipeH / 2);
+      ctx.lineTo(W * 0.72, cy + pipeH * 0.78); ctx.lineTo(W * 0.96, cy + pipeH * 0.78);
+      ctx.moveTo(xSeat + 20, cy - pipeH / 2); ctx.lineTo(W * 0.72, cy - pipeH * 0.78); ctx.lineTo(W * 0.96, cy - pipeH * 0.78);
+      ctx.stroke();
+
+      // Valve Seat Ring (fixed bottom orifice)
+      ctx.fillStyle = '#94a3b8';
+      ctx.fillRect(xSeat - 12, cy + pipeH * 0.12, 24, pipeH * 0.38);
+      const seatTopY = cy + pipeH * 0.12;
+
+      // Diaphragm Dome (HON 512 top actuator)
+      const domeY = H * 0.14;
+      const domeR = W * 0.13;
+      ctx.beginPath();
+      ctx.arc(xSeat, domeY + 14, domeR, Math.PI, 0);
+      ctx.closePath();
+      ctx.fillStyle = '#1e3a5f';
+      ctx.fill();
+      ctx.strokeStyle = '#38bdf8';
+      ctx.lineWidth = 2.5;
+      ctx.stroke();
+
+      // Moving Diaphragm Plate + Stem + Valve Plug (Stellglied)
+      const plugBottomY = seatTopY - lift;
+      const stemTopY = domeY + 14 - (lift - 4) * 0.55;
+      // Diaphragm membrane line
+      ctx.strokeStyle = '#fbbf24';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(xSeat - domeR + 4, domeY + 14);
+      ctx.quadraticCurveTo(xSeat, stemTopY - 8, xSeat + domeR - 4, domeY + 14);
+      ctx.stroke();
+      // Stem
+      ctx.strokeStyle = '#e2e8f0';
+      ctx.lineWidth = 5;
+      ctx.beginPath();
+      ctx.moveTo(xSeat, stemTopY);
+      ctx.lineTo(xSeat, plugBottomY - 10);
+      ctx.stroke();
+      // Tapered Valve Plug (Ventilkegel)
+      ctx.beginPath();
+      ctx.moveTo(xSeat - 22, plugBottomY - 22);
+      ctx.lineTo(xSeat + 22, plugBottomY - 22);
+      ctx.lineTo(xSeat + 12, plugBottomY);
+      ctx.lineTo(xSeat - 12, plugBottomY);
+      ctx.closePath();
+      ctx.fillStyle = '#38bdf8';
+      ctx.fill();
+      ctx.strokeStyle = '#ffffff';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // Throttle Gap Highlight & Flow Particles accelerating through gap!
+      const gapCenterY = (seatTopY + plugBottomY) / 2;
+      const speedBase = 0.16 + (state.m_dot / 15.0) * 0.25;
+      for (const p of cutawayParticles) {
+        const nearGap = Math.abs(p.x - 0.48) < 0.09;
+        const speedMul = nearGap ? (2.2 + (1.0 - openFrac) * 2.8) : (p.x > 0.55 ? 1.45 : 0.85);
+        p.x += dt * speedBase * speedMul;
+        if (p.x > 0.96) p.x = 0.04;
+
+        let py;
+        if (p.x < 0.40) {
+          py = cy + p.lane * (pipeH * 0.36);
+        } else if (p.x < 0.54) {
+          // Squeeze through the throttle gap between plugBottomY and seatTopY!
+          const t = Math.min(1, Math.abs(p.x - 0.48) / 0.08);
+          const halfGap = Math.max(2.5, lift * 0.42);
+          py = gapCenterY * (1 - t) + (cy + p.lane * pipeH * 0.36) * t + p.lane * halfGap * (1 - t);
+        } else {
+          const expand = Math.min(1, (p.x - 0.54) / 0.20);
+          py = gapCenterY * (1 - expand) + (cy + p.lane * pipeH * 0.60) * expand;
+        }
+        ctx.fillStyle = p.x < 0.47 ? preCol : (p.x < 0.54 ? '#fde047' : outCol);
+        ctx.beginPath();
+        ctx.arc(p.x * W, py, nearGap ? 3.2 : 3.8, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Sensing impulse line from downstream back to diaphragm dome
+      ctx.strokeStyle = '#94a3b8';
+      ctx.lineWidth = 1.5;
+      ctx.setLineDash([5, 4]);
+      ctx.beginPath();
+      ctx.moveTo(W * 0.86, cy - pipeH * 0.78);
+      ctx.lineTo(W * 0.86, domeY + 4);
+      ctx.lineTo(xSeat + domeR, domeY + 4);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // Live text annotations
+      const fSize = Math.round(H * 0.052);
+      ctx.font = `bold ${fSize}px Segoe UI, sans-serif`;
+      ctx.fillStyle = '#f8fafc';
+      ctx.fillText(`p₁ = ${state.p1.toFixed(0)} bar`, W * 0.05, cy - pipeH * 0.62);
+      ctx.fillStyle = preCol;
+      ctx.fillText(`T_pre = ${state.T_pre.toFixed(1)} °C`, W * 0.05, cy + pipeH * 0.78);
+
+      ctx.fillStyle = '#f8fafc';
+      ctx.fillText(`p₂ = ${state.p2.toFixed(0)} bar`, W * 0.76, cy - pipeH * 0.86);
+      ctx.fillStyle = outCol;
+      ctx.fillText(`T₂ = ${state.T2.toFixed(1)} °C`, W * 0.76, cy + pipeH * 0.96);
+
+      ctx.fillStyle = '#fde047';
+      ctx.fillText(`Drosselspalt: ${state.v_gap.toFixed(0)} m/s`, xSeat - W * 0.10, H * 0.94);
+      ctx.fillStyle = '#38bdf8';
+      ctx.fillText(`Stellglied-Hub: ${state.hub_pct.toFixed(1)} %`, xSeat - W * 0.11, domeY - 2);
+    }
+
+    // =========================================================================
+    // 5. UI BINDINGS & PRESETS
+    // =========================================================================
+    function syncUI() {
+      computePhysics();
+      document.getElementById('lbl-m').textContent = `${state.m_dot.toFixed(1).replace('.', ',')} kg/s`;
+      document.getElementById('lbl-p1').textContent = `${state.p1.toFixed(1).replace('.', ',')} bar(ü)`;
+      document.getElementById('lbl-t1').textContent = `${state.T1.toFixed(1).replace('.', ',')} °C`;
+
+      document.getElementById('kpi-qn').textContent = `${Math.round(state.Qn).toLocaleString('de-DE')} Nm³/h`;
+      document.getElementById('kpi-t2').textContent = `${state.T2.toFixed(1).replace('.', ',')} °C`;
+      document.getElementById('kpi-tpre').textContent = `${state.T_pre.toFixed(1).replace('.', ',')} °C`;
+      document.getElementById('kpi-dtjt').textContent = `${state.dT_JT.toFixed(1).replace('.', ',')} K`;
+      document.getElementById('kpi-q').textContent = `${state.Q_kW.toFixed(1).replace('.', ',')} kW`;
+      document.getElementById('kpi-vhw').textContent = `${state.V_hw.toFixed(1).replace('.', ',')} m³/h`;
+      document.getElementById('kpi-hub').textContent = `${state.hub_pct.toFixed(1).replace('.', ',')} %`;
+      document.getElementById('kpi-lpa').textContent = `${state.LpA.toFixed(1).replace('.', ',')} dB(A)`;
+      document.getElementById('kpi-v1').textContent = `${state.v1.toFixed(1).replace('.', ',')} m/s`;
+      document.getElementById('kpi-v2').textContent = `${state.v2.toFixed(1).replace('.', ',')} m/s`;
+
+      const freeze = state.T2 < 0.0;
+      document.getElementById('freeze-alert').classList.toggle('show', freeze);
+      const t2Box = document.getElementById('kpi-t2-box');
+      t2Box.classList.toggle('alert', freeze);
+      t2Box.classList.toggle('ok', !freeze && state.T2 >= 5.0);
+
+      // PiP & Full Cutaway labels
+      const tag = `PCV-101${state.train}`;
+      document.getElementById('pip-tag').textContent = tag;
+      document.getElementById('full-tag').textContent = tag;
+      document.getElementById('pip-badge').textContent = `Hub ${state.hub_pct.toFixed(1).replace('.', ',')} %`;
+      document.getElementById('pip-p').textContent = `p₁=${state.p1.toFixed(0)} → p₂=30 bar(ü)`;
+      document.getElementById('pip-t').textContent = `T_pre=${state.T_pre.toFixed(1)} → T₂=${state.T2.toFixed(1)} °C`;
+      document.getElementById('pip-kg').textContent = `K_G=${Math.round(state.KG_req)} / 7810`;
+
+      document.getElementById('f-hub').textContent = `${state.hub_pct.toFixed(1).replace('.', ',')} %`;
+      document.getElementById('f-gap').textContent = `${(state.hub_pct * 0.40).toFixed(1).replace('.', ',')} mm`;
+      document.getElementById('f-vgap').textContent = `${Math.round(state.v_gap)} m/s`;
+      document.getElementById('f-pr').textContent = `${((state.p1 + 1.013) / 31.013).toFixed(2).replace('.', ',')}`;
+      document.getElementById('f-temp').textContent = `${state.T_pre.toFixed(1)} → ${state.T2.toFixed(1)} °C`;
+      document.getElementById('f-lpa').textContent = `${state.LpA.toFixed(1).replace('.', ',')} dB(A)`;
+
+      // Update 3D downstream pipe frost tint & active PCV ring height
+      for (const tr of ['A', 'B']) {
+        const isActive = tr === state.train;
+        mdPipes[tr].material.color.setHex(isActive && freeze ? 0x93c5fd : 0x0f766e);
+        const y_mm = tr === 'A' ? -800 : 800;
+        const zLift = isActive ? (CL + 140 + (state.hub_pct / 100) * 150) : (CL + 140);
+        pcvMarkers[tr].position.copy(p3(5900, y_mm, zLift));
+        pcvMarkers[tr].material.color.setHex(isActive ? 0x38bdf8 : 0x334155);
+      }
+    }
+
+    window.updateSim = () => {
+      state.m_dot = parseFloat(document.getElementById('sl-m').value);
+      state.p1 = parseFloat(document.getElementById('sl-p1').value);
+      state.T1 = parseFloat(document.getElementById('sl-t1').value);
+      document.querySelectorAll('.preset-btn').forEach(b => b.classList.remove('active'));
+      syncUI();
+    };
+
+    window.applyPreset = (key) => {
+      const presets = {
+        A: { m: 15, p1: 60, T1: 0 },
+        B: { m: 15, p1: 40, T1: 15 },
+        C: { m: 5,  p1: 60, T1: 15 },
+        N: { m: 10, p1: 50, T1: 8 },
+      };
+      const pr = presets[key];
+      state.m_dot = pr.m; state.p1 = pr.p1; state.T1 = pr.T1;
+      document.getElementById('sl-m').value = pr.m;
+      document.getElementById('sl-p1').value = pr.p1;
+      document.getElementById('sl-t1').value = pr.T1;
+      document.querySelectorAll('.preset-btn').forEach(b => b.classList.remove('active'));
+      const btn = document.getElementById(`pre-${key}`);
+      if (btn) btn.classList.add('active');
+      syncUI();
+    };
+
+    window.setTrain = (tr) => {
+      state.train = tr;
+      document.getElementById('btn-trA').classList.toggle('active', tr === 'A');
+      document.getElementById('btn-trB').classList.toggle('active', tr === 'B');
+      syncUI();
+    };
+
+    window.setPreheat = (on) => {
+      state.preheat = on;
+      document.getElementById('btn-ph-on').classList.toggle('active', on);
+      document.getElementById('btn-ph-off').classList.toggle('danger-active', !on);
+      syncUI();
+    };
+
+    window.setCam = (mode) => {
+      if (mode === 'iso')  { camera.position.set(4.6, 5.2, 8.6);  controls.target.set(4.4, 0.9, 0.2); }
+      if (mode === 'top')  { camera.position.set(4.4, 12.2, 0.01); controls.target.set(4.4, 0.5, 0.0); }
+      if (mode === 'pcv')  { const zt = state.train === 'A' ? 0.8 : -0.8; camera.position.set(6.0, 2.2, zt + 2.4); controls.target.set(5.9, 0.9, zt); }
+      if (mode === 'wsav') { camera.position.set(3.7, 2.3, 4.4);  controls.target.set(3.7, 0.6, 1.8); }
+    };
+
+    window.togglePip = () => {
+      const pip = document.getElementById('pcv-pip');
+      pip.style.display = pip.style.display === 'none' ? 'block' : 'none';
+    };
+
+    window.switchTab = (tab) => {
+      for (const k of ['sim', 'pcv', 'eng']) {
+        document.getElementById(`view-${k}`).classList.toggle('active', k === tab);
+        document.getElementById(`tab-${k}`).classList.toggle('active', k === tab);
+      }
+      resize3D();
+    };
+
+    function resize3D() {
+      const wrap = canvas3d.parentElement;
+      if (!wrap || wrap.clientWidth === 0) return;
+      const w = wrap.clientWidth;
+      const h = Math.max(520, wrap.clientHeight);
+      renderer.setSize(w, h, false);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+    }
+    window.addEventListener('resize', resize3D);
+    resize3D();
+    syncUI();
+
+    // =========================================================================
+    // 6. ANIMATION LOOP
+    // =========================================================================
+    let lastT = performance.now();
+    const pipCanvas = document.getElementById('pcvCanvasPip');
+    const fullCanvas = document.getElementById('pcvCanvasFull');
+
+    function animate(now) {
+      requestAnimationFrame(animate);
+      const dt = Math.min(0.05, (now - lastT) / 1000);
+      lastT = now;
+
+      // Animate 3D gas particles
+      const gCurve = gasPaths[state.train];
+      const gasSpeed = 0.055 + (state.m_dot / 15.0) * 0.11;
+      for (const p of gasParticles) {
+        p.u = (p.u + dt * gasSpeed) % 1.0;
+        p.mesh.position.copy(gCurve.getPointAt(p.u));
+        // Temperature color along path:
+        // u < 0.42: inlet cold T1 | 0.42..0.58: heating in E-101 to T_pre | u > 0.58: throttled T2!
+        let colHex;
+        if (p.u < 0.42) colHex = tempToColorHex(state.T1);
+        else if (p.u < 0.58) colHex = tempToColorHex(state.T_pre);
+        else colHex = tempToColorHex(state.T2);
+        p.mesh.material.color.setHex(colHex);
+      }
+
+      // Animate 3D hot-water particles (visible when Q_kW > 1 kW)
+      const hwActive = state.Q_kW > 1.0;
+      const hwSpeed = hwActive ? (0.08 + (state.V_hw / 45.0) * 0.25) : 0;
+      const wPair = wwPaths[state.train];
+      for (const p of wwVLParticles) {
+        p.mesh.visible = hwActive;
+        if (hwActive) {
+          p.u = (p.u + dt * hwSpeed) % 1.0;
+          p.mesh.position.copy(wPair.vl.getPointAt(p.u));
+        }
+      }
+      for (const p of wwRLParticles) {
+        p.mesh.visible = hwActive;
+        if (hwActive) {
+          p.u = (p.u + dt * hwSpeed) % 1.0;
+          p.mesh.position.copy(wPair.rl.getPointAt(p.u));
+        }
+      }
+
+      controls.update();
+      renderer.render(scene, camera);
+
+      // Update live PCV-101 cutaway canvases
+      drawPCVCutaway(pipCanvas, dt);
+      if (fullCanvas && fullCanvas.offsetParent !== null) {
+        if (fullCanvas.width !== fullCanvas.clientWidth) {
+          fullCanvas.width = fullCanvas.clientWidth;
+          fullCanvas.height = fullCanvas.clientHeight;
+        }
+        drawPCVCutaway(fullCanvas, dt);
+      }
+    }
+    requestAnimationFrame(animate);
+  </script>
+</body>
+</html>

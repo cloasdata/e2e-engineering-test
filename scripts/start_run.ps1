@@ -51,4 +51,5 @@ Write-Host "Branch: $runBranch (enthaelt ausschliesslich spec.md, .gitignore, re
 Write-Host "Naechster Schritt:"
 Write-Host "  1. Neue KI-Konversation oeffnen (kein alter Chat-Kontext!)"
 Write-Host "  2. Prompt: 'Lies spec.md und fuehre den Lauf durch.'"
-Write-Host "  3. Nach Abschluss: git checkout main; .\scripts\archive_run.ps1 -RunId '$RunId'"
+Write-Host "  3. Nach Abschluss auf '$runBranch' committen und auf main archivieren:"
+Write-Host "     git add -A; git commit -m 'Complete $RunId'; git checkout main; .\scripts\archive_run.ps1 -RunId '$RunId'"
