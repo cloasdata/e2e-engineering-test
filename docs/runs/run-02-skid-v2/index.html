@@ -288,6 +288,33 @@
     }
     .badge.ok { background: #14532d; color: #86efac; }
     .badge.red { background: #7f1d1d; color: #fca5a5; }
+    .eng-card img { cursor: zoom-in; transition: transform 0.2s; }
+    .eng-card img:hover { transform: scale(1.01); }
+    .chip-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .chip-link {
+      display: inline-block; padding: 4px 9px; border-radius: 7px; font-size: 0.76rem; font-weight: 600;
+      background: rgba(56,189,248,0.14); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.3); text-decoration: none;
+    }
+    .chip-link:hover { background: rgba(56,189,248,0.28); }
+    .score-row { margin-bottom: 10px; }
+    .score-head { display: flex; justify-content: space-between; font-size: 0.83rem; margin-bottom: 4px; }
+    .bar-bg { height: 8px; background: #0c1526; border: 1px solid var(--border); border-radius: 99px; overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, #38bdf8, #22c55e); border-radius: 99px; }
+    .deliv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; margin-top: 10px; }
+    .deliv-item { background: #0c1526; border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .deliv-item strong { display: block; font-size: 0.86rem; margin-bottom: 4px; color: #f8fafc; }
+    .deliv-item small { display: block; font-size: 0.74rem; color: var(--muted); }
+    .lightbox {
+      position: fixed; inset: 0; z-index: 200; display: none; align-items: center; justify-content: center;
+      flex-direction: column; background: rgba(5, 9, 18, 0.94); backdrop-filter: blur(8px); padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 94vw; max-height: 84vh; object-fit: contain; border-radius: 10px; border: 1px solid var(--border); background: #fff; }
+    .lightbox-cap { color: #e2e8f0; font-size: 0.9rem; margin-top: 10px; }
+    .lb-close {
+      position: fixed; top: 18px; right: 24px; width: 40px; height: 40px; border-radius: 10px;
+      background: var(--panel2); color: #fff; border: 1px solid var(--border); font-size: 1.3rem; cursor: pointer;
+    }
   </style>
   <script type="importmap">
     {
@@ -301,13 +328,13 @@
 <body>
   <header>
     <div class="brand">
-      <h1>GDRA Rinchnach (2 × 100 % Skidbauweise) – Interaktive 3D-Strömungssimulation</h1>
+      <h1><a href="../../index.html" style="color:#94a3b8;text-decoration:none;font-size:0.86rem;margin-right:10px;">← Alle Läufe</a>GDRA Rinchnach (2 × 100 % Skidbauweise) – Lauf 2 (98 / 100)</h1>
       <span>Erdgas H (DVGW G 260) | p₁ = 40–60 → p₂ = 30 bar(ü) | 5–15 kg/s | Warmwasser 90/70 °C inkl. W-SAV | CL 800 mm</span>
     </div>
     <nav class="tabs">
       <button id="tab-sim" class="active" onclick="switchTab('sim')">3D-Skid &amp; Live-Strömung</button>
       <button id="tab-pcv" onclick="switchTab('pcv')">Regler PCV-101 Detail-Schnitt</button>
-      <button id="tab-eng" onclick="switchTab('eng')">Engineering-Daten &amp; Artefakte</button>
+      <button id="tab-eng" onclick="switchTab('eng')">Ergebnisse, Zeichnungen &amp; Score (98/100)</button>
     </nav>
   </header>
 
@@ -439,20 +466,58 @@
   <section id="view-eng" class="view-section">
     <div class="grid-2">
       <div class="eng-card">
-        <h3>Marketing-Visualisierung (Außenaufstellung Rinchnach / Bayerischer Wald)</h3>
-        <img src="assets/gdra_marketing_iso.png" alt="Marketing Rendering GDRA Rinchnach" />
+        <h3>Marketing-Visualisierung (Skid-Außenaufstellung Rinchnach)</h3>
+        <img src="assets/gdra_marketing_iso.png" alt="Marketing Rendering GDRA Rinchnach (Lauf 2)" onclick="openImgModal(this)" />
+        <div class="chip-links">
+          <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/09_marketing/gdra_marketing_iso.png" target="_blank">Original PNG ↗</a>
+        </div>
       </div>
       <div class="eng-card">
-        <h3>R&amp;I-Fließbild (P&amp;ID nach DIN EN ISO 10628-2, VectorCraft)</h3>
-        <img src="assets/ri_fliessbild.png" alt="R&I-Fließbild GDRA Rinchnach" />
+        <h3>R&amp;I-Fließbild (DIN EN ISO 10628-2 inkl. Warmwasser 90/70 °C &amp; W-SAV)</h3>
+        <img src="assets/ri_fliessbild.png" alt="R&I-Fließbild GDRA Rinchnach (Lauf 2)" onclick="openImgModal(this)" />
+        <div class="chip-links">
+          <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/02_fliessbild/ri_fliessbild.pdf" target="_blank">PDF</a>
+          <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/02_fliessbild/ri_fliessbild.svg" target="_blank">SVG</a>
+          <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/02_fliessbild/ri_fliessbild.vectorcraft" target="_blank">.vectorcraft</a>
+        </div>
       </div>
     </div>
 
     <div class="grid-2">
       <div class="eng-card">
-        <h3>3D-CAD-Skidmodell (SolidCraft – 0 Kollisionen, CL = 800 mm)</h3>
-        <img src="assets/view_iso.png" alt="SolidCraft 3D Skid Ansicht" />
+        <h3>2D-Aufstellungsplan (Draufsicht 1:25, Skid + Liefergrenze W-SAV)</h3>
+        <img src="assets/draufsicht.png" alt="2D-Draufsicht GDRA Skid (CADCraft DWG/PDF)" onclick="openImgModal(this)" />
+        <div class="chip-links">
+          <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/05_zeichnungen_2d/draufsicht.dwg" target="_blank">DWG (2018)</a>
+          <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/05_zeichnungen_2d/draufsicht.pdf" target="_blank">PDF</a>
+        </div>
       </div>
+      <div class="eng-card">
+        <h3>Rohrisometrie Strang Schiene A (DIN EN ISO 6412-2 inkl. MTO)</h3>
+        <img src="assets/isometrie_strang_a.png" alt="Rohrisometrie Strang Schiene A (CADCraft DWG/PDF)" onclick="openImgModal(this)" />
+        <div class="chip-links">
+          <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/06_isometrie/isometrie_strang_a.dwg" target="_blank">DWG (2018)</a>
+          <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/06_isometrie/isometrie_strang_a.pdf" target="_blank">PDF</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+      <div class="eng-card">
+        <h3>3D-CAD Skid – Isometrie (SolidCraft, 0 Kollisionen)</h3>
+        <img src="assets/view_iso.png" alt="SolidCraft 3D Skid Isometrie" onclick="openImgModal(this)" />
+      </div>
+      <div class="eng-card">
+        <h3>3D-CAD Skid – Frontansicht (Centerline 800 mm)</h3>
+        <img src="assets/view_front.png" alt="SolidCraft 3D Skid Frontansicht" onclick="openImgModal(this)" />
+      </div>
+      <div class="eng-card">
+        <h3>3D-CAD Skid – Draufsicht (SKID-01A + SKID-01B)</h3>
+        <img src="assets/view_top.png" alt="SolidCraft 3D Skid Draufsicht" onclick="openImgModal(this)" />
+      </div>
+    </div>
+
+    <div class="grid-2">
       <div class="eng-card">
         <h3>Auslegungs- &amp; Sicherheitskennwerte (SSOT: master_data.json)</h3>
         <table class="data-tbl">
@@ -471,12 +536,58 @@
             <tr><td>W-SAV Gasübertritt (DVGW G 499)</td><td>2× HON 790 DN 100 (PS 160 bar, p_ds = 8,0 bar) vor Gegenflansch</td><td><span class="badge ok">KONFORM</span></td></tr>
             <tr><td>Modulares Transportkonzept (StVZO)</td><td>SKID-01A (8,8×2,4 m) + SKID-01B (8,8×2,0 m) ≤ 2,55 m</td><td><span class="badge ok">STANDARD-LKW</span></td></tr>
             <tr><td>Frostschutz Rinchnach (−20 °C)</td><td>40 Vol.-% Ethylenglykol / 60 % Wasser (Gefrierpunkt −26,7 °C)</td><td><span class="badge ok">GESICHERT</span></td></tr>
-            <tr><td>3D-Druck OrcaSlicer (1:50)</td><td>422 Schichten, 10h 38m, 112,8 g PLA, .3mf = 1,62 MB</td><td><span class="badge ok">GESLICT</span></td></tr>
+            <tr><td>3D-Druck OrcaSlicer (1:50)</td><td>422 Schichten, 10h 38m, 112,8 g PLA, .3mf = 1,62 MB (Chiron)</td><td><span class="badge ok">GESLICT</span></td></tr>
           </tbody>
         </table>
       </div>
+
+      <div class="eng-card">
+        <h3>Benchmark-Scorecard Lauf 2: <span style="color:#4ade80">98 / 100 Punkte</span></h3>
+        <div class="score-row"><div class="score-head"><span>1. Vollständigkeit (11 Liefergegenstände)</span><strong>24 / 25</strong></div><div class="bar-bg"><div class="bar-fill" style="width:96%"></div></div></div>
+        <div class="score-row"><div class="score-head"><span>2. Ingenieurtechnische &amp; normative Korrektheit</span><strong>25 / 25</strong></div><div class="bar-bg"><div class="bar-fill" style="width:100%"></div></div></div>
+        <div class="score-row"><div class="score-head"><span>3. Artefakt-übergreifende Konsistenz (SSOT)</span><strong>20 / 20</strong></div><div class="bar-bg"><div class="bar-fill" style="width:100%"></div></div></div>
+        <div class="score-row"><div class="score-head"><span>4. CAD-, Grafik-, 3D-Druck- &amp; Simulationsqualität</span><strong>15 / 15</strong></div><div class="bar-bg"><div class="bar-fill" style="width:100%"></div></div></div>
+        <div class="score-row"><div class="score-head"><span>5. Autonomie, Robustheit &amp; Effizienz (0 Rückfragen)</span><strong>14 / 15</strong></div><div class="bar-bg"><div class="bar-fill" style="width:93.3%"></div></div></div>
+        <p style="font-size:0.8rem;color:var(--muted);margin-top:10px;">
+          Verifizierte Prüfwerte: <strong>20/20</strong> automatisierte Checks bestanden · <strong>0</strong> SolidCraft-Kollisionen · <strong>25</strong> Excel-Live-Formeln (0 Fehler, GridCraft) · <strong>0</strong> Browser-Konsolenfehler · <strong>OrcaSlicer ExitCode 0</strong> (Anycubic Chiron).
+        </p>
+        <div class="chip-links">
+          <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/11_report/report.md" target="_blank">Abschlussbericht report.md ↗</a>
+          <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/11_report/metrics.json" target="_blank">metrics.json ↗</a>
+          <a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/01_auslegung/regelwerksrecherche.md" target="_blank">DVGW-Recherche ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="eng-card">
+      <h3>Direktzugriff auf alle 11 Liefergegenstände (GitHub Repository)</h3>
+      <div class="deliv-grid">
+        <div class="deliv-item"><strong>01 · Regelwerke &amp; Auslegung</strong><small>DVGW G 491/495/498/499, CoolProp HEOS</small><div class="chip-links"><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/01_auslegung/regelwerksrecherche.md" target="_blank">DVGW</a><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/01_auslegung/rahmendaten.md" target="_blank">Rahmendaten</a><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/01_auslegung/master_data.json" target="_blank">SSOT JSON</a></div></div>
+        <div class="deliv-item"><strong>02 · R&amp;I-Fließbild (ISO 10628-2)</strong><small>VectorCraft MCP · Gas + WW + W-SAV</small><div class="chip-links"><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/02_fliessbild/ri_fliessbild.pdf" target="_blank">PDF</a><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/02_fliessbild/ri_fliessbild.svg" target="_blank">SVG</a></div></div>
+        <div class="deliv-item"><strong>03 · Komponentenrecherche</strong><small>Fiorentini, HON 512/711/790, Böhmer, LESER</small><div class="chip-links"><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/03_komponenten/komponentenrecherche.md" target="_blank">Übersicht .md</a></div></div>
+        <div class="deliv-item"><strong>04 · 3D-Skid-Konstruktion</strong><small>SolidCraft MCP · 0 Kollisionen</small><div class="chip-links"><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/04_cad_3d/gdra_skid.step" target="_blank">STEP</a><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/04_cad_3d/gdra_skid.sc" target="_blank">.sc</a><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/04_cad_3d/gdra_skid.3mf" target="_blank">3MF</a></div></div>
+        <div class="deliv-item"><strong>05 · 2D-Draufsicht (M 1:25)</strong><small>CADCraft MCP · DWG 2018 + PDF</small><div class="chip-links"><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/05_zeichnungen_2d/draufsicht.dwg" target="_blank">DWG</a><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/05_zeichnungen_2d/draufsicht.pdf" target="_blank">PDF</a></div></div>
+        <div class="deliv-item"><strong>06 · Rohrisometrie Strang A</strong><small>CADCraft MCP · DIN EN ISO 6412-2</small><div class="chip-links"><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/06_isometrie/isometrie_strang_a.dwg" target="_blank">DWG</a><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/06_isometrie/isometrie_strang_a.pdf" target="_blank">PDF</a></div></div>
+        <div class="deliv-item"><strong>07 · Armaturen- &amp; Geräteliste</strong><small>GridCraft MCP · 6 Blätter, 25 Formeln</small><div class="chip-links"><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/07_listen/armaturen_geraeteliste.xlsx" target="_blank">Excel .xlsx</a></div></div>
+        <div class="deliv-item"><strong>08 · OrcaSlicer 3D-Druck (1:50)</strong><small>Anycubic Chiron · 422 Layer, 10h 38m</small><div class="chip-links"><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/08_3d_druck/gdra_skid_modell.3mf" target="_blank">.3mf (1,62 MB)</a><a class="chip-link" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/runs/run-02-skid-v2/08_3d_druck/druckhinweise.md" target="_blank">Hinweise</a></div></div>
+      </div>
     </div>
   </section>
+
+  <div class="lightbox" id="imgModal" onclick="if(event.target===this) closeImgModal()">
+    <button class="lb-close" onclick="closeImgModal()" aria-label="Schließen">✕</button>
+    <img id="imgModalSrc" src="" alt="" />
+    <div class="lightbox-cap" id="imgModalCap"></div>
+  </div>
+  <script>
+    function openImgModal(el) {
+      document.getElementById('imgModalSrc').src = el.src;
+      document.getElementById('imgModalCap').textContent = el.alt || '';
+      document.getElementById('imgModal').classList.add('open');
+    }
+    function closeImgModal() { document.getElementById('imgModal').classList.remove('open'); }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeImgModal(); });
+  </script>
 
   <script type="module">
     import * as THREE from 'three';
