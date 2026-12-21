@@ -1,16 +1,16 @@
-# Spezifikation & Aufgabenstellung: Gasdruckregelanlage (GDRA)
+# Spezifikation & Aufgabenstellung (v2.0): Gasdruckregelanlage (GDRA) in Skidbauweise
 
-> **Kontext:** Dies ist ein End-to-End-Engineering-Test (Benchmark) für KI-gestützte Anlagenplanung – von der verfahrenstechnischen Auslegung über R&I-Fließbild, 3D-CAD, 2D-Ableitungen und 3D-Druck-Aufbereitung bis hin zu Marketing-Visualisierung und Projektbericht.
+> **Kontext:** End-to-End-Engineering-Benchmark für KI-gestützte Anlagenplanung – von der Regelwerksrecherche und verfahrenstechnischen Auslegung über R&I-Fließbild, 3D-Skid-CAD, 2D-Ableitungen, Rohrisometrie, Excel-Listen und 3D-Druck-Aufbereitung bis hin zu einer interaktiven 3D-Strömungssimulation (inkl. Regelgerät-Stellverhalten), Marketing-Visualisierung und Benchmark-Bericht.
 
 ---
 
 ## 1. Technische Basisdaten & Rahmenbedingungen
 
-### 1.1 Prozessdaten
+### 1.1 Prozessdaten (Gasseite)
 
 | Parameter | Vorgabe | Hinweis / Auslegungsrelevanz |
 | :--- | :--- | :--- |
-| **Medium** | Erdgas H | Gasbeschaffenheit nach DVGW G 260 (Standardzusammensetzung für Berechnung explizit dokumentieren) |
+| **Medium** | Erdgas H | Gasbeschaffenheit nach DVGW G 260 (Referenzzusammensetzung explizit dokumentieren) |
 | **Eingangsdruck ($p_1$)** | 40 – 60 bar(ü) | Auslegungsdruck (MOP / PN / Class) normgerecht festlegen |
 | **Eingangstemperatur ($T_1$)** | 0 – 15 °C | Minimalwert maßgebend für Vorwärmleistung |
 | **Massenstrom ($\dot{m}$)** | 5 – 15 kg/s | Min-, Nominal- und Maximalfall betrachten |
@@ -21,81 +21,84 @@
 - **Fall A (Max. Heizleistung):** $p_1 = 60\text{ bar(ü)}$, $T_1 = 0\,^\circ\text{C}$, $\dot{m} = 15\text{ kg/s}$, $p_2 = 30\text{ bar(ü)}$, $T_2 = 5\,^\circ\text{C}$
 - **Fall B (Max. Volumenstrom / Strömungsgeschwindigkeit):** $p_1 = 40\text{ bar(ü)}$, $T_1 = 15\,^\circ\text{C}$, $\dot{m} = 15\text{ kg/s}$, $p_2 = 30\text{ bar(ü)}$
 - **Fall C (Teillast / Regler-Stellverhältnis):** $p_1 = 60\text{ bar(ü)}$, $T_1 = 15\,^\circ\text{C}$, $\dot{m} = 5\text{ kg/s}$, $p_2 = 30\text{ bar(ü)}$
+- **Fall N (Nominalbetrieb):** $p_1 = 50\text{ bar(ü)}$, $T_1 = 8\,^\circ\text{C}$, $\dot{m} = 10\text{ kg/s}$, $p_2 = 30\text{ bar(ü)}$, $T_2 = 5\,^\circ\text{C}$
 
-### 1.2 Aufstellung & Standort
+### 1.2 Prozessdaten & Liefergrenze Warmwasserversorgung (Vorwärmung)
 
-- **Standort:** Rinchnach (Bayerischer Wald, Bayern; Außenklima, Frost-/Wintertemperaturen und Schneelast berücksichtigen)
-- **Aufstellungsart:** Außenaufstellung auf flachem Betonfundament (z. B. Skid-/Bodenaufstellung mit Rohrhalterungen)
-- **Rohrmittenhöhe (Centerline):** 800 mm über Oberkante Fundament (OKF)
-- **Pipeline-Anbindung:** Unterirdische Anbindung ein- und ausgangsseitig (inkl. Erdübergang, Eingangs-/Ausgangsabsperrung und KKS-Isolierstücken)
+- **Wärmeträger:** Externe Warmwasser-/Heizwasserversorgung (z. B. Wasser-Glykol-Gemisch für Frostschutz am Standort Rinchnach, alternativ Reinwasser mit Frostschutzkonzept – begründen und dokumentieren)
+- **Vorlauf-/Rücklauftemperatur:** **$90\,^\circ\text{C}$ Vorlauf / $70\,^\circ\text{C}$ Rücklauf** ($\Delta T = 20\text{ K}$)
+- **Liefergrenze (Battery Limit) Warmwasser:** **Gegenflansch nach der wasserseitigen Druckabsicherung**. Die wasserseitige Druckabsicherung gegen Gasübertritt (z. B. bei Rohrbündelschaden nach DVGW G 491) erfolgt zwingend über ein **Wasser-Sicherheitsabsperrventil (W-SAV)** im Vor-/Rücklauf (inkl. erforderlicher Drucküberwachung/Auslösung und ggf. Entgasung/Entlüftung).
+- **Auslegungsumfang Warmwasserseite innerhalb der Liefergrenze:** Erforderlicher Warmwasser-Volumen-/Massenstrom, Nennweiten, Druckstufe, Regelventil (Temperaturregelung $T_2 \ge 5\,^\circ\text{C}$), Absperrarmaturen, W-SAV sowie Gegenflansche an der Skid-Schnittstelle.
 
-### 1.3 Verfahrens- & Anlagenkonzept
+### 1.3 Aufstellung, Standort & Skidbauweise
+
+- **Standort:** Rinchnach (Bayerischer Wald, Bayern; ca. 565 m ü. NN; Außenklima, Wintertemperaturen bis $-20\,^\circ\text{C}$, Wind- und Schneelastzone berücksichtigen)
+- **Bauweise:** **Skidbauweise** – vorgefertigte, transportfähige Stahlbau-Grundrahmen-Konstruktion (geschweißter Profilstahlrahmen z. B. HEA/HEB/IPE inkl. Hebeösen/Anschlagpunkten, Gitterrost-/Bedienbereichen, Rohrhalterungen, werksseitig verrohrt und verkabelt). Bei Überschreitung üblicher LKW-Transportbreiten (z. B. > 2,55 m bzw. 3,0 m) ein sinnvolles **modulares Teilungs- bzw. Transportkonzept** (z. B. 2 koppelbare Skids oder Sondertransport) technisch begründen und im 3D-Modell abbilden.
+- **Aufstellung:** Außenaufstellung des Skids auf einem **flachen Betonfundament** (Verankerung Skid auf OK Fundament).
+- **Rohrmittenhöhe (Centerline):** **800 mm** über Oberkante Fundament (OKF) – Skid-Rahmenhöhe entsprechend berücksichtigen!
+- **Pipeline-Anbindung:** Unterirdische Anbindung ein- und ausgangsseitig (inkl. Erdübergang, Eingangs-/Ausgangsabsperrung und KKS-Isolierstücken).
+
+### 1.4 Verfahrens- & Anlagenkonzept
 
 - **Redundanzkonzept:** **2 × 100 %** (zwei parallele, vollständige Prozessschienen: 1× Betriebsschiene + 1× Reserveschiene; jeweils einzeln für Wartung absperr-, entspann- und inertisierbar)
 - **Hauptfunktionsgruppen je Schiene:**
   1. **Filtrierung:** Einfacher Patronenfilter (inkl. Differenzdrucküberwachung, Kondensatablass, Entspannung)
-  2. **Vorwärmung:** Gasvorwärmer zur Kompensation des Joule-Thomson-Effekts (Konzeptwahl – z. B. indirekter Wasserbad-/Rohrbündel-Vorwärmer oder elektrischer Vorwärmer – technisch begründen)
-  3. **Druckreduzierung & Absicherung:** Gasdruckregelgerät inkl. erforderlicher Sicherheitseinrichtungen nach DVGW G 491 (z. B. Sicherheitsabsperrventil SAV, Sicherheitsabblaseventil SBV, ggf. Monitor-/Arbeitsregler-Anordnung)
-- **Schnittstellen & Nebenfunktionen:** Eingangs-/Ausgangssammler, Absperrarmaturen, Entspannungs-/Ausblaseleitungen, grundlegende Druck- und Temperaturinstrumentierung. (Eine eichfähige Gasmengenmessung ist nicht erforderlich, sofern nicht anders vereinbart.)
+  2. **Vorwärmung:** Rohrbündel-Gasvorwärmer (Warmwasser 90 / 70 °C) inkl. wasserseitiger Regelung und Druckabsicherung mittels **Wasser-Sicherheitsabsperrventil (W-SAV)** bis Gegenflansch Liefergrenze
+  3. **Druckreduzierung & Absicherung:** Gasdruckregelgerät inkl. erforderlicher Sicherheitseinrichtungen nach DVGW G 491 (z. B. Sicherheitsabsperrventil SAV, Sicherheitsabblaseventil SBV, ggf. Monitor-/Arbeitsregler-Anordnung) sowie kurzer **Schall-/Geräuschabschätzung** (z. B. IEC 60534-8-3)
+- **Schnittstellen & Nebenfunktionen:** Eingangs-/Ausgangssammler, Absperrarmaturen, Entspannungs-/Ausblaseleitungen, grundlegende Druck- und Temperaturinstrumentierung, ATEX-Feld-Schaltschrank sowie konzeptionelle **ATEX-Zonenbetrachtung**. (Keine eichfähige Gasmengenmessung erforderlich.)
 
-### 1.4 Maßgebliche Normen & Regelwerke
+### 1.5 Maßgebliche Normen & Regelwerksrecherche (Pflicht!)
 
-- **DVGW-Regelwerk:** insb. DVGW G 491 (Gas-Druckregelanlagen), G 495 (Betrieb/Instandhaltung), G 260 (Gasbeschaffenheit)
-- **DIN EN 12186:** Gas-Druckregelanlagen für Transport und Verteilung – Funktionale Anforderungen
+Es ist eine **gezielte Internetrecherche zu den anzuwendenden Regelwerken** – insbesondere zum **DVGW-Regelwerk** – durchzuführen und strukturiert zu dokumentieren (inkl. Ausgabestände, zentraler Anforderungen für diese GDRA und Quellenangaben):
+- **DVGW-Regelwerk:** insb. **DVGW G 491** (Gas-Druckregelanlagen für Eingangsdrücke bis 100 bar), **DVGW G 495** (Gasanlagen – Betrieb und Instandhaltung), **DVGW G 260** (Gasbeschaffenheit), ggf. G 498 / G 499 (Gasvorwärmung / Druckbehälter / Sicherheitseinrichtungen)
+- **DIN EN 12186:** Gasinfrastruktur – Gas-Druckregelanlagen für Transport und Verteilung – Funktionale Anforderungen
 - **DIN EN 13480:** Metallische industrielle Rohrleitungen (Auslegung, Wanddicken, Werkstoffe, Prüfung)
-- **Europäische Richtlinien (konzeptionell berücksichtigen):** DGRL / PED 2014/68/EU (Druckgeräte) und ATEX 2014/34/EU (Explosionsschutz)
+- **Europäische Richtlinien:** DGRL / PED 2014/68/EU (Druckgeräte) und ATEX 2014/34/EU (Explosionsschutz)
 - **Zeichnungs- und Dokumentationsnormen:** DIN EN ISO 10628-1/-2 (Fließbilder), DIN EN ISO 6412-2 (Rohrisometrie), DIN EN ISO 5457 (Zeichnungsrahmen), DIN EN ISO 7200 (Schriftfeld)
 
 ---
 
 ## 2. Liefergegenstände (Engineering-Ziele)
 
-Alle Ergebnisse müssen zueinander **konsistent** sein (Single Source of Truth: einheitliche Tag-Nummern, Nennweiten DN, Druckstufen PN/Class, Hauptabmessungen und Prozessdaten über alle Dokumente hinweg).
+Alle Ergebnisse müssen über eine zentrale **`01_auslegung/master_data.json`** (Single Source of Truth) zueinander **100 % konsistent** sein (Tag-Nummern, DN, PN/Class, Hauptabmessungen, Skid-Koordinaten, Gas- und Warmwasserdaten).
 
 | Nr. | Aufgabe / Artefakt | Anforderungen & Format | Zielpfad (Empfehlung) |
 | :-: | :--- | :--- | :--- |
-| **1** | **Auslegung & Rahmendaten** | Thermodynamische und strömungstechnische Berechnung (Joule-Thomson, Wärmebedarf, Nennweiten, Geschwindigkeiten, Druckverluste, Wanddickenabschätzung) per Python (`thermo`, `fluids`). Zusammenfassung der Rahmendaten je Gerät und Funktionsgruppe inkl. Annahmenregister als Markdown; Berechnungsscripte ablegen. | `01_auslegung/rahmendaten.md`<br>`01_auslegung/calc_*.py` |
-| **2** | **R&I-Fließbild (P&ID)** | Erstellung mit einer geeigneten **ArtCraft App** (freie Wahl). Normgerechte Symbolik und Legende nach **DIN EN ISO 10628-2** (inkl. Tag-Nummern, Rohrleitungskennzeichnung, DN/PN, Sicherheitsarmaturen, Redundanz 2×100 %, Schriftfeld). | `02_fliessbild/ri_fliessbild.svg` (+ `.pdf` / `.png`) |
-| **3** | **Komponentenrecherche** | Internetrecherche realer, marktverfügbarer Hauptkomponenten (Filter, Vorwärmer, Druckregler/SAV/SBV, Absperrarmaturen, Isolierstücke, Messtechnik). Ablage strukturierter Zusammenfassung inkl. Hersteller, Typ, Kennwerten, Hauptabmessungen und Quellen/Datenblatt-Links (sowie heruntergeladener Datenblätter, sofern frei zugänglich). | `03_komponenten/komponentenrecherche.md`<br>`03_komponenten/datenblaetter/` |
-| **4** | **3D-Konstruktion** | Erstellung des 3D-Anlagenmodells mit einer geeigneten **ArtCraft App** (freie Wahl) basierend auf den recherchierten Hauptabmessungen, Centerline 800 mm, flachem Fundament, 2×100 %-Schienen und unterirdischen Anbindungen. Export in Austausch- und natives Format. | `04_cad_3d/gdra_anlage.step` (+ natives Format / `.stl`) |
-| **5** | **2D-Draufsicht (Aufstellungsplan)** | Ableitung einer bemaßten 2D-Draufsicht (General Arrangement) aus dem 3D-Modell als **`.dwg`** und **`.pdf`** inkl. normgerechtem Zeichnungsrahmen, Schriftfeld (DIN EN ISO 7200) mit fiktiver Beispielfirma, Maßstab, Hauptabmessungen, Fundamentkontur und Tag-Zuordnung. | `05_zeichnungen_2d/draufsicht.dwg`<br>`05_zeichnungen_2d/draufsicht.pdf` |
-| **6** | **Rohrisometrie** | Erstellung einer normgerechten Rohrisometrie (DIN EN ISO 6412-2) für einen repräsentativen Rohrleitungsstrang (z. B. Prozessstrang Schiene A inkl. Bögen, Flanschen, Armaturen) als **`.dwg`** und **`.pdf`** inkl. Nordpfeil, Höhenkoten, Maßen und Stückliste (MTO). | `06_isometrie/isometrie_strang_a.dwg`<br>`06_isometrie/isometrie_strang_a.pdf` |
-| **7** | **Armaturen- & Geräteliste** | Strukturierte Excel-Arbeitsmappe (**`.xlsx`**) mit getrennten Tabellenblättern (z. B. *Geräte*, *Armaturen*, *Instrumentierung*, *Rohrleitungen*). Einheitliche Tag-Nummern (identisch zu R&I und 3D-Modell), Medium, DN, PN/Class, Werkstoff, Auslegungsdaten, Hersteller/Typ und Bemerkungen. | `07_listen/armaturen_geraeteliste.xlsx` |
-| **8** | **3D-Druck-Projekt (OrcaSlicer)** | Ableitung eines druckbaren **OrcaSlicer**-Projektfiles (**`.3mf`**) aus dem 3D-Modell in sinnvollem Modellmaßstab (z. B. 1:50 oder 1:25, passend auf ein Standard-Druckbett, Mindestwandstärken beachten). Projekteinstellungen (Druckerprofil, Material, Schichthöhe, Stützstruktur, Infill) einbetten und kurz dokumentieren. | `08_3d_druck/gdra_modell.3mf`<br>`08_3d_druck/druckhinweise.md` |
-| **9** | **Marketing-Visualisierung** | Realitätsnahes isometrisches Rendering (hochauflösendes `.png`) der Anlage in Außenaufstellung (Umgebung angelehnt an Rinchnach/Bayerischer Wald) mit glaubwürdigen Materialien, Beschriftung/Farbgebung und Lichtstimmung. | `09_marketing/gdra_marketing_iso.png` |
-| **10** | **Abschlussbericht & Prompt-Review** | Kurzer, strukturierter Abschlussbericht mit Ergebniszusammenfassung, Konsistenzprüfung, aufgetretenen Schwierigkeiten/Workarounds, ausgefüllter Benchmark-Metrik und konkreten Verbesserungsvorschlägen für diesen Prompt. | `10_report/report.md` |
+| **1** | **Regelwerksrecherche, Auslegung & Rahmendaten** | **a)** Internetrecherche zu den relevanten Regelwerken (Schwerpunkt DVGW-Regelwerk: G 491, G 495, G 260, EN 12186, EN 13480, DGRL, ATEX) mit konkreter Ableitung für die GDRA (Sicherheitskette, Druckstaffelung, W-SAV-Absicherung, Schall/ATEX).<br>**b)** Thermodynamische & hydraulische Berechnung per Python (`thermo`/`CoolProp`, `fluids`) für Gas- **und** Warmwasserseite (90/70 °C), Wanddicken nach EN 13480-3, Regler-$K_G$, Druckverluste, Skid-Grobstatik/Transportkonzept. Ablage als Markdown, Python-Skripte und `master_data.json` inkl. Annahmenregister. | `01_auslegung/regelwerksrecherche.md`<br>`01_auslegung/rahmendaten.md`<br>`01_auslegung/calc_*.py`<br>`01_auslegung/master_data.json` |
+| **2** | **R&I-Fließbild (P&ID)** | Erstellung mit einer geeigneten **ArtCraft App** (freie Wahl, z. B. VectorCraft MCP). Normgerechte Symbolik und Legende nach **DIN EN ISO 10628-2** für Gas- **und** Warmwasserseite (inkl. **W-SAV**, Temperaturregelung und klar markierter **Liefergrenze Gegenflansch**), Tag-Nummern, DN/PN, 2×100 %, Skid-Grenze und Schriftfeld. | `02_fliessbild/ri_fliessbild.svg` (+ `.pdf` / `.png` / natives Format) |
+| **3** | **Komponentenrecherche** | Internetrecherche realer, marktverfügbarer Hauptkomponenten (Filter, Rohrbündel-Gasvorwärmer 90/70 °C, Druckregler, SAV, SBV, **Wasser-SAV**, Warmwasser-Regelventil, Kugelhähne, KKS-Isolierstücke, Messtechnik). Strukturierte Übersicht inkl. Hersteller, Typ, Kennwerten, Hauptabmessungen, Massen und Quellen/Datenblatt-Links (sowie lokale PDFs, sofern frei abrufbar). | `03_komponenten/komponentenrecherche.md`<br>`03_komponenten/datenblaetter/` |
+| **4** | **3D-Konstruktion (Skid-Baugruppe)** | Erstellung des 3D-Skid-Anlagenmodells mit einer geeigneten **ArtCraft App** (freie Wahl, z. B. SolidCraft MCP) inkl. Profilstahl-Skidrahmen, Hebeösen, flachem Fundament, Centerline 800 mm, 2×100 %-Schienen, Warmwasserverrohrung mit W-SAV bis Liefergrenze Gegenflansch und unterirdischer Gas-Anbindung. Export in Austausch- (`.step`, kompaktes `.stl`/`.3mf` < 10 MB) und natives Format + Multi-View-Snapshots. | `04_cad_3d/gdra_skid.step` (+ `.sc` / `.stl` / `.3mf`) |
+| **5** | **2D-Draufsicht (Aufstellungsplan)** | Ableitung einer bemaßten 2D-Draufsicht (General Arrangement) aus dem 3D-Modell als **`.dwg`** und **`.pdf`** inkl. normgerechtem Zeichnungsrahmen, Schriftfeld (DIN EN ISO 7200) mit Beispielfirma, Skid- und Fundamentmaßen, Liefergrenze Warmwasser (Gegenflansch), Transport-/Wartungsbereichen, ATEX-Hinweis und Tag-Zuordnung. | `05_zeichnungen_2d/draufsicht.dwg`<br>`05_zeichnungen_2d/draufsicht.pdf` |
+| **6** | **Rohrisometrie** | Erstellung einer normgerechten Rohrisometrie (**DIN EN ISO 6412-2**) für einen repräsentativen Rohrleitungsstrang (z. B. Prozessstrang Schiene A inkl. Bögen, Flanschen, Armaturen) als **`.dwg`** und **`.pdf`** inkl. Nordpfeil, Höhenkoten, Maßen, Schweißnähten und Stückliste (MTO). | `06_isometrie/isometrie_strang_a.dwg`<br>`06_isometrie/isometrie_strang_a.pdf` |
+| **7** | **Armaturen- & Geräteliste** | Strukturierte Excel-Arbeitsmappe (**`.xlsx`**) mit getrennten Tabellenblättern (*Übersicht*, *Geräte*, *Armaturen*, *Instrumentierung*, *Rohrleitungen*, *Skid/Stahlbau*) inkl. Gas- und Warmwasser-Komponenten (u. a. W-SAV) und Live-Formeln, verifiziert (z. B. per GridCraft). | `07_listen/armaturen_geraeteliste.xlsx` |
+| **8** | **3D-Druck-Projekt (OrcaSlicer)** | Ableitung eines druckbaren **OrcaSlicer**-Projektfiles (**`.3mf`**, Dateigröße < 10 MB) aus dem 3D-Skid-Modell in geeignetem Modellmaßstab (plan auf $Z=0$, Mindestwandstärken ≥ 1,8 mm). Falls OrcaSlicer-CLI und lokale Benutzerprofile verfügbar sind, echtes Headless-Slicing durchführen und Druckzeit, Schichtanzahl und Filamentverbrauch dokumentieren. | `08_3d_druck/gdra_skid_modell.3mf`<br>`08_3d_druck/druckhinweise.md` |
+| **9** | **Marketing-Visualisierung** | Realitätsnahes isometrisches Rendering (hochauflösendes `.png`) der kompletten Skid-Anlage in Außenaufstellung (Umgebung Rinchnach / Bayerischer Wald, auf flachem Betonfundament) basierend auf der exakten 3D-CAD-Geometrie. | `09_marketing/gdra_marketing_iso.png` |
+| **10** | **Interaktive 3D-Visualisierung & Strömungssimulation (HTML)** | Eigenständige, auf GitHub Pages hostbare **HTML-Seite** (`index.html`), die alle Ergebnisse visualisiert **und** eine interaktive, animierte **3D-Anlage (WebGL / Three.js)** enthält:<br>• Variation von Massenstrom, Eingangsdruck, Eingangstemperatur, aktiver Schiene und Vorwärmung (AN/AUS inkl. Joule-Thomson-Effekt)<br>• Live-Strömungspartikel mit Temperatur-Farbkodierung auf Gas- **und** Warmwasserseite<br>• **Sichtbares Stellverhalten & Strömung im Gasdruckregelgerät (`PCV`)**: dynamische Schnitt-/Detailansicht des Reglers, die Ventilhub / Stellgliedbewegung, Drosselspalt-Strömungsbeschleunigung, Druckabbau ($p_1 \to p_2$) und Temperaturänderung in Echtzeit proportional zum gewählten Durchfluss & Vordruck darstellt! | `10_web_sim/index.html`<br>`10_web_sim/assets/` |
+| **11** | **Abschlussbericht, Konsistenzprüfung & Benchmark-Metrik** | Kurzer, strukturierter Abschlussbericht inkl. automatisiertem Prüfskript (`verify_deliverables.py`), Konsistenzprüfung, eingesetzten ArtCraft Apps, aufgetretenen Schwierigkeiten, ausgefüllter 100-Punkte-Metrik (`metrics.json`) und konkreten Prompt-Verbesserungsvorschlägen. | `11_report/report.md`<br>`11_report/metrics.json`<br>`11_report/verify_deliverables.py` |
 
 ---
 
-## 3. Arbeitsweise & Regeln
+## 3. Arbeitsweise, Tooling & Clean-Room-Regeln
 
-1. **Eigenständige Annahmen:** Fehlende Randbedingungen sind nicht als Blocker liegen zu lassen, sondern selbstständig mit ingenieurmäßig sinnvollen Annahmen (gemäß DVGW / EN-Normen) zu schließen. Jede Annahme ist transparent im **Annahmenregister** (`01_auslegung/rahmendaten.md`) zu dokumentieren.
-2. **Freie Wahl der ArtCraft Apps:** Zur Ausführung der Aufgaben (z. B. Fließbild, 3D-Konstruktion, 2D-Ableitungen, Visualisierung) können alle verfügbaren **ArtCraft Apps** frei nach fachlicher Eignung eingesetzt werden – es wird nicht vorgeschrieben, welche App wofür zu verwenden ist. Die jeweilige Tool-Auswahl ist im Abschlussbericht kurz zu dokumentieren.
-3. **Zugriffsrechte, Tools & Software:** Wenn erforderliche Zugriffsrechte, Lizenzen, ArtCraft-MCP-Server, CLI-Tools (z. B. OrcaSlicer, CAD-Konverter) oder Python-Pakete fehlen, aktiv beim Nutzer nachfragen statt Ergebnisse zu fingieren.
-4. **Nachvollziehbare Berechnungen:** Für alle thermodynamischen und fluidmechanischen Auslegungen Python nutzen (insb. `thermo`, `fluids`; ergänzend z. B. `openpyxl`, `matplotlib`). Keine geschätzten Zahlen ohne Rechennachweis.
-5. **Visuelle & technische Selbstprüfung:** Erzeugte Grafiken, Fließbilder, Zeichnungen, Renderings und Excel-Dateien vor Abschluss prüfen (Lesbarkeit, Überlappungen, Maßstab, korrekte Einheiten, übereinstimmende Tag-IDs).
-6. **Einheitliches Tagging-System:** Von Anfang an ein konsistentes Kennzeichnungssystem festlegen (z. B. `F-101A/B` Filter, `E-101A/B` Vorwärmer, `PCV-101A/B` Druckregler, `SSV-101A/B` SAV, `PSV-101A/B` SBV, `XV-…` Absperrarmaturen) und in allen Artefakten identisch verwenden.
+1. **Clean-Room-Regel (Benchmark-Integrität):** Bei Folgeläufen ausschließlich auf Basis dieser `spec.md` arbeiten; keine Ergebnisse, Skripte oder Dateien früherer Läufe kopieren oder einsehen.
+2. **Eigenständige Annahmen:** Fehlende Randbedingungen selbstständig mit ingenieurmäßig sinnvollen Annahmen gemäß DVGW / EN-Normen schließen und im **Annahmenregister** (`01_auslegung/rahmendaten.md`) dokumentieren.
+3. **Freie Wahl der ArtCraft Apps:** Alle verfügbaren **ArtCraft / SolidCraft Apps & MCP-Server** (`VectorCraft`, `SolidCraft`, `CADCraft`, `GridCraft`, `PdfCraft`, `FilmCraft`) können frei nach fachlicher Eignung genutzt werden. Die getroffene Tool-Wahl ist im Abschlussbericht zu dokumentieren.
+4. **Zugriffsrechte, Tools & Software:** Wenn erforderliche Zugriffsrechte, Lizenzen, MCP-Server, CLI-Tools oder Python-Pakete fehlen, aktiv beim Nutzer nachfragen statt Ergebnisse zu fingieren.
+5. **Nachvollziehbare Berechnungen:** Für alle thermodynamischen und fluidmechanischen Auslegungen Python nutzen (`thermo`, `CoolProp`, `fluids`, `scipy`, `openpyxl`, `ezdxf`, `matplotlib`, `pymupdf`, `trimesh`). Keine geschätzten Zahlen ohne Rechennachweis.
+6. **Visuelle & technische Selbstprüfung:** Alle erzeugten Grafiken, Fließbilder, 2D-Zeichnungen, 3D-Ansichten, Renderings, PDFs und die interaktive 3D-HTML-Simulation visuell und funktionell (inkl. Browser-Konsolenprüfung) vor Abschluss verifizieren.
+7. **Einheitliches Tagging-System:** Konsistente Tag-Nummern über alle Artefakte (Gas- **und** Warmwasserseite, z. B. `F-101A/B`, `E-101A/B`, `SSV-101A/B`, `PCV-101A/B`, `PSV-101A/B`, `W-SAV-101` / `SSV-201`, `TCV-201A/B`, `XV-…`, `IJ-101/102`, `SKID-01`).
 
 ---
 
-## 4. Erstlauf, Benchmark-Metrik & Weiterentwicklung
+## 4. Benchmark-Metrik & Weiterentwicklung
 
-Da dies ein **Benchmark-Erstlauf** ist, sollen die Ergebnisse für spätere Durchläufe (andere Modelle, verbesserte Tools oder optimierte Prompts) objektiv vergleichbar gemacht werden.
+Jeder Lauf wird nach derselben **100-Punkte-Bewertungsmatrix** bewertet und maschinenlesbar in `11_report/metrics.json` abgelegt:
 
-### 4.1 Pflicht-Metrik im Abschlussbericht (`10_report/metrics.md` oder Abschnitt in `report.md`)
+1. **Vollständigkeit (0–25 Punkte):** Alle 11 Liefergegenstände inkl. DVGW-Regelwerksrecherche, Warmwasser-/W-SAV-Liefergrenze, Skid-Konzept und interaktiver 3D-HTML-Simulation in den geforderten Formaten.
+2. **Ingenieurtechnische & normative Korrektheit (0–25 Punkte):** Nachweisbare DVGW-G-491-/EN-13480-/EN-12186-Konformität (inkl. W-SAV-Absicherung 90/70 °C, Realgas-Thermodynamik, Wanddicken, Druckverluste, Schall-/ATEX-Betrachtung, Skid-Transportfähigkeit).
+3. **Artefakt-übergreifende Konsistenz (0–20 Punkte):** Automatisierter Abgleich über `master_data.json` – 100 % Parität bei Tags, DN/PN, Maßen, Skid- und Liefergrenzen über alle Dokumente.
+4. **Grafische, CAD-, Fertigungs- & Simulationsqualität (0–15 Punkte):** Überlappungsfreie Zeichnungen, sauberes 3D-Skid-Modell (inkl. Kollisionsprüfung), erfolgreich geslictes OrcaSlicer-`.3mf` (< 10 MB), geometrietreues Marketing-Rendering, flüssige 3D-WebGL-Simulation inkl. sichtbarem Regler-Stellverhalten.
+5. **Autonomie, Robustheit & Effizienz (0–15 Punkte):** Laufzeit, Anzahl Rückfragen, effektive Nutzung der MCP-Server/ArtCraft-Apps, Qualität der Dokumentation und Prompt-Evolution.
 
-Im Abschlussbericht ist eine Bewertungsmatrix für diesen Lauf anzulegen und auszufüllen, die mindestens folgende Dimensionen erfasst:
-
-1. **Vollständigkeit (0–25 Punkte):** Wurden alle 10 Liefergegenstände in den geforderten Dateiformaten (`.md`, `.svg`/`.pdf`, `.step`, `.dwg`, `.xlsx`, `.3mf`, `.png`) erstellt?
-2. **Ingenieurtechnische & normative Korrektheit (0–25 Punkte):** Physikalische Plausibilität (Joule-Thomson, Wärmebedarf, Strömungsgeschwindigkeiten, Druckstufen, Werkstoffe), Einhaltung von DVGW G 491 / DIN EN 13480 / ISO 10628-2 / ISO 6412-2, Nachvollziehbarkeit der Python-Skripte.
-3. **Artefakt-übergreifende Konsistenz (0–20 Punkte):** Stimmen Tag-Nummern, DN/PN, Anzahl der Komponenten (2×100 %), Centerline 800 mm und Abmessungen zwischen Auslegung, R&I, Komponentenliste, 3D-Modell, 2D-Zeichnung und Isometrie exakt überein?
-4. **Grafische, CAD- & Fertigungsqualität (0–15 Punkte):** Lesbarkeit von R&I und 2D-Zeichnungen (keine Textüberlappungen, vollständiges Schriftfeld), geometrische Sauberkeit des 3D-Modells, tatsächliche Slicbarkeit/Druckbarkeit des `.3mf`, Realismus des Marketing-Renderings.
-5. **Autonomie, Robustheit & Effizienz (0–15 Punkte):** Erfasste Laufzeit, Anzahl notwendiger Nutzereingriffe/Rückfragen, Tool-/MCP-Fehlerquote, Qualität der dokumentierten Annahmen und Workarounds.
-
-### 4.2 Anweisungen für zukünftige Läufe
-
-- **Vergleichbarkeit sichern:** Bei künftigen Läufen soll dieselbe Metrik-Struktur verwendet werden (inkl. maschinenlesbarer Zusammenfassung als `10_report/metrics.json` mit Zeitstempel, Modell-/Tool-Versionen, eingesetzten ArtCraft Apps, Laufzeit, Rückfragenanzahl und Teilpunktzahlen).
-- **Prompt-Evolution dokumentieren:** Am Ende jedes Laufs soll ein konkreter Änderungsvorschlag (Changelog / Diff-Empfehlung) für `spec.md` erstellt werden, getrennt nach:
-  - *Fachlichen Präzisierungen* (z. B. fehlende Prozessrandbedingungen),
-  - *Tool-/Workflow-Hinweisen* (z. B. bekannte Fallstricke bei MCP-Servern oder Exportformaten),
-  - *Bewertungskriterien* (Schärfung objektiver Prüfpunkte).
+### Maschinenlesbares Format (`11_report/metrics.json`)
+Pflichtfelder für das GitHub-Pages-Leaderboard: `benchmark_version` (`"2.0"`), `run_id`, `timestamp_start`, `timestamp_end`, `duration_minutes`, `model_name`, `spec_version` (`"2.0"`), `artcraft_apps_used`, `autonomy`, `automated_checks`, `scores` (alle 5 Kategorien + `total_score`).
