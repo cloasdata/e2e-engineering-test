@@ -1,0 +1,787 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1684" height="1190" viewBox="0 0 1684 1190">
+<defs>
+  <marker id="arr_sig" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M 0 1 L 7 4 L 0 7 z" fill="#374151"/>
+  </marker>
+  <marker id="arr_vent" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M 0 1 L 7 4 L 0 7 z" fill="#6B7280"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1684" height="1190" fill="#FFFFFF"/>
+<rect x="14" y="14" width="1656" height="1162" fill="none" stroke="#111827" stroke-width="0.8"/>
+<rect x="50" y="28" width="1606" height="1134" fill="none" stroke="#111827" stroke-width="1.8"/>
+<text x="116.91666666666667" y="24" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">1</text>
+<text x="116.91666666666667" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">1</text>
+<text x="250.75" y="24" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">2</text>
+<text x="250.75" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">2</text>
+<line x1="183.83333333333334" y1="14" x2="183.83333333333334" y2="28" stroke="#111827" stroke-width="0.7"/>
+<line x1="183.83333333333334" y1="1162" x2="183.83333333333334" y2="1176" stroke="#111827" stroke-width="0.7"/>
+<text x="384.58333333333337" y="24" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">3</text>
+<text x="384.58333333333337" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">3</text>
+<line x1="317.6666666666667" y1="14" x2="317.6666666666667" y2="28" stroke="#111827" stroke-width="0.7"/>
+<line x1="317.6666666666667" y1="1162" x2="317.6666666666667" y2="1176" stroke="#111827" stroke-width="0.7"/>
+<text x="518.4166666666667" y="24" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">4</text>
+<text x="518.4166666666667" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">4</text>
+<line x1="451.5" y1="14" x2="451.5" y2="28" stroke="#111827" stroke-width="0.7"/>
+<line x1="451.5" y1="1162" x2="451.5" y2="1176" stroke="#111827" stroke-width="0.7"/>
+<text x="652.25" y="24" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">5</text>
+<text x="652.25" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">5</text>
+<line x1="585.3333333333334" y1="14" x2="585.3333333333334" y2="28" stroke="#111827" stroke-width="0.7"/>
+<line x1="585.3333333333334" y1="1162" x2="585.3333333333334" y2="1176" stroke="#111827" stroke-width="0.7"/>
+<text x="786.0833333333334" y="24" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">6</text>
+<text x="786.0833333333334" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">6</text>
+<line x1="719.1666666666667" y1="14" x2="719.1666666666667" y2="28" stroke="#111827" stroke-width="0.7"/>
+<line x1="719.1666666666667" y1="1162" x2="719.1666666666667" y2="1176" stroke="#111827" stroke-width="0.7"/>
+<text x="919.9166666666667" y="24" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">7</text>
+<text x="919.9166666666667" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">7</text>
+<line x1="853.0" y1="14" x2="853.0" y2="28" stroke="#111827" stroke-width="0.7"/>
+<line x1="853.0" y1="1162" x2="853.0" y2="1176" stroke="#111827" stroke-width="0.7"/>
+<text x="1053.75" y="24" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">8</text>
+<text x="1053.75" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">8</text>
+<line x1="986.8333333333334" y1="14" x2="986.8333333333334" y2="28" stroke="#111827" stroke-width="0.7"/>
+<line x1="986.8333333333334" y1="1162" x2="986.8333333333334" y2="1176" stroke="#111827" stroke-width="0.7"/>
+<text x="1187.5833333333335" y="24" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">9</text>
+<text x="1187.5833333333335" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">9</text>
+<line x1="1120.6666666666667" y1="14" x2="1120.6666666666667" y2="28" stroke="#111827" stroke-width="0.7"/>
+<line x1="1120.6666666666667" y1="1162" x2="1120.6666666666667" y2="1176" stroke="#111827" stroke-width="0.7"/>
+<text x="1321.4166666666667" y="24" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">10</text>
+<text x="1321.4166666666667" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">10</text>
+<line x1="1254.5" y1="14" x2="1254.5" y2="28" stroke="#111827" stroke-width="0.7"/>
+<line x1="1254.5" y1="1162" x2="1254.5" y2="1176" stroke="#111827" stroke-width="0.7"/>
+<text x="1455.25" y="24" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">11</text>
+<text x="1455.25" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">11</text>
+<line x1="1388.3333333333335" y1="14" x2="1388.3333333333335" y2="28" stroke="#111827" stroke-width="0.7"/>
+<line x1="1388.3333333333335" y1="1162" x2="1388.3333333333335" y2="1176" stroke="#111827" stroke-width="0.7"/>
+<text x="1589.0833333333335" y="24" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">12</text>
+<text x="1589.0833333333335" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">12</text>
+<line x1="1522.1666666666667" y1="14" x2="1522.1666666666667" y2="28" stroke="#111827" stroke-width="0.7"/>
+<line x1="1522.1666666666667" y1="1162" x2="1522.1666666666667" y2="1176" stroke="#111827" stroke-width="0.7"/>
+<text x="32" y="101.875" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">A</text>
+<text x="1663" y="101.875" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">A</text>
+<text x="32" y="243.625" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">B</text>
+<text x="1663" y="243.625" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">B</text>
+<line x1="14" y1="169.75" x2="50" y2="169.75" stroke="#111827" stroke-width="0.7"/>
+<line x1="1656" y1="169.75" x2="1670" y2="169.75" stroke="#111827" stroke-width="0.7"/>
+<text x="32" y="385.375" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">C</text>
+<text x="1663" y="385.375" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">C</text>
+<line x1="14" y1="311.5" x2="50" y2="311.5" stroke="#111827" stroke-width="0.7"/>
+<line x1="1656" y1="311.5" x2="1670" y2="311.5" stroke="#111827" stroke-width="0.7"/>
+<text x="32" y="527.125" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">D</text>
+<text x="1663" y="527.125" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">D</text>
+<line x1="14" y1="453.25" x2="50" y2="453.25" stroke="#111827" stroke-width="0.7"/>
+<line x1="1656" y1="453.25" x2="1670" y2="453.25" stroke="#111827" stroke-width="0.7"/>
+<text x="32" y="668.875" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">E</text>
+<text x="1663" y="668.875" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">E</text>
+<line x1="14" y1="595.0" x2="50" y2="595.0" stroke="#111827" stroke-width="0.7"/>
+<line x1="1656" y1="595.0" x2="1670" y2="595.0" stroke="#111827" stroke-width="0.7"/>
+<text x="32" y="810.625" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">F</text>
+<text x="1663" y="810.625" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">F</text>
+<line x1="14" y1="736.75" x2="50" y2="736.75" stroke="#111827" stroke-width="0.7"/>
+<line x1="1656" y1="736.75" x2="1670" y2="736.75" stroke="#111827" stroke-width="0.7"/>
+<text x="32" y="952.375" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">G</text>
+<text x="1663" y="952.375" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">G</text>
+<line x1="14" y1="878.5" x2="50" y2="878.5" stroke="#111827" stroke-width="0.7"/>
+<line x1="1656" y1="878.5" x2="1670" y2="878.5" stroke="#111827" stroke-width="0.7"/>
+<text x="32" y="1094.125" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">H</text>
+<text x="1663" y="1094.125" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#374151" text-anchor="middle">H</text>
+<line x1="14" y1="1020.25" x2="50" y2="1020.25" stroke="#111827" stroke-width="0.7"/>
+<line x1="1656" y1="1020.25" x2="1670" y2="1020.25" stroke="#111827" stroke-width="0.7"/>
+<text x="850" y="50" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#111827" text-anchor="middle">R&amp;I-FLIESSBILD (P&amp;ID) – GASDRUCKREGELANLAGE (GDRA) 2×100 % IN SKIDBAUWEISE – STANDORT RINCHNACH</text>
+<text x="850" y="63" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="normal" fill="#374151" text-anchor="middle">Erdgas H (DVGW G 260): 40–60 bar(ü) → 30 bar(ü) | 5–15 kg/s | T2 ≥ 5 °C | Warmwasser-Vorwärmung 90/70 °C (44 % MPG) mit W-SAV (DVGW G 499)</text>
+<rect x="225" y="72" width="1235" height="816" fill="none" stroke="#15803D" stroke-width="1.8" stroke-dasharray="10,5"/>
+<text x="235" y="86" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#15803D" text-anchor="start">SKID-GRENZE (WERKSSEITIG VORGEFERTIGT: MODUL SK-01A + MODUL SK-01B | CL 800 mm ÜBER OKF)</text>
+<line x1="225" y1="444" x2="1460" y2="444" stroke="#15803D" stroke-width="1.1" stroke-dasharray="6,6"/>
+<text x="850" y="440" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#15803D" text-anchor="middle">MODUL-TRENNFUGE Y = 0 (SK-01A: 11,5×2,4 m | SK-01B: 11,5×2,4 m – LKW-STANDARDTRANSPORT ≤ 2,55 m)</text>
+<line x1="68" y1="444" x2="295" y2="444" stroke="#0B3D91" stroke-width="3.2"/>
+<polygon points="79,440 90,444 79,448" fill="#0B3D91" stroke="#0B3D91" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="68" y="376" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#0B3D91" text-anchor="start">ERDGAS H EINGANG</text>
+<text x="68" y="388" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="normal" fill="#374151" text-anchor="start">40–60 bar(ü) | 0–15 °C</text>
+<text x="68" y="399" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="normal" fill="#374151" text-anchor="start">5–15 kg/s | Z=-1,0 m</text>
+<text x="135" y="488" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#0B3D91" text-anchor="middle">L-100-DN200-PN100</text>
+<line x1="156" y1="418" x2="156" y2="472" stroke="#92400E" stroke-width="1.6" stroke-dasharray="4,2"/>
+<text x="156" y="502" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="bold" fill="#92400E" text-anchor="middle">ERDÜBERGANG</text>
+<rect x="101" y="434" width="28" height="20" fill="#F8FAFC" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="111" y1="434" x2="111" y2="454" stroke="#0B3D91" stroke-width="1.4"/>
+<line x1="119" y1="434" x2="119" y2="454" stroke="#0B3D91" stroke-width="1.4"/>
+<rect x="111" y="434" width="8" height="20" fill="#FDE047" stroke="#0B3D91" stroke-width="1.0"/>
+<text x="115" y="429" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">IJ-101</text>
+<text x="115" y="466" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">KKS DN200</text>
+<polygon points="180.0,436.2 180.0,451.8 192,444" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="204.0,436.2 204.0,451.8 192,444" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="192" cy="444" r="5.0" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.4"/>
+<line x1="192" y1="439.0" x2="192" y2="428.0" stroke="#0B3D91" stroke-width="1.2"/>
+<rect x="186" y="423.0" width="12" height="8" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.1"/>
+<text x="192" y="429.0" font-family="Arial, Helvetica, sans-serif" font-size="6" font-weight="bold" fill="#0B3D91" text-anchor="middle">M</text>
+<text x="192" y="465.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">HV-100</text>
+<text x="192" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">DN200 PN100</text>
+<line x1="248" y1="444" x2="248" y2="388" stroke="#374151" stroke-width="1.0"/>
+<circle cx="248" cy="388" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<text x="248" y="385.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">PI</text>
+<text x="248" y="396.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">100</text>
+<line x1="276" y1="444" x2="276" y2="352" stroke="#374151" stroke-width="1.0"/>
+<circle cx="276" cy="352" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="262" y1="352" x2="290" y2="352" stroke="#374151" stroke-width="0.9"/>
+<text x="276" y="349.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">PT</text>
+<text x="276" y="360.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">100</text>
+<line x1="262" y1="444" x2="262" y2="504" stroke="#374151" stroke-width="1.0"/>
+<circle cx="262" cy="504" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="248" y1="504" x2="276" y2="504" stroke="#374151" stroke-width="0.9"/>
+<text x="262" y="501.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">TT</text>
+<text x="262" y="512.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">100</text>
+<line x1="295" y1="240" x2="295" y2="600" stroke="#0B3D91" stroke-width="3.2"/>
+<text x="305" y="104" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="bold" fill="#0B3D91" text-anchor="start">SCHIENE A (BETRIEBSSCHIENE) – 100 % KAPAZITÄT (15 kg/s)</text>
+<text x="575" y="231" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#0B3D91" text-anchor="middle">L-101A-DN200-PN100</text>
+<text x="1380" y="216" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#0E7490" text-anchor="middle">L-102A-DN250-PN40</text>
+<line x1="295" y1="240" x2="915" y2="240" stroke="#0B3D91" stroke-width="3.0"/>
+<line x1="915" y1="240" x2="1135" y2="240" stroke="#0B3D91" stroke-width="2.4"/>
+<line x1="1135" y1="240" x2="1435" y2="240" stroke="#0E7490" stroke-width="3.2"/>
+<polygon points="314,236 325,240 314,244" fill="#0B3D91" stroke="#0B3D91" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="574,236 585,240 574,244" fill="#0B3D91" stroke="#0B3D91" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="774,236 785,240 774,244" fill="#0B3D91" stroke="#0B3D91" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="1164,236 1175,240 1164,244" fill="#0E7490" stroke="#0E7490" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="1408,236 1419,240 1408,244" fill="#0E7490" stroke="#0E7490" stroke-width="1.0" stroke-linejoin="round"/>
+<line x1="420" y1="120" x2="1345" y2="120" stroke="#6B7280" stroke-width="1.6"/>
+<line x1="1345" y1="120" x2="1345" y2="98" stroke="#6B7280" stroke-width="1.6" marker-end="url(#arr_vent)"/>
+<text x="1338" y="108" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#6B7280" text-anchor="end">ÜBER DACH / ATM (EX ZONE 1)</text>
+<text x="850" y="115" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#6B7280" text-anchor="middle">L-103A-DN50-PN40 (Abblase- &amp; Entspannungsleitung Schiene A)</text>
+<polygon points="348.0,232.2 348.0,247.8 360,240" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="372.0,232.2 372.0,247.8 360,240" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="360" cy="240" r="5.0" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.4"/>
+<line x1="360" y1="235.0" x2="360" y2="224.0" stroke="#0B3D91" stroke-width="1.2"/>
+<rect x="354" y="219.0" width="12" height="8" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.1"/>
+<text x="360" y="225.0" font-family="Arial, Helvetica, sans-serif" font-size="6" font-weight="bold" fill="#0B3D91" text-anchor="middle">M</text>
+<text x="360" y="261.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">HV-101A</text>
+<text x="360" y="270.0" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">DN200 PN100</text>
+<line x1="420" y1="240" x2="420" y2="120" stroke="#6B7280" stroke-width="1.3"/>
+<polygon points="414.384,176.36 425.616,176.36 420,185" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="414.384,193.64 425.616,193.64 420,185" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="420" cy="185" r="3.5999999999999996" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4"/>
+<line x1="423.6" y1="185" x2="430.8" y2="185" stroke="#6B7280" stroke-width="1.2"/>
+<line x1="430.8" y1="180.68" x2="430.8" y2="189.32" stroke="#6B7280" stroke-width="1.4"/>
+<text x="408.48" y="184" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="end">HV-103A</text>
+<text x="408.48" y="193" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="end">DN25 PN100</text>
+<rect x="478.0" y="209.0" width="44" height="62" fill="#F8FAFC" stroke="#0B3D91" stroke-width="1.7" rx="10"/>
+<line x1="500" y1="215.0" x2="500" y2="265.0" stroke="#0B3D91" stroke-width="1.5" stroke-dasharray="4,3"/>
+<rect x="492" y="224" width="16" height="32" fill="none" stroke="#0B3D91" stroke-width="1.0" stroke-dasharray="3,2"/>
+<line x1="484" y1="209.0" x2="516" y2="209.0" stroke="#0B3D91" stroke-width="2.4"/>
+<line x1="471.5" y1="232" x2="471.5" y2="248" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="476.5" y1="232" x2="476.5" y2="248" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="523.5" y1="232" x2="523.5" y2="248" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="528.5" y1="232" x2="528.5" y2="248" stroke="#0B3D91" stroke-width="1.5"/>
+<text x="500" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="bold" fill="#111827" text-anchor="middle">F-101A</text>
+<text x="500" y="293.0" font-family="Arial, Helvetica, sans-serif" font-size="7.0" font-weight="normal" fill="#374151" text-anchor="middle">HFA-200 | 5 µm | PN100</text>
+<polyline points="468,240 468,182 486,182" fill="none" stroke="#374151" stroke-width="1.0" stroke-linejoin="round"/>
+<polyline points="532,240 532,182 514,182" fill="none" stroke="#374151" stroke-width="1.0" stroke-linejoin="round"/>
+<circle cx="500" cy="182" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="486" y1="182" x2="514" y2="182" stroke="#374151" stroke-width="0.9"/>
+<text x="500" y="179.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">PDT</text>
+<text x="500" y="190.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">101A</text>
+<text x="500" y="165" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#374151" text-anchor="middle">Δp≤1,0 bar</text>
+<line x1="500" y1="271" x2="500" y2="324" stroke="#6B7280" stroke-width="1.3"/>
+<polygon points="494.54,297.6 505.46,297.6 500,306" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="494.54,314.4 505.46,314.4 500,306" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="500" cy="306" r="3.5" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4"/>
+<line x1="503.5" y1="306" x2="510.5" y2="306" stroke="#6B7280" stroke-width="1.2"/>
+<line x1="510.5" y1="301.8" x2="510.5" y2="310.2" stroke="#6B7280" stroke-width="1.4"/>
+<text x="513.3" y="305" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="start">HV-104A</text>
+<text x="513.3" y="314" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">DN25 Ablass</text>
+<text x="500" y="334" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="middle">Kondensat (geschlossen)</text>
+<rect x="619.0" y="217.0" width="112" height="46" fill="#F8FAFC" stroke="#0B3D91" stroke-width="1.8" rx="14"/>
+<line x1="635.0" y1="217.0" x2="635.0" y2="263.0" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="715.0" y1="217.0" x2="715.0" y2="263.0" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="635.0" y1="230" x2="715.0" y2="230" stroke="#0B3D91" stroke-width="1.1"/>
+<line x1="635.0" y1="240" x2="715.0" y2="240" stroke="#0B3D91" stroke-width="1.1"/>
+<line x1="635.0" y1="250" x2="715.0" y2="250" stroke="#0B3D91" stroke-width="1.1"/>
+<line x1="653" y1="219.0" x2="653" y2="246" stroke="#B91C1C" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="675" y1="219.0" x2="675" y2="246" stroke="#B91C1C" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="697" y1="219.0" x2="697" y2="246" stroke="#B91C1C" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="612.5" y1="232" x2="612.5" y2="248" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="617.5" y1="232" x2="617.5" y2="248" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="732.5" y1="232" x2="732.5" y2="248" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="737.5" y1="232" x2="737.5" y2="248" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="641" y1="264.5" x2="653" y2="264.5" stroke="#B91C1C" stroke-width="1.5"/>
+<line x1="641" y1="269.5" x2="653" y2="269.5" stroke="#B91C1C" stroke-width="1.5"/>
+<line x1="697" y1="264.5" x2="709" y2="264.5" stroke="#1D4ED8" stroke-width="1.5"/>
+<line x1="697" y1="269.5" x2="709" y2="269.5" stroke="#1D4ED8" stroke-width="1.5"/>
+<text x="675" y="203.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#111827" text-anchor="middle">E-101A</text>
+<text x="675" y="213.0" font-family="Arial, Helvetica, sans-serif" font-size="7.0" font-weight="normal" fill="#374151" text-anchor="middle">Funke TPL-G499 | 900 kW | 20,1 m²</text>
+<line x1="770" y1="240" x2="770" y2="186" stroke="#374151" stroke-width="1.0"/>
+<circle cx="770" cy="186" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="756" y1="186" x2="784" y2="186" stroke="#374151" stroke-width="0.9"/>
+<text x="770" y="183.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">TT</text>
+<text x="770" y="194.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">101A</text>
+<text x="770" y="169" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#374151" text-anchor="middle">T1b≈19,5°C</text>
+<polygon points="827,231 827,249 840,240" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="853,231 853,249 840,240" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="840" y1="240" x2="840" y2="218" stroke="#0B3D91" stroke-width="1.4"/>
+<rect x="829" y="206" width="22" height="12" fill="#FEF3C7" stroke="#0B3D91" stroke-width="1.4"/>
+<text x="840" y="214.5" font-family="Arial, Helvetica, sans-serif" font-size="7.0" font-weight="bold" fill="#92400E" text-anchor="middle">SAV</text>
+<line x1="821.5" y1="233" x2="821.5" y2="247" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="826.5" y1="233" x2="826.5" y2="247" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="853.5" y1="233" x2="853.5" y2="247" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="858.5" y1="233" x2="858.5" y2="247" stroke="#0B3D91" stroke-width="1.5"/>
+<text x="840" y="261" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">XV-101A</text>
+<text x="840" y="270" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">HON 711 | pso=36,5 bar</text>
+<polygon points="903.0,230 927.0,234 927.0,246 903.0,250" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="915" y="260" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="middle">200×100</text>
+<polygon points="962,231 962,249 975,240" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="988,231 988,249 975,240" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="975" y1="240" x2="975" y2="220" stroke="#0B3D91" stroke-width="1.4"/>
+<path d="M 962 220 A 13 11 0 0 1 988 220 Z" fill="#E0F2FE" stroke="#0B3D91" stroke-width="1.4"/>
+<text x="975" y="217.5" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="bold" fill="#0B3D91" text-anchor="middle">MON</text>
+<line x1="956.5" y1="233" x2="956.5" y2="247" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="961.5" y1="233" x2="961.5" y2="247" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="988.5" y1="233" x2="988.5" y2="247" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="993.5" y1="233" x2="993.5" y2="247" stroke="#0B3D91" stroke-width="1.5"/>
+<text x="975" y="261" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">PCV-102A</text>
+<text x="975" y="270" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">HON 512 | 32,5 bar</text>
+<polygon points="1057,231 1057,249 1070,240" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="1083,231 1083,249 1070,240" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="1070" y1="240" x2="1070" y2="220" stroke="#0B3D91" stroke-width="1.4"/>
+<path d="M 1057 220 A 13 11 0 0 1 1083 220 Z" fill="#E0F2FE" stroke="#0B3D91" stroke-width="1.4"/>
+<text x="1070" y="217.5" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="bold" fill="#0B3D91" text-anchor="middle">GDR</text>
+<line x1="1051.5" y1="233" x2="1051.5" y2="247" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="1056.5" y1="233" x2="1056.5" y2="247" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="1083.5" y1="233" x2="1083.5" y2="247" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="1088.5" y1="233" x2="1088.5" y2="247" stroke="#0B3D91" stroke-width="1.5"/>
+<text x="1070" y="261" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">PCV-101A</text>
+<text x="1070" y="270" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">HON 512 | 30,0 bar</text>
+<polygon points="1123.0,234 1147.0,229 1147.0,251 1123.0,246" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="1135" y="261" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="middle">100×250</text>
+<line x1="1120" y1="224" x2="1120" y2="256" stroke="#DC2626" stroke-width="1.3" stroke-dasharray="3,2"/>
+<text x="1120" y="221" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="bold" fill="#DC2626" text-anchor="middle">PN100|PN40</text>
+<polyline points="1185,240 1185,158 840,158 840,206" fill="none" stroke="#374151" stroke-width="0.95" stroke-linejoin="round" stroke-dasharray="4,3" marker-end="url(#arr_sig)"/>
+<polyline points="1200,240 1200,170 975,170 975,209" fill="none" stroke="#374151" stroke-width="0.95" stroke-linejoin="round" stroke-dasharray="4,3" marker-end="url(#arr_sig)"/>
+<polyline points="1215,240 1215,182 1070,182 1070,209" fill="none" stroke="#374151" stroke-width="0.95" stroke-linejoin="round" stroke-dasharray="4,3" marker-end="url(#arr_sig)"/>
+<line x1="1172" y1="240" x2="1172" y2="288" stroke="#374151" stroke-width="1.0"/>
+<circle cx="1172" cy="288" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="1158" y1="288" x2="1186" y2="288" stroke="#374151" stroke-width="0.9"/>
+<text x="1172" y="285.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">TIC</text>
+<text x="1172" y="296.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">101A</text>
+<text x="1172" y="311" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#374151" text-anchor="middle">T2≥5°C</text>
+<line x1="1255" y1="240" x2="1255" y2="206" stroke="#0E7490" stroke-width="1.5"/>
+<polygon points="1248,206 1262,206 1255,195" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="1266,188 1266,202 1255,195" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="1255,195 1255,190 1251,187 1259,184 1251,181 1255,178 1255,175" fill="none" stroke="#0E7490" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="1245" y="191" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="end">PSV-101A</text>
+<text x="1245" y="201" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="end">34,0 bar</text>
+<polyline points="1266,195 1285,195 1285,120" fill="none" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="1322" y1="240" x2="1322" y2="120" stroke="#6B7280" stroke-width="1.3"/>
+<polygon points="1316.384,176.36 1327.616,176.36 1322,185" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="1316.384,193.64 1327.616,193.64 1322,185" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="1322" cy="185" r="3.5999999999999996" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4"/>
+<line x1="1325.6" y1="185" x2="1332.8" y2="185" stroke="#6B7280" stroke-width="1.2"/>
+<line x1="1332.8" y1="180.68" x2="1332.8" y2="189.32" stroke="#6B7280" stroke-width="1.4"/>
+<text x="1335.68" y="184" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="start">HV-105A</text>
+<text x="1335.68" y="193" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">DN25 PN40</text>
+<line x1="1292" y1="240" x2="1292" y2="288" stroke="#374151" stroke-width="1.0"/>
+<circle cx="1292" cy="288" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<text x="1292" y="285.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">PI</text>
+<text x="1292" y="296.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">101A</text>
+<polygon points="1368.0,232.2 1368.0,247.8 1380,240" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="1392.0,232.2 1392.0,247.8 1380,240" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="1380" cy="240" r="5.0" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4"/>
+<line x1="1380" y1="235.0" x2="1380" y2="224.0" stroke="#0E7490" stroke-width="1.2"/>
+<rect x="1374" y="219.0" width="12" height="8" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.1"/>
+<text x="1380" y="225.0" font-family="Arial, Helvetica, sans-serif" font-size="6" font-weight="bold" fill="#0E7490" text-anchor="middle">M</text>
+<text x="1380" y="261.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">HV-102A</text>
+<text x="1380" y="270.0" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">DN250 PN40</text>
+<text x="305" y="464" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="bold" fill="#0B3D91" text-anchor="start">SCHIENE B (RESERVESCHIENE) – 100 % KAPAZITÄT (15 kg/s)</text>
+<text x="575" y="591" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#0B3D91" text-anchor="middle">L-101B-DN200-PN100</text>
+<text x="1380" y="576" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#0E7490" text-anchor="middle">L-102B-DN250-PN40</text>
+<line x1="295" y1="600" x2="915" y2="600" stroke="#0B3D91" stroke-width="3.0"/>
+<line x1="915" y1="600" x2="1135" y2="600" stroke="#0B3D91" stroke-width="2.4"/>
+<line x1="1135" y1="600" x2="1435" y2="600" stroke="#0E7490" stroke-width="3.2"/>
+<polygon points="314,596 325,600 314,604" fill="#0B3D91" stroke="#0B3D91" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="574,596 585,600 574,604" fill="#0B3D91" stroke="#0B3D91" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="774,596 785,600 774,604" fill="#0B3D91" stroke="#0B3D91" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="1164,596 1175,600 1164,604" fill="#0E7490" stroke="#0E7490" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="1408,596 1419,600 1408,604" fill="#0E7490" stroke="#0E7490" stroke-width="1.0" stroke-linejoin="round"/>
+<line x1="420" y1="480" x2="1345" y2="480" stroke="#6B7280" stroke-width="1.6"/>
+<line x1="1345" y1="480" x2="1345" y2="458" stroke="#6B7280" stroke-width="1.6" marker-end="url(#arr_vent)"/>
+<text x="1338" y="468" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#6B7280" text-anchor="end">ÜBER DACH / ATM (EX ZONE 1)</text>
+<text x="850" y="475" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#6B7280" text-anchor="middle">L-103B-DN50-PN40 (Abblase- &amp; Entspannungsleitung Schiene B)</text>
+<polygon points="348.0,592.2 348.0,607.8 360,600" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="372.0,592.2 372.0,607.8 360,600" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="360" cy="600" r="5.0" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.4"/>
+<line x1="360" y1="595.0" x2="360" y2="584.0" stroke="#0B3D91" stroke-width="1.2"/>
+<rect x="354" y="579.0" width="12" height="8" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.1"/>
+<text x="360" y="585.0" font-family="Arial, Helvetica, sans-serif" font-size="6" font-weight="bold" fill="#0B3D91" text-anchor="middle">M</text>
+<text x="360" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">HV-101B</text>
+<text x="360" y="630.0" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">DN200 PN100</text>
+<line x1="420" y1="600" x2="420" y2="480" stroke="#6B7280" stroke-width="1.3"/>
+<polygon points="414.384,536.36 425.616,536.36 420,545" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="414.384,553.64 425.616,553.64 420,545" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="420" cy="545" r="3.5999999999999996" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4"/>
+<line x1="423.6" y1="545" x2="430.8" y2="545" stroke="#6B7280" stroke-width="1.2"/>
+<line x1="430.8" y1="540.68" x2="430.8" y2="549.32" stroke="#6B7280" stroke-width="1.4"/>
+<text x="408.48" y="544" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="end">HV-103B</text>
+<text x="408.48" y="553" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="end">DN25 PN100</text>
+<rect x="478.0" y="569.0" width="44" height="62" fill="#F8FAFC" stroke="#0B3D91" stroke-width="1.7" rx="10"/>
+<line x1="500" y1="575.0" x2="500" y2="625.0" stroke="#0B3D91" stroke-width="1.5" stroke-dasharray="4,3"/>
+<rect x="492" y="584" width="16" height="32" fill="none" stroke="#0B3D91" stroke-width="1.0" stroke-dasharray="3,2"/>
+<line x1="484" y1="569.0" x2="516" y2="569.0" stroke="#0B3D91" stroke-width="2.4"/>
+<line x1="471.5" y1="592" x2="471.5" y2="608" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="476.5" y1="592" x2="476.5" y2="608" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="523.5" y1="592" x2="523.5" y2="608" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="528.5" y1="592" x2="528.5" y2="608" stroke="#0B3D91" stroke-width="1.5"/>
+<text x="500" y="643.0" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="bold" fill="#111827" text-anchor="middle">F-101B</text>
+<text x="500" y="653.0" font-family="Arial, Helvetica, sans-serif" font-size="7.0" font-weight="normal" fill="#374151" text-anchor="middle">HFA-200 | 5 µm | PN100</text>
+<polyline points="468,600 468,542 486,542" fill="none" stroke="#374151" stroke-width="1.0" stroke-linejoin="round"/>
+<polyline points="532,600 532,542 514,542" fill="none" stroke="#374151" stroke-width="1.0" stroke-linejoin="round"/>
+<circle cx="500" cy="542" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="486" y1="542" x2="514" y2="542" stroke="#374151" stroke-width="0.9"/>
+<text x="500" y="539.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">PDT</text>
+<text x="500" y="550.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">101B</text>
+<text x="500" y="525" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#374151" text-anchor="middle">Δp≤1,0 bar</text>
+<line x1="500" y1="631" x2="500" y2="684" stroke="#6B7280" stroke-width="1.3"/>
+<polygon points="494.54,657.6 505.46,657.6 500,666" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="494.54,674.4 505.46,674.4 500,666" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="500" cy="666" r="3.5" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4"/>
+<line x1="503.5" y1="666" x2="510.5" y2="666" stroke="#6B7280" stroke-width="1.2"/>
+<line x1="510.5" y1="661.8" x2="510.5" y2="670.2" stroke="#6B7280" stroke-width="1.4"/>
+<text x="513.3" y="665" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="start">HV-104B</text>
+<text x="513.3" y="674" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">DN25 Ablass</text>
+<text x="500" y="694" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="middle">Kondensat (geschlossen)</text>
+<rect x="619.0" y="577.0" width="112" height="46" fill="#F8FAFC" stroke="#0B3D91" stroke-width="1.8" rx="14"/>
+<line x1="635.0" y1="577.0" x2="635.0" y2="623.0" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="715.0" y1="577.0" x2="715.0" y2="623.0" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="635.0" y1="590" x2="715.0" y2="590" stroke="#0B3D91" stroke-width="1.1"/>
+<line x1="635.0" y1="600" x2="715.0" y2="600" stroke="#0B3D91" stroke-width="1.1"/>
+<line x1="635.0" y1="610" x2="715.0" y2="610" stroke="#0B3D91" stroke-width="1.1"/>
+<line x1="653" y1="579.0" x2="653" y2="606" stroke="#B91C1C" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="675" y1="579.0" x2="675" y2="606" stroke="#B91C1C" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="697" y1="579.0" x2="697" y2="606" stroke="#B91C1C" stroke-width="0.9" stroke-dasharray="2,2"/>
+<line x1="612.5" y1="592" x2="612.5" y2="608" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="617.5" y1="592" x2="617.5" y2="608" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="732.5" y1="592" x2="732.5" y2="608" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="737.5" y1="592" x2="737.5" y2="608" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="641" y1="624.5" x2="653" y2="624.5" stroke="#B91C1C" stroke-width="1.5"/>
+<line x1="641" y1="629.5" x2="653" y2="629.5" stroke="#B91C1C" stroke-width="1.5"/>
+<line x1="697" y1="624.5" x2="709" y2="624.5" stroke="#1D4ED8" stroke-width="1.5"/>
+<line x1="697" y1="629.5" x2="709" y2="629.5" stroke="#1D4ED8" stroke-width="1.5"/>
+<text x="675" y="563.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#111827" text-anchor="middle">E-101B</text>
+<text x="675" y="573.0" font-family="Arial, Helvetica, sans-serif" font-size="7.0" font-weight="normal" fill="#374151" text-anchor="middle">Funke TPL-G499 | 900 kW | 20,1 m²</text>
+<line x1="770" y1="600" x2="770" y2="546" stroke="#374151" stroke-width="1.0"/>
+<circle cx="770" cy="546" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="756" y1="546" x2="784" y2="546" stroke="#374151" stroke-width="0.9"/>
+<text x="770" y="543.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">TT</text>
+<text x="770" y="554.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">101B</text>
+<text x="770" y="529" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#374151" text-anchor="middle">T1b≈19,5°C</text>
+<polygon points="827,591 827,609 840,600" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="853,591 853,609 840,600" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="840" y1="600" x2="840" y2="578" stroke="#0B3D91" stroke-width="1.4"/>
+<rect x="829" y="566" width="22" height="12" fill="#FEF3C7" stroke="#0B3D91" stroke-width="1.4"/>
+<text x="840" y="574.5" font-family="Arial, Helvetica, sans-serif" font-size="7.0" font-weight="bold" fill="#92400E" text-anchor="middle">SAV</text>
+<line x1="821.5" y1="593" x2="821.5" y2="607" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="826.5" y1="593" x2="826.5" y2="607" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="853.5" y1="593" x2="853.5" y2="607" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="858.5" y1="593" x2="858.5" y2="607" stroke="#0B3D91" stroke-width="1.5"/>
+<text x="840" y="621" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">XV-101B</text>
+<text x="840" y="630" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">HON 711 | pso=36,5 bar</text>
+<polygon points="903.0,590 927.0,594 927.0,606 903.0,610" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="915" y="620" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="middle">200×100</text>
+<polygon points="962,591 962,609 975,600" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="988,591 988,609 975,600" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="975" y1="600" x2="975" y2="580" stroke="#0B3D91" stroke-width="1.4"/>
+<path d="M 962 580 A 13 11 0 0 1 988 580 Z" fill="#E0F2FE" stroke="#0B3D91" stroke-width="1.4"/>
+<text x="975" y="577.5" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="bold" fill="#0B3D91" text-anchor="middle">MON</text>
+<line x1="956.5" y1="593" x2="956.5" y2="607" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="961.5" y1="593" x2="961.5" y2="607" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="988.5" y1="593" x2="988.5" y2="607" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="993.5" y1="593" x2="993.5" y2="607" stroke="#0B3D91" stroke-width="1.5"/>
+<text x="975" y="621" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">PCV-102B</text>
+<text x="975" y="630" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">HON 512 | 32,5 bar</text>
+<polygon points="1057,591 1057,609 1070,600" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="1083,591 1083,609 1070,600" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="1070" y1="600" x2="1070" y2="580" stroke="#0B3D91" stroke-width="1.4"/>
+<path d="M 1057 580 A 13 11 0 0 1 1083 580 Z" fill="#E0F2FE" stroke="#0B3D91" stroke-width="1.4"/>
+<text x="1070" y="577.5" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="bold" fill="#0B3D91" text-anchor="middle">GDR</text>
+<line x1="1051.5" y1="593" x2="1051.5" y2="607" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="1056.5" y1="593" x2="1056.5" y2="607" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="1083.5" y1="593" x2="1083.5" y2="607" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="1088.5" y1="593" x2="1088.5" y2="607" stroke="#0B3D91" stroke-width="1.5"/>
+<text x="1070" y="621" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">PCV-101B</text>
+<text x="1070" y="630" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">HON 512 | 30,0 bar</text>
+<polygon points="1123.0,594 1147.0,589 1147.0,611 1123.0,606" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="1135" y="621" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="middle">100×250</text>
+<line x1="1120" y1="584" x2="1120" y2="616" stroke="#DC2626" stroke-width="1.3" stroke-dasharray="3,2"/>
+<text x="1120" y="581" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="bold" fill="#DC2626" text-anchor="middle">PN100|PN40</text>
+<polyline points="1185,600 1185,518 840,518 840,566" fill="none" stroke="#374151" stroke-width="0.95" stroke-linejoin="round" stroke-dasharray="4,3" marker-end="url(#arr_sig)"/>
+<polyline points="1200,600 1200,530 975,530 975,569" fill="none" stroke="#374151" stroke-width="0.95" stroke-linejoin="round" stroke-dasharray="4,3" marker-end="url(#arr_sig)"/>
+<polyline points="1215,600 1215,542 1070,542 1070,569" fill="none" stroke="#374151" stroke-width="0.95" stroke-linejoin="round" stroke-dasharray="4,3" marker-end="url(#arr_sig)"/>
+<line x1="1172" y1="600" x2="1172" y2="648" stroke="#374151" stroke-width="1.0"/>
+<circle cx="1172" cy="648" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="1158" y1="648" x2="1186" y2="648" stroke="#374151" stroke-width="0.9"/>
+<text x="1172" y="645.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">TIC</text>
+<text x="1172" y="656.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">101B</text>
+<text x="1172" y="671" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#374151" text-anchor="middle">T2≥5°C</text>
+<line x1="1255" y1="600" x2="1255" y2="566" stroke="#0E7490" stroke-width="1.5"/>
+<polygon points="1248,566 1262,566 1255,555" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="1266,548 1266,562 1255,555" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="1255,555 1255,550 1251,547 1259,544 1251,541 1255,538 1255,535" fill="none" stroke="#0E7490" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="1245" y="551" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="end">PSV-101B</text>
+<text x="1245" y="561" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="end">34,0 bar</text>
+<polyline points="1266,555 1285,555 1285,480" fill="none" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="1322" y1="600" x2="1322" y2="480" stroke="#6B7280" stroke-width="1.3"/>
+<polygon points="1316.384,536.36 1327.616,536.36 1322,545" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="1316.384,553.64 1327.616,553.64 1322,545" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="1322" cy="545" r="3.5999999999999996" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.4"/>
+<line x1="1325.6" y1="545" x2="1332.8" y2="545" stroke="#6B7280" stroke-width="1.2"/>
+<line x1="1332.8" y1="540.68" x2="1332.8" y2="549.32" stroke="#6B7280" stroke-width="1.4"/>
+<text x="1335.68" y="544" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="start">HV-105B</text>
+<text x="1335.68" y="553" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">DN25 PN40</text>
+<line x1="1292" y1="600" x2="1292" y2="648" stroke="#374151" stroke-width="1.0"/>
+<circle cx="1292" cy="648" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<text x="1292" y="645.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">PI</text>
+<text x="1292" y="656.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">101B</text>
+<polygon points="1368.0,592.2 1368.0,607.8 1380,600" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="1392.0,592.2 1392.0,607.8 1380,600" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="1380" cy="600" r="5.0" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4"/>
+<line x1="1380" y1="595.0" x2="1380" y2="584.0" stroke="#0E7490" stroke-width="1.2"/>
+<rect x="1374" y="579.0" width="12" height="8" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.1"/>
+<text x="1380" y="585.0" font-family="Arial, Helvetica, sans-serif" font-size="6" font-weight="bold" fill="#0E7490" text-anchor="middle">M</text>
+<text x="1380" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">HV-102B</text>
+<text x="1380" y="630.0" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">DN250 PN40</text>
+<line x1="1435" y1="240" x2="1435" y2="600" stroke="#0E7490" stroke-width="3.2"/>
+<line x1="1435" y1="444" x2="1642" y2="444" stroke="#0E7490" stroke-width="3.2"/>
+<polygon points="1629,440 1640,444 1629,448" fill="#0E7490" stroke="#0E7490" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="1642" y="376" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#0E7490" text-anchor="end">ERDGAS H AUSGANG</text>
+<text x="1642" y="388" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="normal" fill="#374151" text-anchor="end">30,0 bar(ü) | T2 ≥ 5 °C</text>
+<text x="1642" y="399" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="normal" fill="#374151" text-anchor="end">MOPd=40 bar | Z=-1,0 m</text>
+<text x="1545" y="488" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#0E7490" text-anchor="middle">L-199-DN250-PN40</text>
+<line x1="1476" y1="444" x2="1476" y2="388" stroke="#374151" stroke-width="1.0"/>
+<circle cx="1476" cy="388" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<text x="1476" y="385.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">PI</text>
+<text x="1476" y="396.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">199</text>
+<line x1="1454" y1="444" x2="1454" y2="350" stroke="#374151" stroke-width="1.0"/>
+<circle cx="1454" cy="350" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="1440" y1="350" x2="1468" y2="350" stroke="#374151" stroke-width="0.9"/>
+<text x="1454" y="347.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">PT</text>
+<text x="1454" y="358.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">199</text>
+<line x1="1465" y1="444" x2="1465" y2="504" stroke="#374151" stroke-width="1.0"/>
+<circle cx="1465" cy="504" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="1451" y1="504" x2="1479" y2="504" stroke="#374151" stroke-width="0.9"/>
+<text x="1465" y="501.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">TT</text>
+<text x="1465" y="512.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">199</text>
+<polygon points="1510.0,436.2 1510.0,451.8 1522,444" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="1534.0,436.2 1534.0,451.8 1522,444" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="1522" cy="444" r="5.0" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.4"/>
+<line x1="1522" y1="439.0" x2="1522" y2="428.0" stroke="#0E7490" stroke-width="1.2"/>
+<rect x="1516" y="423.0" width="12" height="8" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.1"/>
+<text x="1522" y="429.0" font-family="Arial, Helvetica, sans-serif" font-size="6" font-weight="bold" fill="#0E7490" text-anchor="middle">M</text>
+<text x="1522" y="465.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">HV-199</text>
+<text x="1522" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">DN250 PN40</text>
+<line x1="1560" y1="418" x2="1560" y2="472" stroke="#92400E" stroke-width="1.6" stroke-dasharray="4,2"/>
+<text x="1560" y="502" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="bold" fill="#92400E" text-anchor="middle">ERDÜBERGANG</text>
+<rect x="1584" y="434" width="28" height="20" fill="#F8FAFC" stroke="#0E7490" stroke-width="1.5"/>
+<line x1="1594" y1="434" x2="1594" y2="454" stroke="#0E7490" stroke-width="1.4"/>
+<line x1="1602" y1="434" x2="1602" y2="454" stroke="#0E7490" stroke-width="1.4"/>
+<rect x="1594" y="434" width="8" height="20" fill="#FDE047" stroke="#0E7490" stroke-width="1.0"/>
+<text x="1598" y="429" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">IJ-102</text>
+<text x="1598" y="466" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">KKS DN250</text>
+<line x1="1460" y1="725" x2="1460" y2="890" stroke="#DC2626" stroke-width="2.4" stroke-dasharray="6,3"/>
+<text x="1466" y="736" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#DC2626" text-anchor="start">LIEFERGRENZE WARMWASSER (BATTERY LIMIT)</text>
+<text x="1466" y="747" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#DC2626" text-anchor="start">Gegenflansche nach W-SAV (DVGW G 499)</text>
+<line x1="1460" y1="768" x2="1635" y2="768" stroke="#B91C1C" stroke-width="2.4" stroke-dasharray="6,3"/>
+<polygon points="1541,764 1530,768 1541,772" fill="#B91C1C" stroke="#B91C1C" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="1635" y="761" font-family="Arial, Helvetica, sans-serif" font-size="7.6" font-weight="bold" fill="#B91C1C" text-anchor="end">WW VORLAUF 90 °C (bauseits)</text>
+<text x="1635" y="779" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="end">44 % MPG | 42,5 m³/h | 900 kW</text>
+<line x1="1460" y1="852" x2="1635" y2="852" stroke="#1D4ED8" stroke-width="2.4" stroke-dasharray="6,3"/>
+<polygon points="1529,848 1540,852 1529,856" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="1635" y="845" font-family="Arial, Helvetica, sans-serif" font-size="7.6" font-weight="bold" fill="#1D4ED8" text-anchor="end">WW RÜCKLAUF 70 °C (bauseits)</text>
+<text x="1635" y="863" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="end">ΔT = 20 K | Δp_Skid ≈ 0,66 bar</text>
+<line x1="1457.5" y1="758" x2="1457.5" y2="778" stroke="#DC2626" stroke-width="1.5"/>
+<line x1="1462.5" y1="758" x2="1462.5" y2="778" stroke="#DC2626" stroke-width="1.5"/>
+<text x="1467" y="786" font-family="Arial, Helvetica, sans-serif" font-size="7.4" font-weight="bold" fill="#DC2626" text-anchor="start">BL-WW-VL</text>
+<line x1="1457.5" y1="842" x2="1457.5" y2="862" stroke="#DC2626" stroke-width="1.5"/>
+<line x1="1462.5" y1="842" x2="1462.5" y2="862" stroke="#DC2626" stroke-width="1.5"/>
+<text x="1467" y="872" font-family="Arial, Helvetica, sans-serif" font-size="7.4" font-weight="bold" fill="#DC2626" text-anchor="start">BL-WW-RL</text>
+<line x1="608" y1="768" x2="1460" y2="768" stroke="#B91C1C" stroke-width="2.5"/>
+<line x1="570" y1="852" x2="1460" y2="852" stroke="#1D4ED8" stroke-width="2.5"/>
+<text x="850" y="761" font-family="Arial, Helvetica, sans-serif" font-size="7.3" font-weight="bold" fill="#B91C1C" text-anchor="middle">L-201-DN100-PN40 (Warmwasser Vorlauf 90 °C, 44 % MPG)</text>
+<text x="850" y="865" font-family="Arial, Helvetica, sans-serif" font-size="7.3" font-weight="bold" fill="#1D4ED8" text-anchor="middle">L-202-DN100-PN40 (Warmwasser Rücklauf 70 °C, 44 % MPG)</text>
+<polygon points="1106,764 1095,768 1106,772" fill="#B91C1C" stroke="#B91C1C" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="1094,848 1105,852 1094,856" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="1.0" stroke-linejoin="round"/>
+<line x1="1375.5" y1="759" x2="1375.5" y2="777" stroke="#B91C1C" stroke-width="1.5"/>
+<line x1="1380.5" y1="759" x2="1380.5" y2="777" stroke="#B91C1C" stroke-width="1.5"/>
+<line x1="1403.5" y1="759" x2="1403.5" y2="777" stroke="#B91C1C" stroke-width="1.5"/>
+<line x1="1408.5" y1="759" x2="1408.5" y2="777" stroke="#B91C1C" stroke-width="1.5"/>
+<polygon points="1380,760 1380,776 1392,768" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="1404,760 1404,776 1392,768" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="1392" y1="768" x2="1392" y2="750" stroke="#B91C1C" stroke-width="1.4"/>
+<rect x="1377" y="738" width="30" height="12" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+<text x="1392" y="746.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#991B1B" text-anchor="middle">W-SAV</text>
+<text x="1392" y="787" font-family="Arial, Helvetica, sans-serif" font-size="8.2" font-weight="bold" fill="#111827" text-anchor="middle">W-SAV-201</text>
+<text x="1392" y="796" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="middle">HON 790 | 6 bar</text>
+<line x1="1375.5" y1="843" x2="1375.5" y2="861" stroke="#1D4ED8" stroke-width="1.5"/>
+<line x1="1380.5" y1="843" x2="1380.5" y2="861" stroke="#1D4ED8" stroke-width="1.5"/>
+<line x1="1403.5" y1="843" x2="1403.5" y2="861" stroke="#1D4ED8" stroke-width="1.5"/>
+<line x1="1408.5" y1="843" x2="1408.5" y2="861" stroke="#1D4ED8" stroke-width="1.5"/>
+<polygon points="1380,844 1380,860 1392,852" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="1404,844 1404,860 1392,852" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="1392" y1="852" x2="1392" y2="834" stroke="#1D4ED8" stroke-width="1.4"/>
+<rect x="1377" y="822" width="30" height="12" fill="#FEE2E2" stroke="#1D4ED8" stroke-width="1.5"/>
+<text x="1392" y="830.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#991B1B" text-anchor="middle">W-SAV</text>
+<text x="1392" y="871" font-family="Arial, Helvetica, sans-serif" font-size="8.2" font-weight="bold" fill="#111827" text-anchor="middle">W-SAV-202</text>
+<text x="1392" y="880" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="middle">HON 790 | 6 bar</text>
+<line x1="1325" y1="768" x2="1325" y2="732" stroke="#374151" stroke-width="1.0"/>
+<circle cx="1325" cy="732" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="1311" y1="732" x2="1339" y2="732" stroke="#374151" stroke-width="0.9"/>
+<text x="1325" y="729.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">PT</text>
+<text x="1325" y="740.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">201</text>
+<text x="1325" y="715" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#374151" text-anchor="middle">SIL2</text>
+<line x1="1278" y1="768" x2="1278" y2="732" stroke="#374151" stroke-width="1.0"/>
+<circle cx="1278" cy="732" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<text x="1278" y="729.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">PI</text>
+<text x="1278" y="740.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">201</text>
+<line x1="1325" y1="852" x2="1325" y2="816" stroke="#374151" stroke-width="1.0"/>
+<circle cx="1325" cy="816" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="1311" y1="816" x2="1339" y2="816" stroke="#374151" stroke-width="0.9"/>
+<text x="1325" y="813.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">PT</text>
+<text x="1325" y="824.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">202</text>
+<text x="1342" y="819" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#374151" text-anchor="start">SIL2</text>
+<line x1="1278" y1="852" x2="1278" y2="816" stroke="#374151" stroke-width="1.0"/>
+<circle cx="1278" cy="816" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<text x="1278" y="813.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">PI</text>
+<text x="1278" y="824.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">202</text>
+<polygon points="1202.4,761.76 1202.4,774.24 1212,768" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="1221.6,761.76 1221.6,774.24 1212,768" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="1212" cy="768" r="4.0" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.4"/>
+<line x1="1212" y1="764.0" x2="1212" y2="755.2" stroke="#B91C1C" stroke-width="1.2"/>
+<line x1="1206.4" y1="755.2" x2="1217.6" y2="755.2" stroke="#B91C1C" stroke-width="1.5"/>
+<text x="1212" y="745.6" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">HV-201</text>
+<text x="1212" y="752.8" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">DN100 PN40</text>
+<polygon points="1202.4,845.76 1202.4,858.24 1212,852" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="1221.6,845.76 1221.6,858.24 1212,852" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="1212" cy="852" r="4.0" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4"/>
+<line x1="1212" y1="848.0" x2="1212" y2="839.2" stroke="#1D4ED8" stroke-width="1.2"/>
+<line x1="1206.4" y1="839.2" x2="1217.6" y2="839.2" stroke="#1D4ED8" stroke-width="1.5"/>
+<text x="1212" y="868.8" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle">HV-202</text>
+<text x="1212" y="876.0" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle">DN100 PN40</text>
+<line x1="1148" y1="768" x2="1148" y2="732" stroke="#374151" stroke-width="1.0"/>
+<circle cx="1148" cy="732" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="1134" y1="732" x2="1162" y2="732" stroke="#374151" stroke-width="0.9"/>
+<text x="1148" y="729.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">TT</text>
+<text x="1148" y="740.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">201</text>
+<text x="1148" y="715" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#374151" text-anchor="middle">90°C</text>
+<line x1="1148" y1="852" x2="1148" y2="816" stroke="#374151" stroke-width="1.0"/>
+<circle cx="1148" cy="816" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="1134" y1="816" x2="1162" y2="816" stroke="#374151" stroke-width="0.9"/>
+<text x="1148" y="813.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">TT</text>
+<text x="1148" y="824.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">202</text>
+<text x="1165" y="819" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#374151" text-anchor="start">70°C</text>
+<rect x="992" y="806" width="56" height="34" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="1.6" rx="8"/>
+<line x1="1020" y1="852" x2="1020" y2="840" stroke="#1D4ED8" stroke-width="1.8"/>
+<text x="1020" y="825" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="middle">D-201</text>
+<text x="1020" y="835" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#374151" text-anchor="middle">Entgaser</text>
+<line x1="1004" y1="806" x2="1004" y2="734" stroke="#6B7280" stroke-width="1.4"/>
+<rect x="988" y="718" width="32" height="16" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.3" rx="3"/>
+<text x="1004" y="728.5" font-family="Arial, Helvetica, sans-serif" font-size="6.4" font-weight="bold" fill="#111827" text-anchor="middle">AV-201</text>
+<line x1="1036" y1="806" x2="1036" y2="744" stroke="#1D4ED8" stroke-width="1.4"/>
+<polygon points="1029,744 1043,744 1036,733" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="1047,726 1047,740 1036,733" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="1036,733 1036,728 1032,725 1040,722 1032,719 1036,716 1036,713" fill="none" stroke="#1D4ED8" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="1051" y="729" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="start">PSV-201</text>
+<text x="1051" y="739" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">10 bar</text>
+<polyline points="1004,718 1004,700 1092,700 1092,680" fill="none" stroke="#6B7280" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr_vent)"/>
+<polyline points="1047,733 1066,733 1066,700" fill="none" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="1098" y="691" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#6B7280" text-anchor="start">L-203-DN50-PN40 → ATM (G 499)</text>
+<line x1="647" y1="768" x2="647" y2="627" stroke="#B91C1C" stroke-width="2.2"/>
+<polygon points="643,744 647,733 651,744" fill="#B91C1C" stroke="#B91C1C" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="640.916,688.64 653.084,688.64 647,698" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="640.916,707.36 653.084,707.36 647,698" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="647" cy="698" r="3.9000000000000004" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.4"/>
+<line x1="650.9" y1="698" x2="658.6999999999999" y2="698" stroke="#B91C1C" stroke-width="1.2"/>
+<line x1="658.6999999999999" y1="693.32" x2="658.6999999999999" y2="702.68" stroke="#B91C1C" stroke-width="1.4"/>
+<text x="634.52" y="697" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="end">HV-203B</text>
+<text x="634.52" y="706" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="end">DN100</text>
+<polyline points="703,627 703,718 845,718 845,852" fill="none" stroke="#1D4ED8" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="699,659 703,670 707,659" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="696.916,676.64 709.084,676.64 703,686" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="696.916,695.36 709.084,695.36 703,686" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="703" cy="686" r="3.9000000000000004" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4"/>
+<line x1="706.9" y1="686" x2="714.6999999999999" y2="686" stroke="#1D4ED8" stroke-width="1.2"/>
+<line x1="714.6999999999999" y1="681.32" x2="714.6999999999999" y2="690.68" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="717.82" y="685" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="start">HV-204B</text>
+<text x="717.82" y="694" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">DN100</text>
+<polygon points="784,711 784,725 795,718" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="806,711 806,725 795,718" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="795" y1="718" x2="795" y2="701" stroke="#1D4ED8" stroke-width="1.3"/>
+<path d="M 784 701 A 11 9 0 0 1 806 701 Z" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.3"/>
+<text x="795" y="699" font-family="Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D4ED8" text-anchor="middle">FO</text>
+<text x="795" y="736" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="middle">TCV-201B</text>
+<text x="795" y="745" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="middle">SAMSON 3241-7</text>
+<polyline points="1172,662 1172,688 795,688 795,701" fill="none" stroke="#374151" stroke-width="1.0" stroke-linejoin="round" stroke-dasharray="3,3" marker-end="url(#arr_sig)"/>
+<polyline points="608,768 608,355 647,355 647,267" fill="none" stroke="#B91C1C" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="604,411 608,400 612,411" fill="#B91C1C" stroke="#B91C1C" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="640.916,308.64 653.084,308.64 647,318" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="640.916,327.36 653.084,327.36 647,318" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="647" cy="318" r="3.9000000000000004" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.4"/>
+<line x1="650.9" y1="318" x2="658.6999999999999" y2="318" stroke="#B91C1C" stroke-width="1.2"/>
+<line x1="658.6999999999999" y1="313.32" x2="658.6999999999999" y2="322.68" stroke="#B91C1C" stroke-width="1.4"/>
+<text x="634.52" y="317" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="end">HV-203A</text>
+<text x="634.52" y="326" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="end">DN100</text>
+<polyline points="703,267 703,382 822,382 822,426 570,426 570,852" fill="none" stroke="#1D4ED8" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="566,514 570,525 574,514" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="1.0" stroke-linejoin="round"/>
+<polygon points="696.916,308.64 709.084,308.64 703,318" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="696.916,327.36 709.084,327.36 703,318" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="703" cy="318" r="3.9000000000000004" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4"/>
+<line x1="706.9" y1="318" x2="714.6999999999999" y2="318" stroke="#1D4ED8" stroke-width="1.2"/>
+<line x1="714.6999999999999" y1="313.32" x2="714.6999999999999" y2="322.68" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="717.82" y="317" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="start">HV-204A</text>
+<text x="717.82" y="326" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">DN100</text>
+<polygon points="751,375 751,389 762,382" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="773,375 773,389 762,382" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="762" y1="382" x2="762" y2="365" stroke="#1D4ED8" stroke-width="1.3"/>
+<path d="M 751 365 A 11 9 0 0 1 773 365 Z" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.3"/>
+<text x="762" y="363" font-family="Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D4ED8" text-anchor="middle">FO</text>
+<text x="762" y="400" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="middle">TCV-201A</text>
+<text x="762" y="409" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="middle">SAMSON 3241-7</text>
+<polyline points="1172,302 1172,342 762,342 762,365" fill="none" stroke="#374151" stroke-width="1.0" stroke-linejoin="round" stroke-dasharray="3,3" marker-end="url(#arr_sig)"/>
+<rect x="60" y="902" width="490" height="248" fill="#FAFAFA" stroke="#111827" stroke-width="1.2"/>
+<rect x="60" y="902" width="490" height="22" fill="#E2E8F0" stroke="#111827" stroke-width="1.2"/>
+<text x="305" y="917" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="bold" fill="#111827" text-anchor="middle">LEGENDE &amp; SYMBOLE (DIN EN ISO 10628-2)</text>
+<polygon points="86.84,942.696 86.84,953.304 95,948" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="103.16,942.696 103.16,953.304 95,948" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="95" cy="948" r="3.4000000000000004" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.4"/>
+<line x1="95" y1="944.6" x2="95" y2="937.12" stroke="#0B3D91" stroke-width="1.2"/>
+<rect x="89" y="933.72" width="12" height="8" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.1"/>
+<text x="95" y="937.8000000000001" font-family="Arial, Helvetica, sans-serif" font-size="6" font-weight="bold" fill="#0B3D91" text-anchor="middle">M</text>
+<text x="95" y="928.96" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle"></text>
+<text x="122" y="951" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#111827" text-anchor="start">Kugelhahn (Volldurchgang, Schneckengetriebe)</text>
+<polygon points="82,986 82,1004 95,995" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="108,986 108,1004 95,995" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="95" y1="995" x2="95" y2="973" stroke="#0B3D91" stroke-width="1.4"/>
+<rect x="84" y="961" width="22" height="12" fill="#FEF3C7" stroke="#0B3D91" stroke-width="1.4"/>
+<text x="95" y="969.5" font-family="Arial, Helvetica, sans-serif" font-size="7.0" font-weight="bold" fill="#92400E" text-anchor="middle">SAV</text>
+<line x1="76.5" y1="988" x2="76.5" y2="1002" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="81.5" y1="988" x2="81.5" y2="1002" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="108.5" y1="988" x2="108.5" y2="1002" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="113.5" y1="988" x2="113.5" y2="1002" stroke="#0B3D91" stroke-width="1.5"/>
+<text x="95" y="1016" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle"></text>
+<text x="95" y="1025" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle"></text>
+<text x="122" y="990" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#111827" text-anchor="start">SAV – Sicherheitsabsperrventil (HON 711)</text>
+<polygon points="82,1035 82,1053 95,1044" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="108,1035 108,1053 95,1044" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="95" y1="1044" x2="95" y2="1024" stroke="#0B3D91" stroke-width="1.4"/>
+<path d="M 82 1024 A 13 11 0 0 1 108 1024 Z" fill="#E0F2FE" stroke="#0B3D91" stroke-width="1.4"/>
+<text x="95" y="1021.5" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="bold" fill="#0B3D91" text-anchor="middle">GDR</text>
+<line x1="76.5" y1="1037" x2="76.5" y2="1051" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="81.5" y1="1037" x2="81.5" y2="1051" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="108.5" y1="1037" x2="108.5" y2="1051" stroke="#0B3D91" stroke-width="1.5"/>
+<line x1="113.5" y1="1037" x2="113.5" y2="1051" stroke="#0B3D91" stroke-width="1.5"/>
+<text x="95" y="1065" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="middle"></text>
+<text x="95" y="1074" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="middle"></text>
+<text x="122" y="1039" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#111827" text-anchor="start">Gas-Druckregelgerät / Monitor (HON 512)</text>
+<line x1="78.5" y1="1085" x2="78.5" y2="1103" stroke="#B91C1C" stroke-width="1.5"/>
+<line x1="83.5" y1="1085" x2="83.5" y2="1103" stroke="#B91C1C" stroke-width="1.5"/>
+<line x1="106.5" y1="1085" x2="106.5" y2="1103" stroke="#B91C1C" stroke-width="1.5"/>
+<line x1="111.5" y1="1085" x2="111.5" y2="1103" stroke="#B91C1C" stroke-width="1.5"/>
+<polygon points="83,1086 83,1102 95,1094" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="107,1086 107,1102 95,1094" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="95" y1="1094" x2="95" y2="1076" stroke="#B91C1C" stroke-width="1.4"/>
+<rect x="80" y="1064" width="30" height="12" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.5"/>
+<text x="95" y="1072.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#991B1B" text-anchor="middle">W-SAV</text>
+<text x="95" y="1113" font-family="Arial, Helvetica, sans-serif" font-size="8.2" font-weight="bold" fill="#111827" text-anchor="middle"></text>
+<text x="95" y="1122" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="middle"></text>
+<text x="122" y="1090" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#111827" text-anchor="start">W-SAV – Wasser-SAV (HON 790, DVGW G 499)</text>
+<polygon points="84,1127 84,1141 95,1134" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="106,1127 106,1141 95,1134" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="95" y1="1134" x2="95" y2="1117" stroke="#1D4ED8" stroke-width="1.3"/>
+<path d="M 84 1117 A 11 9 0 0 1 106 1117 Z" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.3"/>
+<text x="95" y="1115" font-family="Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D4ED8" text-anchor="middle">FO</text>
+<text x="122" y="1137" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#111827" text-anchor="start">Temperaturregelventil pneum. Fail-Open (SAMSON)</text>
+<line x1="335" y1="945" x2="370" y2="945" stroke="#0B3D91" stroke-width="3.0"/>
+<text x="377" y="948" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#111827" text-anchor="start">Erdgas H HD (40–60 bar, PN 100)</text>
+<line x1="335" y1="965" x2="370" y2="965" stroke="#0E7490" stroke-width="3.0"/>
+<text x="377" y="968" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#111827" text-anchor="start">Erdgas H MD (30 bar, PN 40)</text>
+<line x1="335" y1="985" x2="370" y2="985" stroke="#B91C1C" stroke-width="2.5"/>
+<text x="377" y="988" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#111827" text-anchor="start">Warmwasser Vorlauf 90 °C (44% MPG)</text>
+<line x1="335" y1="1005" x2="370" y2="1005" stroke="#1D4ED8" stroke-width="2.5"/>
+<text x="377" y="1008" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#111827" text-anchor="start">Warmwasser Rücklauf 70 °C (44% MPG)</text>
+<line x1="335" y1="1025" x2="370" y2="1025" stroke="#6B7280" stroke-width="1.8"/>
+<text x="377" y="1028" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#111827" text-anchor="start">Entspannungs- / Abblase- / Entgasungsleitung</text>
+<line x1="335" y1="1045" x2="370" y2="1045" stroke="#374151" stroke-width="1.1" stroke-dasharray="4,3"/>
+<text x="377" y="1048" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#111827" text-anchor="start">Impuls- / Steuer- / MSR-Signalleitung</text>
+<line x1="335" y1="1065" x2="370" y2="1065" stroke="#15803D" stroke-width="1.8" stroke-dasharray="8,4"/>
+<text x="377" y="1068" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#111827" text-anchor="start">Skid-Grenze / Modul-Trennfuge</text>
+<line x1="335" y1="1085" x2="370" y2="1085" stroke="#DC2626" stroke-width="2.2" stroke-dasharray="5,3"/>
+<text x="377" y="1088" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#111827" text-anchor="start">Liefergrenze (Battery Limit Gegenflansch)</text>
+<circle cx="352" cy="1118" r="14" fill="#FFFFFF" stroke="#374151" stroke-width="1.2"/>
+<line x1="338" y1="1118" x2="366" y2="1118" stroke="#374151" stroke-width="0.9"/>
+<text x="352" y="1115.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="middle">PT</text>
+<text x="352" y="1126.5" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#111827" text-anchor="middle">100</text>
+<text x="377" y="1115" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="normal" fill="#111827" text-anchor="start">Feldgerät mit Fernübertragung (4–20 mA, Ex ia)</text>
+<text x="377" y="1127" font-family="Arial, Helvetica, sans-serif" font-size="7.0" font-weight="normal" fill="#374151" text-anchor="start">ohne Querstrich = Vor-Ort-Anzeige (Manometer)</text>
+<rect x="562" y="902" width="385" height="248" fill="#FAFAFA" stroke="#111827" stroke-width="1.2"/>
+<rect x="562" y="902" width="385" height="22" fill="#E2E8F0" stroke="#111827" stroke-width="1.2"/>
+<text x="754" y="917" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#111827" text-anchor="middle">PROZESSDATEN &amp; DRUCKSTAFFELUNG (DVGW G 491 / G 499)</text>
+<text x="570" y="940" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="start">Medium Gasseite:</text>
+<text x="682" y="940" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#374151" text-anchor="start">Erdgas H (DVGW G 260), Hs=11,51 kWh/Nm³, d=0,61</text>
+<text x="570" y="958.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="start">Fall A (Max. Heizl.):</text>
+<text x="682" y="958.5" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#374151" text-anchor="start">60→30 bar(ü) | 0 °C | 15 kg/s | Q_net=791,3 kW (Des. 900 kW)</text>
+<text x="570" y="977.0" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="start">Fall B (Max. Vol.):</text>
+<text x="682" y="977.0" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#374151" text-anchor="start">40→30 bar(ü) | 15 °C | 15 kg/s | v_max=14,26 m/s (≤20 m/s)</text>
+<text x="570" y="995.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="start">Fall C (Teillast):</text>
+<text x="682" y="995.5" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#374151" text-anchor="start">60→30 bar(ü) | 15 °C | 5 kg/s | Reglerhub 11,5 % | Q=61,9 kW</text>
+<text x="570" y="1014.0" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="start">Fall N (Nominal):</text>
+<text x="682" y="1014.0" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#374151" text-anchor="start">50→30 bar(ü) | 8 °C | 10 kg/s | T2=5,0 °C | Q=180,7 kW</text>
+<text x="570" y="1032.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="start">Wärmeträger (WW):</text>
+<text x="682" y="1032.5" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#374151" text-anchor="start">44 % MPG/Wasser (-24,6 °C Frostschutz), 90/70 °C, 42,5 m³/h</text>
+<text x="570" y="1051.0" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="start">Auslegungsdruck HD:</text>
+<text x="682" y="1051.0" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#374151" text-anchor="start">DPu=70 bar(ü), MOPu=63 bar(ü), PN 100 / Class 600, P355NL1</text>
+<text x="570" y="1069.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="start">Auslegungsdruck MD:</text>
+<text x="682" y="1069.5" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#374151" text-anchor="start">DPd=MOPd=40 bar(ü), MIPd=44 bar(ü), PN 40, P355NL1</text>
+<text x="570" y="1088.0" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="start">Druckstaffelung G491:</text>
+<text x="682" y="1088.0" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#374151" text-anchor="start">GDR 30,0 &lt; MON 32,5 &lt; SBV 34,0 &lt; SAV 36,5 ≤ MOPd 40,0 bar</text>
+<text x="570" y="1106.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="start">W-SAV Absicherung:</text>
+<text x="682" y="1106.5" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#374151" text-anchor="start">HON 790 DN100 (VL &amp; RL, p_ausl=6,0 bar) + D-201/AV-201/PSV-201</text>
+<text x="570" y="1125.0" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#111827" text-anchor="start">Schall (IEC 60534):</text>
+<text x="682" y="1125.0" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#374151" text-anchor="start">81,7 dB(A) @ 1 m (Low-Noise HON 512 + 80 mm Isolierung)</text>
+<rect x="959" y="902" width="290" height="248" fill="#FAFAFA" stroke="#111827" stroke-width="1.2"/>
+<rect x="959" y="902" width="290" height="22" fill="#E2E8F0" stroke="#111827" stroke-width="1.2"/>
+<text x="1104" y="917" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#111827" text-anchor="middle">STANDORT, SKIDBAUWEISE &amp; ATEX-HINWEISE</text>
+<text x="967" y="940" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#111827" text-anchor="start">1. Standort: Rinchnach (565 m ü. NN, Bayerischer Wald),</text>
+<text x="967" y="954.8" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#111827" text-anchor="start">   Außenaufstellung -20/+35 °C, Schneezone 3 (2,81 kN/m²).</text>
+<text x="967" y="969.5999999999999" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#111827" text-anchor="start">2. Modulare 2-Skid-Bauweise (SK-01A / SK-01B, je 11,5×2,4 m),</text>
+<text x="967" y="984.3999999999999" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#111827" text-anchor="start">   Standard-LKW-transportfähig (≤2,55 m) ohne Sondertransp.</text>
+<text x="967" y="999.1999999999998" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#111827" text-anchor="start">3. Aufstellung auf flachem Betonfundament (12,5×5,8×0,4 m),</text>
+<text x="967" y="1013.9999999999998" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#111827" text-anchor="start">   Rohrmittenhöhe (Centerline) exakt 800 mm über OKF.</text>
+<text x="967" y="1028.7999999999997" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#111827" text-anchor="start">4. Redundanz 2×100 %: Schienen A &amp; B einzeln absperr-,</text>
+<text x="967" y="1043.5999999999997" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#111827" text-anchor="start">   entspann- und inertisierbar (HV-103/105A/B).</text>
+<text x="967" y="1058.3999999999996" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#111827" text-anchor="start">5. KKS-Trennung am Erdübergang über Monoblock-Isolier-</text>
+<text x="967" y="1073.1999999999996" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#111827" text-anchor="start">   stücke IJ-101 (DN200) &amp; IJ-102 (DN250) mit Trennfunkenstr.</text>
+<text x="967" y="1087.9999999999995" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#111827" text-anchor="start">6. ATEX 2014/34/EU (IIA/T1): Zone 1 um Ausblasemündungen</text>
+<text x="967" y="1102.7999999999995" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#111827" text-anchor="start">   (r=1 m), Zone 2 um Flansche/Armaturen; Feldgeräte Ex ia.</text>
+<text x="967" y="1117.5999999999995" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#111827" text-anchor="start">7. Liefergrenze WW: Gegenflansche BL-WW-VL &amp; BL-WW-RL</text>
+<text x="967" y="1132.3999999999994" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="normal" fill="#111827" text-anchor="start">   (DN100 PN40) unmittelbar nach W-SAV-201 / W-SAV-202.</text>
+<rect x="1261" y="902" width="391" height="248" fill="#FFFFFF" stroke="#111827" stroke-width="1.8"/>
+<line x1="1261" y1="950" x2="1652" y2="950" stroke="#111827" stroke-width="1.2"/>
+<line x1="1261" y1="1014" x2="1652" y2="1014" stroke="#111827" stroke-width="1.2"/>
+<line x1="1261" y1="1062" x2="1652" y2="1062" stroke="#111827" stroke-width="1.2"/>
+<line x1="1261" y1="1106" x2="1652" y2="1106" stroke="#111827" stroke-width="1.2"/>
+<line x1="1456" y1="1062" x2="1456" y2="1150" stroke="#111827" stroke-width="1.0"/>
+<line x1="1556" y1="1062" x2="1556" y2="1150" stroke="#111827" stroke-width="1.0"/>
+<text x="1271" y="920" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">Eigentümer / Planer (DIN EN ISO 7200):</text>
+<text x="1271" y="939" font-family="Arial, Helvetica, sans-serif" font-size="11.0" font-weight="bold" fill="#0B3D91" text-anchor="start">Bavaria GasTech Engineering GmbH, Regen</text>
+<text x="1271" y="964" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">Benennung / Titel:</text>
+<text x="1271" y="982" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#111827" text-anchor="start">R&amp;I-Fließbild (P&amp;ID) – GDRA 2×100 % Skid</text>
+<text x="1271" y="999" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="normal" fill="#374151" text-anchor="start">Standort Rinchnach | Erdgas H 40–60/30 bar | WW 90/70 °C</text>
+<text x="1271" y="1028" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">Dokumentenart &amp; Maßgebliche Normen:</text>
+<text x="1271" y="1045" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="start">Rohrleitungs- und Instrumentenfließschema nach DIN EN ISO 10628-2</text>
+<text x="1271" y="1056" font-family="Arial, Helvetica, sans-serif" font-size="6.8" font-weight="normal" fill="#374151" text-anchor="start">DVGW G 491:2022-07 | DVGW G 499:2026-02 | DIN EN 12186 | ISO 5457 / 7200</text>
+<text x="1271" y="1076" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">Dokumenten-Nr.:</text>
+<text x="1271" y="1094" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#111827" text-anchor="start">BGT-GDRA-RIN-2026-001-PID</text>
+<text x="1464" y="1076" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">Ausgabedatum:</text>
+<text x="1464" y="1094" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#111827" text-anchor="start">2026-12-22</text>
+<text x="1564" y="1076" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">Revision:</text>
+<text x="1564" y="1094" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#111827" text-anchor="start">Rev. A</text>
+<text x="1271" y="1120" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">Erstellt / Geprüft (SSOT):</text>
+<text x="1271" y="1138" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#111827" text-anchor="start">Core-Benchmark v3.0 / VectorCraft</text>
+<text x="1464" y="1120" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">Maßstab / Format:</text>
+<text x="1464" y="1138" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#111827" text-anchor="start">o. M. / DIN A2</text>
+<text x="1564" y="1120" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="normal" fill="#374151" text-anchor="start">Blatt:</text>
+<text x="1564" y="1138" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="bold" fill="#111827" text-anchor="start">1 / 1</text>
+</svg>

@@ -1,0 +1,19684 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1024
+  9
+$ACADMAINTVER
+ 70
+6
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$LASTSAVEDBY
+  1
+ezdxf
+  9
+$INSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$EXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$EXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$LIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$LIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$ORTHOMODE
+ 70
+0
+  9
+$REGENMODE
+ 70
+1
+  9
+$FILLMODE
+ 70
+1
+  9
+$QTEXTMODE
+ 70
+0
+  9
+$MIRRTEXT
+ 70
+1
+  9
+$LTSCALE
+ 40
+1.0
+  9
+$ATTMODE
+ 70
+1
+  9
+$TEXTSIZE
+ 40
+2.5
+  9
+$TRACEWID
+ 40
+1.0
+  9
+$TEXTSTYLE
+  7
+Standard
+  9
+$CLAYER
+  8
+0
+  9
+$CELTYPE
+  6
+ByLayer
+  9
+$CECOLOR
+ 62
+256
+  9
+$CELTSCALE
+ 40
+1.0
+  9
+$DISPSILH
+ 70
+0
+  9
+$DIMSCALE
+ 40
+1.0
+  9
+$DIMASZ
+ 40
+2.5
+  9
+$DIMEXO
+ 40
+0.625
+  9
+$DIMDLI
+ 40
+3.75
+  9
+$DIMRND
+ 40
+0.0
+  9
+$DIMDLE
+ 40
+0.0
+  9
+$DIMEXE
+ 40
+1.25
+  9
+$DIMTP
+ 40
+0.0
+  9
+$DIMTM
+ 40
+0.0
+  9
+$DIMTXT
+ 40
+2.5
+  9
+$DIMCEN
+ 40
+2.5
+  9
+$DIMTSZ
+ 40
+0.0
+  9
+$DIMTOL
+ 70
+0
+  9
+$DIMLIM
+ 70
+0
+  9
+$DIMTIH
+ 70
+0
+  9
+$DIMTOH
+ 70
+0
+  9
+$DIMSE1
+ 70
+0
+  9
+$DIMSE2
+ 70
+0
+  9
+$DIMTAD
+ 70
+1
+  9
+$DIMZIN
+ 70
+8
+  9
+$DIMBLK
+  1
+
+  9
+$DIMASO
+ 70
+1
+  9
+$DIMSHO
+ 70
+1
+  9
+$DIMPOST
+  1
+
+  9
+$DIMAPOST
+  1
+
+  9
+$DIMALT
+ 70
+0
+  9
+$DIMALTD
+ 70
+3
+  9
+$DIMALTF
+ 40
+0.03937007874
+  9
+$DIMLFAC
+ 40
+1.0
+  9
+$DIMTOFL
+ 70
+1
+  9
+$DIMTVP
+ 40
+0.0
+  9
+$DIMTIX
+ 70
+0
+  9
+$DIMSOXD
+ 70
+0
+  9
+$DIMSAH
+ 70
+0
+  9
+$DIMBLK1
+  1
+
+  9
+$DIMBLK2
+  1
+
+  9
+$DIMSTYLE
+  2
+ISO-25
+  9
+$DIMCLRD
+ 70
+0
+  9
+$DIMCLRE
+ 70
+0
+  9
+$DIMCLRT
+ 70
+0
+  9
+$DIMTFAC
+ 40
+1.0
+  9
+$DIMGAP
+ 40
+0.625
+  9
+$DIMJUST
+ 70
+0
+  9
+$DIMSD1
+ 70
+0
+  9
+$DIMSD2
+ 70
+0
+  9
+$DIMTOLJ
+ 70
+0
+  9
+$DIMTZIN
+ 70
+8
+  9
+$DIMALTZ
+ 70
+0
+  9
+$DIMALTTZ
+ 70
+0
+  9
+$DIMUPT
+ 70
+0
+  9
+$DIMDEC
+ 70
+2
+  9
+$DIMTDEC
+ 70
+2
+  9
+$DIMALTU
+ 70
+2
+  9
+$DIMALTTD
+ 70
+3
+  9
+$DIMTXSTY
+  7
+Standard
+  9
+$DIMAUNIT
+ 70
+0
+  9
+$DIMADEC
+ 70
+0
+  9
+$DIMALTRND
+ 40
+0.0
+  9
+$DIMAZIN
+ 70
+0
+  9
+$DIMDSEP
+ 70
+44
+  9
+$DIMATFIT
+ 70
+3
+  9
+$DIMFRAC
+ 70
+0
+  9
+$DIMLDRBLK
+  1
+
+  9
+$DIMLUNIT
+ 70
+2
+  9
+$DIMLWD
+ 70
+-2
+  9
+$DIMLWE
+ 70
+-2
+  9
+$DIMTMOVE
+ 70
+0
+  9
+$DIMFXL
+ 40
+1.0
+  9
+$DIMFXLON
+ 70
+0
+  9
+$DIMJOGANG
+ 40
+0.785398163397
+  9
+$DIMTFILL
+ 70
+0
+  9
+$DIMTFILLCLR
+ 70
+0
+  9
+$DIMARCSYM
+ 70
+0
+  9
+$DIMLTYPE
+  6
+
+  9
+$DIMLTEX1
+  6
+
+  9
+$DIMLTEX2
+  6
+
+  9
+$DIMTXTDIRECTION
+ 70
+0
+  9
+$LUNITS
+ 70
+2
+  9
+$LUPREC
+ 70
+4
+  9
+$SKETCHINC
+ 40
+1.0
+  9
+$FILLETRAD
+ 40
+10.0
+  9
+$AUNITS
+ 70
+0
+  9
+$AUPREC
+ 70
+2
+  9
+$MENU
+  1
+.
+  9
+$ELEVATION
+ 40
+0.0
+  9
+$PELEVATION
+ 40
+0.0
+  9
+$THICKNESS
+ 40
+0.0
+  9
+$LIMCHECK
+ 70
+0
+  9
+$CHAMFERA
+ 40
+0.0
+  9
+$CHAMFERB
+ 40
+0.0
+  9
+$CHAMFERC
+ 40
+0.0
+  9
+$CHAMFERD
+ 40
+0.0
+  9
+$SKPOLY
+ 70
+0
+  9
+$TDCREATE
+ 40
+2461397.7681712965
+  9
+$TDUCREATE
+ 40
+2458532.153996898
+  9
+$TDUPDATE
+ 40
+2461397.7681712965
+  9
+$TDUUPDATE
+ 40
+2458532.1544311
+  9
+$TDINDWG
+ 40
+0.0
+  9
+$TDUSRTIMER
+ 40
+0.0
+  9
+$USRTIMER
+ 70
+1
+  9
+$ANGBASE
+ 50
+0.0
+  9
+$ANGDIR
+ 70
+0
+  9
+$PDMODE
+ 70
+0
+  9
+$PDSIZE
+ 40
+0.0
+  9
+$PLINEWID
+ 40
+0.0
+  9
+$SPLFRAME
+ 70
+0
+  9
+$SPLINETYPE
+ 70
+6
+  9
+$SPLINESEGS
+ 70
+8
+  9
+$HANDSEED
+  5
+25D
+  9
+$SURFTAB1
+ 70
+6
+  9
+$SURFTAB2
+ 70
+6
+  9
+$SURFTYPE
+ 70
+6
+  9
+$SURFU
+ 70
+6
+  9
+$SURFV
+ 70
+6
+  9
+$UCSBASE
+  2
+
+  9
+$UCSNAME
+  2
+
+  9
+$UCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$UCSORTHOREF
+  2
+
+  9
+$UCSORTHOVIEW
+ 70
+0
+  9
+$UCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSBASE
+  2
+
+  9
+$PUCSNAME
+  2
+
+  9
+$PUCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$PUCSORTHOREF
+  2
+
+  9
+$PUCSORTHOVIEW
+ 70
+0
+  9
+$PUCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$USERI1
+ 70
+0
+  9
+$USERI2
+ 70
+0
+  9
+$USERI3
+ 70
+0
+  9
+$USERI4
+ 70
+0
+  9
+$USERI5
+ 70
+0
+  9
+$USERR1
+ 40
+0.0
+  9
+$USERR2
+ 40
+0.0
+  9
+$USERR3
+ 40
+0.0
+  9
+$USERR4
+ 40
+0.0
+  9
+$USERR5
+ 40
+0.0
+  9
+$WORLDVIEW
+ 70
+1
+  9
+$SHADEDGE
+ 70
+3
+  9
+$SHADEDIF
+ 70
+70
+  9
+$TILEMODE
+ 70
+1
+  9
+$MAXACTVP
+ 70
+64
+  9
+$PINSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PLIMCHECK
+ 70
+0
+  9
+$PEXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$PEXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$PLIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$PLIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$UNITMODE
+ 70
+0
+  9
+$VISRETAIN
+ 70
+1
+  9
+$PLINEGEN
+ 70
+0
+  9
+$PSLTSCALE
+ 70
+1
+  9
+$TREEDEPTH
+ 70
+3020
+  9
+$CMLSTYLE
+  2
+Standard
+  9
+$CMLJUST
+ 70
+0
+  9
+$CMLSCALE
+ 40
+20.0
+  9
+$PROXYGRAPHICS
+ 70
+1
+  9
+$MEASUREMENT
+ 70
+1
+  9
+$CELWEIGHT
+370
+-1
+  9
+$ENDCAPS
+280
+0
+  9
+$JOINSTYLE
+280
+0
+  9
+$LWDISPLAY
+290
+0
+  9
+$INSUNITS
+ 70
+6
+  9
+$HYPERLINKBASE
+  1
+
+  9
+$STYLESHEET
+  1
+
+  9
+$XEDIT
+290
+1
+  9
+$CEPSNTYPE
+380
+0
+  9
+$PSTYLEMODE
+290
+1
+  9
+$FINGERPRINTGUID
+  2
+{E4C1403B-3C4C-4C0D-8E21-55080FCAEF0F}
+  9
+$VERSIONGUID
+  2
+{1E885705-9C1F-42ED-BC46-ACC5FA9DD7D5}
+  9
+$EXTNAMES
+290
+1
+  9
+$PSVPSCALE
+ 40
+0.0
+  9
+$OLESTARTUP
+290
+0
+  9
+$SORTENTS
+280
+127
+  9
+$INDEXCTL
+280
+0
+  9
+$HIDETEXT
+280
+1
+  9
+$XCLIPFRAME
+280
+1
+  9
+$HALOGAP
+280
+0
+  9
+$OBSCOLOR
+ 70
+257
+  9
+$OBSLTYPE
+280
+0
+  9
+$INTERSECTIONDISPLAY
+280
+0
+  9
+$INTERSECTIONCOLOR
+ 70
+257
+  9
+$DIMASSOC
+280
+2
+  9
+$PROJECTNAME
+  1
+
+  9
+$CAMERADISPLAY
+290
+0
+  9
+$LENSLENGTH
+ 40
+50.0
+  9
+$CAMERAHEIGHT
+ 40
+0.0
+  9
+$STEPSPERSEC
+ 40
+24.0
+  9
+$STEPSIZE
+ 40
+100.0
+  9
+$3DDWFPREC
+ 40
+2.0
+  9
+$PSOLWIDTH
+ 40
+0.005
+  9
+$PSOLHEIGHT
+ 40
+0.08
+  9
+$LOFTANG1
+ 40
+1.570796326795
+  9
+$LOFTANG2
+ 40
+1.570796326795
+  9
+$LOFTMAG1
+ 40
+0.0
+  9
+$LOFTMAG2
+ 40
+0.0
+  9
+$LOFTPARAM
+ 70
+7
+  9
+$LOFTNORMALS
+280
+1
+  9
+$LATITUDE
+ 40
+37.795
+  9
+$LONGITUDE
+ 40
+-122.394
+  9
+$NORTHDIRECTION
+ 40
+0.0
+  9
+$TIMEZONE
+ 70
+-8000
+  9
+$LIGHTGLYPHDISPLAY
+280
+1
+  9
+$TILEMODELIGHTSYNCH
+280
+1
+  9
+$CMATERIAL
+347
+20
+  9
+$SOLIDHIST
+280
+0
+  9
+$SHOWHIST
+280
+1
+  9
+$DWFFRAME
+280
+2
+  9
+$DGNFRAME
+280
+2
+  9
+$REALWORLDSCALE
+290
+1
+  9
+$INTERFERECOLOR
+ 62
+256
+  9
+$CSHADOW
+280
+0
+  9
+$SHADOWPLANELOCATION
+ 40
+0.0
+  0
+ENDSEC
+  0
+SECTION
+  2
+CLASSES
+  0
+CLASS
+  1
+ACDBDICTIONARYWDFLT
+  2
+AcDbDictionaryWithDefault
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SUN
+  2
+AcDbSun
+  3
+SCENEOE
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+VISUALSTYLE
+  2
+AcDbVisualStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MATERIAL
+  2
+AcDbMaterial
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SCALE
+  2
+AcDbScale
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+TABLESTYLE
+  2
+AcDbTableStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MLEADERSTYLE
+  2
+AcDbMLeaderStyle
+  3
+ACDB_MLEADERSTYLE_CLASS
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+DICTIONARYVAR
+  2
+AcDbDictionaryVar
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+CELLSTYLEMAP
+  2
+AcDbCellStyleMap
+  3
+ObjectDBX Classes
+ 90
+1152
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MENTALRAYRENDERSETTINGS
+  2
+AcDbMentalRayRenderSettings
+  3
+SCENEOE
+ 90
+1024
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBDETAILVIEWSTYLE
+  2
+AcDbDetailViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBSECTIONVIEWSTYLE
+  2
+AcDbSectionViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+RASTERVARIABLES
+  2
+AcDbRasterVariables
+  3
+ISM
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBPLACEHOLDER
+  2
+AcDbPlaceHolder
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+LAYOUT
+  2
+AcDbLayout
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+VPORT
+  5
+8
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+VPORT
+  5
+23
+330
+8
+100
+AcDbSymbolTableRecord
+100
+AcDbViewportTableRecord
+  2
+*Active
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+1.0
+ 21
+1.0
+ 12
+0.0
+ 22
+0.0
+ 13
+0.0
+ 23
+0.0
+ 14
+0.5
+ 24
+0.5
+ 15
+0.5
+ 25
+0.5
+ 16
+0.0
+ 26
+0.0
+ 36
+1.0
+ 17
+0.0
+ 27
+0.0
+ 37
+0.0
+ 40
+1000.0
+ 41
+1.34
+ 42
+50.0
+ 43
+0.0
+ 44
+0.0
+ 50
+0.0
+ 51
+0.0
+ 71
+0
+ 72
+1000
+ 73
+1
+ 74
+3
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+0
+281
+0
+ 65
+0
+146
+0.0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LTYPE
+  5
+2
+330
+0
+100
+AcDbSymbolTable
+ 70
+5
+  0
+LTYPE
+  5
+24
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByBlock
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+25
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByLayer
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+26
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+Continuous
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+3D
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHED
+ 70
+0
+  3
+Dashed
+ 72
+65
+ 73
+2
+ 40
+0.6
+ 49
+0.4
+ 74
+0
+ 49
+-0.2
+ 74
+0
+  0
+LTYPE
+  5
+3E
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTER
+ 70
+0
+  3
+Center
+ 72
+65
+ 73
+4
+ 40
+1.2
+ 49
+0.8
+ 74
+0
+ 49
+-0.15
+ 74
+0
+ 49
+0.1
+ 74
+0
+ 49
+-0.15
+ 74
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  5
+1
+330
+0
+100
+AcDbSymbolTable
+ 70
+16
+  0
+LAYER
+  5
+27
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+28
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Defpoints
+ 70
+0
+ 62
+7
+  6
+Continuous
+290
+0
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+2F
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BORDER
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+30
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+GAS_HD
+ 70
+0
+ 62
+5
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+31
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+GAS_MD
+ 70
+0
+ 62
+4
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+32
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+VENT
+ 70
+0
+ 62
+8
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+33
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+WW_VL
+ 70
+0
+ 62
+1
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+34
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+WW_RL
+ 70
+0
+ 62
+150
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+35
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+VALVES
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+36
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+SAFETY
+ 70
+0
+ 62
+30
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+37
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+KKS
+ 70
+0
+ 62
+40
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+38
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+WELDS
+ 70
+0
+ 62
+1
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+39
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+DIMS
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+3A
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TEXT
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+3B
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+MTO
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+3C
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+AUX
+ 70
+0
+ 62
+9
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+  5
+5
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+STYLE
+  5
+29
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+txt
+  4
+
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  5
+7
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+UCS
+  5
+6
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+APPID
+  5
+3
+330
+0
+100
+AcDbSymbolTable
+ 70
+3
+  0
+APPID
+  5
+2A
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD
+ 70
+0
+  0
+APPID
+  5
+25A
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+HATCHBACKGROUNDCOLOR
+ 70
+0
+  0
+APPID
+  5
+25B
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+EZDXF
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+DIMSTYLE
+  5
+4
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+100
+AcDbDimStyleTable
+  0
+DIMSTYLE
+105
+2B
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+1.0
+ 41
+2.5
+ 42
+0.625
+ 43
+3.75
+ 44
+1.25
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+2.5
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+1.0
+145
+0.0
+146
+1.0
+147
+0.625
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+8
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+44
+279
+0
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+0
+289
+3
+290
+0
+371
+-2
+372
+-2
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+9
+330
+0
+100
+AcDbSymbolTable
+ 70
+2
+  0
+BLOCK_RECORD
+  5
+17
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+340
+1A
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1B
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+340
+1E
+ 70
+0
+280
+1
+281
+0
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+18
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Model_Space
+  1
+
+  0
+ENDBLK
+  5
+19
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1C
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space
+  1
+
+  0
+ENDBLK
+  5
+1D
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LWPOLYLINE
+  5
+3F
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+18
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 10
+594.0
+ 20
+0.0
+ 10
+594.0
+ 20
+420.0
+ 10
+0.0
+ 20
+420.0
+ 10
+0.0
+ 20
+0.0
+  0
+LWPOLYLINE
+  5
+40
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+35
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+20.0
+ 20
+10.0
+ 10
+584.0
+ 20
+10.0
+ 10
+584.0
+ 20
+410.0
+ 10
+20.0
+ 20
+410.0
+ 10
+20.0
+ 20
+10.0
+  0
+TEXT
+  5
+41
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+212.0
+ 20
+402.0
+ 30
+0.0
+ 40
+4.4
+  1
+ROHRISOMETRIE (DIN EN ISO 6412-2) – GASDRUCKREGELANLAGE RINCHNACH – STRANG SCHIENE A
+ 72
+1
+ 11
+212.0
+ 21
+402.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+42
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+212.0
+ 20
+395.0
+ 30
+0.0
+ 40
+2.5
+  1
+Leitungen: L-100-DN200-PN100 -> L-101A-DN200-PN100 -> L-102A-DN250-PN40 -> L-199-DN250-PN40 | Abblase: L-103A-DN50-PN40 | Werkstoff: P355NL1
+ 72
+1
+ 11
+212.0
+ 21
+395.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+CIRCLE
+  5
+43
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+370
+20
+100
+AcDbCircle
+ 10
+52.0
+ 20
+366.0
+ 30
+0.0
+ 40
+13.0
+  0
+LINE
+  5
+44
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+40
+100
+AcDbLine
+ 10
+52.0
+ 20
+366.0
+ 30
+0.0
+ 11
+42.47372055837117
+ 21
+371.5
+ 31
+0.0
+  0
+LINE
+  5
+45
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+52.0
+ 20
+366.0
+ 30
+0.0
+ 11
+59.79422863405995
+ 21
+370.5
+ 31
+0.0
+  0
+LINE
+  5
+46
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+52.0
+ 20
+366.0
+ 30
+0.0
+ 11
+52.0
+ 21
+376.0
+ 31
+0.0
+  0
+TEXT
+  5
+47
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+39.97372055837117
+ 20
+373.0
+ 30
+0.0
+ 40
+3.2
+  1
+N (+Y)
+ 72
+2
+ 11
+39.97372055837117
+ 21
+373.0
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+TEXT
+  5
+48
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+61.79422863405995
+ 20
+371.5
+ 30
+0.0
+ 40
+2.4
+  1
+O (+X)
+ 11
+61.79422863405995
+ 21
+371.5
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+TEXT
+  5
+49
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+52.0
+ 20
+378.0
+ 30
+0.0
+ 40
+2.2
+  1
++Z
+ 72
+1
+ 11
+52.0
+ 21
+378.0
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+TEXT
+  5
+4A
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+52.0
+ 20
+349.5
+ 30
+0.0
+ 40
+2.1
+  1
+UNMASSSTAEBLICH (o. M.)
+ 72
+1
+ 11
+52.0
+ 21
+349.5
+ 31
+0.0
+100
+AcDbText
+ 73
+3
+  0
+LWPOLYLINE
+  5
+4B
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+25
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+24.0
+ 20
+14.0
+ 10
+209.0
+ 20
+14.0
+ 10
+209.0
+ 20
+76.0
+ 10
+24.0
+ 20
+76.0
+ 10
+24.0
+ 20
+14.0
+  0
+LINE
+  5
+4C
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+24.0
+ 20
+68.5
+ 30
+0.0
+ 11
+209.0
+ 21
+68.5
+ 31
+0.0
+  0
+TEXT
+  5
+4D
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+116.5
+ 20
+72.2
+ 30
+0.0
+ 40
+2.5
+  1
+SCHWEISSNAHT-, PRUEF- & PROZESSDATEN (STRANG A)
+ 72
+1
+ 11
+116.5
+ 21
+72.2
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+4E
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+27.0
+ 20
+64.0
+ 30
+0.0
+ 40
+2.15
+  1
+Werkstoff Druckleitungen: P355NL1 (1.0566, EN 10216-3), MDMT = -40 C
+ 11
+27.0
+ 21
+64.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+4F
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+27.0
+ 20
+57.9
+ 30
+0.0
+ 40
+2.15
+  1
+HD-Teil (L-100/L-101A): DN200 (219,1x8,0) / DN100 (114,3x6,3), DP=70 bar, STP=100,1 bar
+ 11
+27.0
+ 21
+57.9
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+50
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+27.0
+ 20
+51.8
+ 30
+0.0
+ 40
+2.15
+  1
+MD-Teil (L-102A/L-199): DN250 (273,0x6,3), DP=MOPd=40 bar, MIPd=44 bar, STP=57,2 bar
+ 11
+27.0
+ 21
+51.8
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+51
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+27.0
+ 20
+45.699999999999996
+ 30
+0.0
+ 40
+2.15
+  1
+Abblaseleitung L-103A:  DN50 (60,3x3,6), DP=40 bar | Isolierung MD: 80 mm Schallschutz
+ 11
+27.0
+ 21
+45.699999999999996
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+52
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+27.0
+ 20
+39.599999999999994
+ 30
+0.0
+ 40
+2.15
+  1
+Schweissnaehte: Kreis = Werkstattnaht (WS, W01..W24) | Rechteck = Montagenaht (FW)
+ 11
+27.0
+ 21
+39.599999999999994
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+53
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+27.0
+ 20
+33.49999999999999
+ 30
+0.0
+ 40
+2.15
+  1
+ZfP (EN 13480-5, z=1,0): 100 % VT + 100 % RT/UT auf alle Rundnaehte; DGRL Kat. III/IV
+ 11
+27.0
+ 21
+33.49999999999999
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+54
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+27.0
+ 20
+27.39999999999999
+ 30
+0.0
+ 40
+2.15
+  1
+Rohrmittenhoehe (CL): exakt +800 mm ueber OKF (+-0,000 m) | Erduebergang: -1000 mm
+ 11
+27.0
+ 21
+27.39999999999999
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+55
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+27.0
+ 20
+21.29999999999999
+ 30
+0.0
+ 40
+2.15
+  1
+Betriebsdaten: Erdgas H, 40-60 -> 30 bar(ue), 5-15 kg/s, T2 >= 5 C, v_max = 14,26 m/s
+ 11
+27.0
+ 21
+21.29999999999999
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+56
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+30
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+416.0
+ 20
+94.0
+ 10
+582.0
+ 20
+94.0
+ 10
+582.0
+ 20
+408.0
+ 10
+416.0
+ 20
+408.0
+ 10
+416.0
+ 20
+94.0
+  0
+LINE
+  5
+57
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+416.0
+ 20
+399.0
+ 30
+0.0
+ 11
+582.0
+ 21
+399.0
+ 31
+0.0
+  0
+TEXT
+  5
+58
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+499.0
+ 20
+403.5
+ 30
+0.0
+ 40
+3.0
+  1
+STUECKLISTE / MTO – STRANG SCHIENE A
+ 72
+1
+ 11
+499.0
+ 21
+403.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+59
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+416.0
+ 20
+392.0
+ 30
+0.0
+ 11
+582.0
+ 21
+392.0
+ 31
+0.0
+  0
+LINE
+  5
+5A
+330
+17
+100
+AcDbEntity
+  8
+MTO
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+428.0
+ 20
+94.0
+ 30
+0.0
+ 11
+428.0
+ 21
+399.0
+ 31
+0.0
+  0
+LINE
+  5
+5B
+330
+17
+100
+AcDbEntity
+  8
+MTO
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+502.0
+ 20
+94.0
+ 30
+0.0
+ 11
+502.0
+ 21
+399.0
+ 31
+0.0
+  0
+LINE
+  5
+5C
+330
+17
+100
+AcDbEntity
+  8
+MTO
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+530.0
+ 20
+94.0
+ 30
+0.0
+ 11
+530.0
+ 21
+399.0
+ 31
+0.0
+  0
+LINE
+  5
+5D
+330
+17
+100
+AcDbEntity
+  8
+MTO
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+560.0
+ 20
+94.0
+ 30
+0.0
+ 11
+560.0
+ 21
+399.0
+ 31
+0.0
+  0
+TEXT
+  5
+5E
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+395.5
+ 30
+0.0
+ 40
+2.2
+  1
+Pos
+ 72
+1
+ 11
+422.0
+ 21
+395.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+5F
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+430.0
+ 20
+395.5
+ 30
+0.0
+ 40
+2.2
+  1
+Benennung / Tag / Norm
+ 11
+430.0
+ 21
+395.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+60
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+395.5
+ 30
+0.0
+ 40
+2.2
+  1
+DN / PN
+ 72
+1
+ 11
+516.0
+ 21
+395.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+61
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+395.5
+ 30
+0.0
+ 40
+2.2
+  1
+Werkstoff
+ 72
+1
+ 11
+545.0
+ 21
+395.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+62
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+395.5
+ 30
+0.0
+ 40
+2.2
+  1
+Menge
+ 72
+1
+ 11
+571.0
+ 21
+395.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+63
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+381.6
+ 30
+0.0
+ 11
+582.0
+ 21
+381.6
+ 31
+0.0
+  0
+TEXT
+  5
+64
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+386.8
+ 30
+0.0
+ 40
+2.0
+  1
+01
+ 72
+1
+ 11
+422.0
+ 21
+386.8
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+65
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+386.8
+ 30
+0.0
+ 40
+1.95
+  1
+Nahtl. Rohr 219,1x8,0 (L-100/101A)
+ 11
+429.5
+ 21
+386.8
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+66
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+386.8
+ 30
+0.0
+ 40
+1.9
+  1
+DN200 PN100
+ 72
+1
+ 11
+516.0
+ 21
+386.8
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+67
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+386.8
+ 30
+0.0
+ 40
+1.9
+  1
+P355NL1
+ 72
+1
+ 11
+545.0
+ 21
+386.8
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+68
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+386.8
+ 30
+0.0
+ 40
+2.0
+  1
+6,8 m
+ 72
+1
+ 11
+571.0
+ 21
+386.8
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+69
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+371.0
+ 30
+0.0
+ 11
+582.0
+ 21
+371.0
+ 31
+0.0
+  0
+TEXT
+  5
+6A
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+376.2
+ 30
+0.0
+ 40
+2.0
+  1
+02
+ 72
+1
+ 11
+422.0
+ 21
+376.2
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+6B
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+376.2
+ 30
+0.0
+ 40
+1.95
+  1
+Nahtl. Rohr 114,3x6,3 (Reglerspool)
+ 11
+429.5
+ 21
+376.2
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+6C
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+376.2
+ 30
+0.0
+ 40
+1.9
+  1
+DN100 PN100
+ 72
+1
+ 11
+516.0
+ 21
+376.2
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+6D
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+376.2
+ 30
+0.0
+ 40
+1.9
+  1
+P355NL1
+ 72
+1
+ 11
+545.0
+ 21
+376.2
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+6E
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+376.2
+ 30
+0.0
+ 40
+2.0
+  1
+0,5 m
+ 72
+1
+ 11
+571.0
+ 21
+376.2
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+6F
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+360.4
+ 30
+0.0
+ 11
+582.0
+ 21
+360.4
+ 31
+0.0
+  0
+TEXT
+  5
+70
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+365.59999999999997
+ 30
+0.0
+ 40
+2.0
+  1
+03
+ 72
+1
+ 11
+422.0
+ 21
+365.59999999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+71
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+365.59999999999997
+ 30
+0.0
+ 40
+1.95
+  1
+Nahtl. Rohr 273,0x6,3 (L-102A/199)
+ 11
+429.5
+ 21
+365.59999999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+72
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+365.59999999999997
+ 30
+0.0
+ 40
+1.9
+  1
+DN250 PN40
+ 72
+1
+ 11
+516.0
+ 21
+365.59999999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+73
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+365.59999999999997
+ 30
+0.0
+ 40
+1.9
+  1
+P355NL1
+ 72
+1
+ 11
+545.0
+ 21
+365.59999999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+74
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+365.59999999999997
+ 30
+0.0
+ 40
+2.0
+  1
+6,3 m
+ 72
+1
+ 11
+571.0
+ 21
+365.59999999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+75
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+349.79999999999995
+ 30
+0.0
+ 11
+582.0
+ 21
+349.79999999999995
+ 31
+0.0
+  0
+TEXT
+  5
+76
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+354.99999999999994
+ 30
+0.0
+ 40
+2.0
+  1
+04
+ 72
+1
+ 11
+422.0
+ 21
+354.99999999999994
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+77
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+354.99999999999994
+ 30
+0.0
+ 40
+1.95
+  1
+Nahtl. Rohr 60,3x3,6 (L-103A Abbl.)
+ 11
+429.5
+ 21
+354.99999999999994
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+78
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+354.99999999999994
+ 30
+0.0
+ 40
+1.9
+  1
+DN50 PN40
+ 72
+1
+ 11
+516.0
+ 21
+354.99999999999994
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+79
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+354.99999999999994
+ 30
+0.0
+ 40
+1.9
+  1
+P355NL1
+ 72
+1
+ 11
+545.0
+ 21
+354.99999999999994
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+7A
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+354.99999999999994
+ 30
+0.0
+ 40
+2.0
+  1
+4,2 m
+ 72
+1
+ 11
+571.0
+ 21
+354.99999999999994
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+7B
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+339.19999999999993
+ 30
+0.0
+ 11
+582.0
+ 21
+339.19999999999993
+ 31
+0.0
+  0
+TEXT
+  5
+7C
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+344.3999999999999
+ 30
+0.0
+ 40
+2.0
+  1
+05
+ 72
+1
+ 11
+422.0
+ 21
+344.3999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+7D
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+344.3999999999999
+ 30
+0.0
+ 40
+1.95
+  1
+Rohrbogen 90 deg R=1,5D EN 10253
+ 11
+429.5
+ 21
+344.3999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+7E
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+344.3999999999999
+ 30
+0.0
+ 40
+1.9
+  1
+DN200 PN100
+ 72
+1
+ 11
+516.0
+ 21
+344.3999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+7F
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+344.3999999999999
+ 30
+0.0
+ 40
+1.9
+  1
+P355NL1
+ 72
+1
+ 11
+545.0
+ 21
+344.3999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+80
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+344.3999999999999
+ 30
+0.0
+ 40
+2.0
+  1
+3 Stk
+ 72
+1
+ 11
+571.0
+ 21
+344.3999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+81
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+328.5999999999999
+ 30
+0.0
+ 11
+582.0
+ 21
+328.5999999999999
+ 31
+0.0
+  0
+TEXT
+  5
+82
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+333.7999999999999
+ 30
+0.0
+ 40
+2.0
+  1
+06
+ 72
+1
+ 11
+422.0
+ 21
+333.7999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+83
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+333.7999999999999
+ 30
+0.0
+ 40
+1.95
+  1
+Rohrbogen 90 deg R=1,5D EN 10253
+ 11
+429.5
+ 21
+333.7999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+84
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+333.7999999999999
+ 30
+0.0
+ 40
+1.9
+  1
+DN250 PN40
+ 72
+1
+ 11
+516.0
+ 21
+333.7999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+85
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+333.7999999999999
+ 30
+0.0
+ 40
+1.9
+  1
+P355NL1
+ 72
+1
+ 11
+545.0
+ 21
+333.7999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+86
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+333.7999999999999
+ 30
+0.0
+ 40
+2.0
+  1
+3 Stk
+ 72
+1
+ 11
+571.0
+ 21
+333.7999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+87
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+317.9999999999999
+ 30
+0.0
+ 11
+582.0
+ 21
+317.9999999999999
+ 31
+0.0
+  0
+TEXT
+  5
+88
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+323.1999999999999
+ 30
+0.0
+ 40
+2.0
+  1
+07
+ 72
+1
+ 11
+422.0
+ 21
+323.1999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+89
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+323.1999999999999
+ 30
+0.0
+ 40
+1.95
+  1
+T-Stueck gleich (Sammler L-100/199)
+ 11
+429.5
+ 21
+323.1999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+8A
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+323.1999999999999
+ 30
+0.0
+ 40
+1.9
+  1
+DN200/250
+ 72
+1
+ 11
+516.0
+ 21
+323.1999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+8B
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+323.1999999999999
+ 30
+0.0
+ 40
+1.9
+  1
+P355NL1
+ 72
+1
+ 11
+545.0
+ 21
+323.1999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+8C
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+323.1999999999999
+ 30
+0.0
+ 40
+2.0
+  1
+2 Stk
+ 72
+1
+ 11
+571.0
+ 21
+323.1999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+8D
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+307.39999999999986
+ 30
+0.0
+ 11
+582.0
+ 21
+307.39999999999986
+ 31
+0.0
+  0
+TEXT
+  5
+8E
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+312.59999999999985
+ 30
+0.0
+ 40
+2.0
+  1
+08
+ 72
+1
+ 11
+422.0
+ 21
+312.59999999999985
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+8F
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+312.59999999999985
+ 30
+0.0
+ 40
+1.95
+  1
+Reduzierung kon. EN 10253-2
+ 11
+429.5
+ 21
+312.59999999999985
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+90
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+312.59999999999985
+ 30
+0.0
+ 40
+1.9
+  1
+200x100 PN100
+ 72
+1
+ 11
+516.0
+ 21
+312.59999999999985
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+91
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+312.59999999999985
+ 30
+0.0
+ 40
+1.9
+  1
+P355NL1
+ 72
+1
+ 11
+545.0
+ 21
+312.59999999999985
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+92
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+312.59999999999985
+ 30
+0.0
+ 40
+2.0
+  1
+1 Stk
+ 72
+1
+ 11
+571.0
+ 21
+312.59999999999985
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+93
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+296.79999999999984
+ 30
+0.0
+ 11
+582.0
+ 21
+296.79999999999984
+ 31
+0.0
+  0
+TEXT
+  5
+94
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+301.99999999999983
+ 30
+0.0
+ 40
+2.0
+  1
+09
+ 72
+1
+ 11
+422.0
+ 21
+301.99999999999983
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+95
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+301.99999999999983
+ 30
+0.0
+ 40
+1.95
+  1
+Erweiterung kon. EN 10253-2
+ 11
+429.5
+ 21
+301.99999999999983
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+96
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+301.99999999999983
+ 30
+0.0
+ 40
+1.9
+  1
+100x250 PN40
+ 72
+1
+ 11
+516.0
+ 21
+301.99999999999983
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+97
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+301.99999999999983
+ 30
+0.0
+ 40
+1.9
+  1
+P355NL1
+ 72
+1
+ 11
+545.0
+ 21
+301.99999999999983
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+98
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+301.99999999999983
+ 30
+0.0
+ 40
+2.0
+  1
+1 Stk
+ 72
+1
+ 11
+571.0
+ 21
+301.99999999999983
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+99
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+286.1999999999998
+ 30
+0.0
+ 11
+582.0
+ 21
+286.1999999999998
+ 31
+0.0
+  0
+TEXT
+  5
+9A
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+291.3999999999998
+ 30
+0.0
+ 40
+2.0
+  1
+10
+ 72
+1
+ 11
+422.0
+ 21
+291.3999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+9B
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+291.3999999999998
+ 30
+0.0
+ 40
+1.95
+  1
+Vorschweissflansch EN 1092-1 T.11
+ 11
+429.5
+ 21
+291.3999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+9C
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+291.3999999999998
+ 30
+0.0
+ 40
+1.9
+  1
+DN200 PN100
+ 72
+1
+ 11
+516.0
+ 21
+291.3999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+9D
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+291.3999999999998
+ 30
+0.0
+ 40
+1.9
+  1
+P355NL1
+ 72
+1
+ 11
+545.0
+ 21
+291.3999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+9E
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+291.3999999999998
+ 30
+0.0
+ 40
+2.0
+  1
+12 Stk
+ 72
+1
+ 11
+571.0
+ 21
+291.3999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+9F
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+275.5999999999998
+ 30
+0.0
+ 11
+582.0
+ 21
+275.5999999999998
+ 31
+0.0
+  0
+TEXT
+  5
+A0
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+280.7999999999998
+ 30
+0.0
+ 40
+2.0
+  1
+11
+ 72
+1
+ 11
+422.0
+ 21
+280.7999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+A1
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+280.7999999999998
+ 30
+0.0
+ 40
+1.95
+  1
+Vorschweissflansch EN 1092-1 T.11
+ 11
+429.5
+ 21
+280.7999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+A2
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+280.7999999999998
+ 30
+0.0
+ 40
+1.9
+  1
+DN100 PN100
+ 72
+1
+ 11
+516.0
+ 21
+280.7999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+A3
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+280.7999999999998
+ 30
+0.0
+ 40
+1.9
+  1
+P355NL1
+ 72
+1
+ 11
+545.0
+ 21
+280.7999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+A4
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+280.7999999999998
+ 30
+0.0
+ 40
+2.0
+  1
+4 Stk
+ 72
+1
+ 11
+571.0
+ 21
+280.7999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+A5
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+264.9999999999998
+ 30
+0.0
+ 11
+582.0
+ 21
+264.9999999999998
+ 31
+0.0
+  0
+TEXT
+  5
+A6
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+270.19999999999976
+ 30
+0.0
+ 40
+2.0
+  1
+12
+ 72
+1
+ 11
+422.0
+ 21
+270.19999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+A7
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+270.19999999999976
+ 30
+0.0
+ 40
+1.95
+  1
+Vorschweissflansch EN 1092-1 T.11
+ 11
+429.5
+ 21
+270.19999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+A8
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+270.19999999999976
+ 30
+0.0
+ 40
+1.9
+  1
+DN250 PN40
+ 72
+1
+ 11
+516.0
+ 21
+270.19999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+A9
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+270.19999999999976
+ 30
+0.0
+ 40
+1.9
+  1
+P355NL1
+ 72
+1
+ 11
+545.0
+ 21
+270.19999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+AA
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+270.19999999999976
+ 30
+0.0
+ 40
+2.0
+  1
+6 Stk
+ 72
+1
+ 11
+571.0
+ 21
+270.19999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+AB
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+254.39999999999975
+ 30
+0.0
+ 11
+582.0
+ 21
+254.39999999999975
+ 31
+0.0
+  0
+TEXT
+  5
+AC
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+259.59999999999974
+ 30
+0.0
+ 40
+2.0
+  1
+13
+ 72
+1
+ 11
+422.0
+ 21
+259.59999999999974
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+AD
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+259.59999999999974
+ 30
+0.0
+ 40
+1.95
+  1
+Spiraldicht. + Schraubenbolzen 8.8
+ 11
+429.5
+ 21
+259.59999999999974
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+AE
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+259.59999999999974
+ 30
+0.0
+ 40
+1.9
+  1
+DN100-250
+ 72
+1
+ 11
+516.0
+ 21
+259.59999999999974
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+AF
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+259.59999999999974
+ 30
+0.0
+ 40
+1.9
+  1
+1.4571/Gra.
+ 72
+1
+ 11
+545.0
+ 21
+259.59999999999974
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+B0
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+259.59999999999974
+ 30
+0.0
+ 40
+2.0
+  1
+11 Satz
+ 72
+1
+ 11
+571.0
+ 21
+259.59999999999974
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+B1
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+243.79999999999976
+ 30
+0.0
+ 11
+582.0
+ 21
+243.79999999999976
+ 31
+0.0
+  0
+TEXT
+  5
+B2
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+248.99999999999974
+ 30
+0.0
+ 40
+2.0
+  1
+14
+ 72
+1
+ 11
+422.0
+ 21
+248.99999999999974
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+B3
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+248.99999999999974
+ 30
+0.0
+ 40
+1.95
+  1
+KKS-Isolierstueck IJ-101 (RMA IK)
+ 11
+429.5
+ 21
+248.99999999999974
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+B4
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+248.99999999999974
+ 30
+0.0
+ 40
+1.9
+  1
+DN200 PN100
+ 72
+1
+ 11
+516.0
+ 21
+248.99999999999974
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+B5
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+248.99999999999974
+ 30
+0.0
+ 40
+1.9
+  1
+L360NB
+ 72
+1
+ 11
+545.0
+ 21
+248.99999999999974
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+B6
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+248.99999999999974
+ 30
+0.0
+ 40
+2.0
+  1
+1 Stk
+ 72
+1
+ 11
+571.0
+ 21
+248.99999999999974
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+B7
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+233.19999999999976
+ 30
+0.0
+ 11
+582.0
+ 21
+233.19999999999976
+ 31
+0.0
+  0
+TEXT
+  5
+B8
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+238.39999999999975
+ 30
+0.0
+ 40
+2.0
+  1
+15
+ 72
+1
+ 11
+422.0
+ 21
+238.39999999999975
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+B9
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+238.39999999999975
+ 30
+0.0
+ 40
+1.95
+  1
+KKS-Isolierstueck IJ-102 (RMA IK)
+ 11
+429.5
+ 21
+238.39999999999975
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+BA
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+238.39999999999975
+ 30
+0.0
+ 40
+1.9
+  1
+DN250 PN40
+ 72
+1
+ 11
+516.0
+ 21
+238.39999999999975
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+BB
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+238.39999999999975
+ 30
+0.0
+ 40
+1.9
+  1
+L360NB
+ 72
+1
+ 11
+545.0
+ 21
+238.39999999999975
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+BC
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+238.39999999999975
+ 30
+0.0
+ 40
+2.0
+  1
+1 Stk
+ 72
+1
+ 11
+571.0
+ 21
+238.39999999999975
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+BD
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+222.59999999999977
+ 30
+0.0
+ 11
+582.0
+ 21
+222.59999999999977
+ 31
+0.0
+  0
+TEXT
+  5
+BE
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+227.79999999999976
+ 30
+0.0
+ 40
+2.0
+  1
+16
+ 72
+1
+ 11
+422.0
+ 21
+227.79999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+BF
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+227.79999999999976
+ 30
+0.0
+ 40
+1.95
+  1
+Kugelhahn HV-100 / HV-101A (RMA)
+ 11
+429.5
+ 21
+227.79999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C0
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+227.79999999999976
+ 30
+0.0
+ 40
+1.9
+  1
+DN200 PN100
+ 72
+1
+ 11
+516.0
+ 21
+227.79999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C1
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+227.79999999999976
+ 30
+0.0
+ 40
+1.9
+  1
+Stahl FS
+ 72
+1
+ 11
+545.0
+ 21
+227.79999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C2
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+227.79999999999976
+ 30
+0.0
+ 40
+2.0
+  1
+2 Stk
+ 72
+1
+ 11
+571.0
+ 21
+227.79999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+C3
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+211.99999999999977
+ 30
+0.0
+ 11
+582.0
+ 21
+211.99999999999977
+ 31
+0.0
+  0
+TEXT
+  5
+C4
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+217.19999999999976
+ 30
+0.0
+ 40
+2.0
+  1
+17
+ 72
+1
+ 11
+422.0
+ 21
+217.19999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C5
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+217.19999999999976
+ 30
+0.0
+ 40
+1.95
+  1
+Patronenfilter F-101A (HFA-200)
+ 11
+429.5
+ 21
+217.19999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C6
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+217.19999999999976
+ 30
+0.0
+ 40
+1.9
+  1
+DN200 PN100
+ 72
+1
+ 11
+516.0
+ 21
+217.19999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C7
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+217.19999999999976
+ 30
+0.0
+ 40
+1.9
+  1
+P355NL1
+ 72
+1
+ 11
+545.0
+ 21
+217.19999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C8
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+217.19999999999976
+ 30
+0.0
+ 40
+2.0
+  1
+1 Stk
+ 72
+1
+ 11
+571.0
+ 21
+217.19999999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+C9
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+201.39999999999978
+ 30
+0.0
+ 11
+582.0
+ 21
+201.39999999999978
+ 31
+0.0
+  0
+TEXT
+  5
+CA
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+206.59999999999977
+ 30
+0.0
+ 40
+2.0
+  1
+18
+ 72
+1
+ 11
+422.0
+ 21
+206.59999999999977
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+CB
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+206.59999999999977
+ 30
+0.0
+ 40
+1.95
+  1
+Gasvorwaermer E-101A (Funke 900kW)
+ 11
+429.5
+ 21
+206.59999999999977
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+CC
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+206.59999999999977
+ 30
+0.0
+ 40
+1.9
+  1
+DN200/100
+ 72
+1
+ 11
+516.0
+ 21
+206.59999999999977
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+CD
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+206.59999999999977
+ 30
+0.0
+ 40
+1.9
+  1
+1.4571/P355
+ 72
+1
+ 11
+545.0
+ 21
+206.59999999999977
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+CE
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+206.59999999999977
+ 30
+0.0
+ 40
+2.0
+  1
+1 Stk
+ 72
+1
+ 11
+571.0
+ 21
+206.59999999999977
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+CF
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+190.79999999999978
+ 30
+0.0
+ 11
+582.0
+ 21
+190.79999999999978
+ 31
+0.0
+  0
+TEXT
+  5
+D0
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+195.99999999999977
+ 30
+0.0
+ 40
+2.0
+  1
+19
+ 72
+1
+ 11
+422.0
+ 21
+195.99999999999977
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+D1
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+195.99999999999977
+ 30
+0.0
+ 40
+1.95
+  1
+SAV XV-101A (HON 711 S2, 36,5 bar)
+ 11
+429.5
+ 21
+195.99999999999977
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+D2
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+195.99999999999977
+ 30
+0.0
+ 40
+1.9
+  1
+DN200 PN100
+ 72
+1
+ 11
+516.0
+ 21
+195.99999999999977
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+D3
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+195.99999999999977
+ 30
+0.0
+ 40
+1.9
+  1
+Stahl
+ 72
+1
+ 11
+545.0
+ 21
+195.99999999999977
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+D4
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+195.99999999999977
+ 30
+0.0
+ 40
+2.0
+  1
+1 Stk
+ 72
+1
+ 11
+571.0
+ 21
+195.99999999999977
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+D5
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+180.1999999999998
+ 30
+0.0
+ 11
+582.0
+ 21
+180.1999999999998
+ 31
+0.0
+  0
+TEXT
+  5
+D6
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+185.39999999999978
+ 30
+0.0
+ 40
+2.0
+  1
+20
+ 72
+1
+ 11
+422.0
+ 21
+185.39999999999978
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+D7
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+185.39999999999978
+ 30
+0.0
+ 40
+1.95
+  1
+Monitor PCV-102A (HON 512, 32,5b)
+ 11
+429.5
+ 21
+185.39999999999978
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+D8
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+185.39999999999978
+ 30
+0.0
+ 40
+1.9
+  1
+DN100 PN100
+ 72
+1
+ 11
+516.0
+ 21
+185.39999999999978
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+D9
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+185.39999999999978
+ 30
+0.0
+ 40
+1.9
+  1
+Stahl LN
+ 72
+1
+ 11
+545.0
+ 21
+185.39999999999978
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+DA
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+185.39999999999978
+ 30
+0.0
+ 40
+2.0
+  1
+1 Stk
+ 72
+1
+ 11
+571.0
+ 21
+185.39999999999978
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+DB
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+169.5999999999998
+ 30
+0.0
+ 11
+582.0
+ 21
+169.5999999999998
+ 31
+0.0
+  0
+TEXT
+  5
+DC
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+174.79999999999978
+ 30
+0.0
+ 40
+2.0
+  1
+21
+ 72
+1
+ 11
+422.0
+ 21
+174.79999999999978
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+DD
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+174.79999999999978
+ 30
+0.0
+ 40
+1.95
+  1
+Regler PCV-101A (HON 512, 30,0b)
+ 11
+429.5
+ 21
+174.79999999999978
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+DE
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+174.79999999999978
+ 30
+0.0
+ 40
+1.9
+  1
+DN100 PN100
+ 72
+1
+ 11
+516.0
+ 21
+174.79999999999978
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+DF
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+174.79999999999978
+ 30
+0.0
+ 40
+1.9
+  1
+Stahl LN
+ 72
+1
+ 11
+545.0
+ 21
+174.79999999999978
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+E0
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+174.79999999999978
+ 30
+0.0
+ 40
+2.0
+  1
+1 Stk
+ 72
+1
+ 11
+571.0
+ 21
+174.79999999999978
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+E1
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+158.9999999999998
+ 30
+0.0
+ 11
+582.0
+ 21
+158.9999999999998
+ 31
+0.0
+  0
+TEXT
+  5
+E2
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+164.1999999999998
+ 30
+0.0
+ 40
+2.0
+  1
+22
+ 72
+1
+ 11
+422.0
+ 21
+164.1999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+E3
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+164.1999999999998
+ 30
+0.0
+ 40
+1.95
+  1
+SBV PSV-101A (LESER 441, 34,0b)
+ 11
+429.5
+ 21
+164.1999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+E4
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+164.1999999999998
+ 30
+0.0
+ 40
+1.9
+  1
+DN25/40 PN40
+ 72
+1
+ 11
+516.0
+ 21
+164.1999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+E5
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+164.1999999999998
+ 30
+0.0
+ 40
+1.9
+  1
+1.0619
+ 72
+1
+ 11
+545.0
+ 21
+164.1999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+E6
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+164.1999999999998
+ 30
+0.0
+ 40
+2.0
+  1
+1 Stk
+ 72
+1
+ 11
+571.0
+ 21
+164.1999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+E7
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+148.3999999999998
+ 30
+0.0
+ 11
+582.0
+ 21
+148.3999999999998
+ 31
+0.0
+  0
+TEXT
+  5
+E8
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+153.5999999999998
+ 30
+0.0
+ 40
+2.0
+  1
+23
+ 72
+1
+ 11
+422.0
+ 21
+153.5999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+E9
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+153.5999999999998
+ 30
+0.0
+ 40
+1.95
+  1
+Kugelhahn HV-102A / HV-199 (RMA)
+ 11
+429.5
+ 21
+153.5999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+EA
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+153.5999999999998
+ 30
+0.0
+ 40
+1.9
+  1
+DN250 PN40
+ 72
+1
+ 11
+516.0
+ 21
+153.5999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+EB
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+153.5999999999998
+ 30
+0.0
+ 40
+1.9
+  1
+Stahl FS
+ 72
+1
+ 11
+545.0
+ 21
+153.5999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+EC
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+153.5999999999998
+ 30
+0.0
+ 40
+2.0
+  1
+2 Stk
+ 72
+1
+ 11
+571.0
+ 21
+153.5999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+ED
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+137.7999999999998
+ 30
+0.0
+ 11
+582.0
+ 21
+137.7999999999998
+ 31
+0.0
+  0
+TEXT
+  5
+EE
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+142.9999999999998
+ 30
+0.0
+ 40
+2.0
+  1
+24
+ 72
+1
+ 11
+422.0
+ 21
+142.9999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+EF
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+142.9999999999998
+ 30
+0.0
+ 40
+1.95
+  1
+Hilfs-KH HV-103A/104A/105A (KHA)
+ 11
+429.5
+ 21
+142.9999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+F0
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+142.9999999999998
+ 30
+0.0
+ 40
+1.9
+  1
+DN25 PN40/100
+ 72
+1
+ 11
+516.0
+ 21
+142.9999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+F1
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+142.9999999999998
+ 30
+0.0
+ 40
+1.9
+  1
+1.0619
+ 72
+1
+ 11
+545.0
+ 21
+142.9999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+F2
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+142.9999999999998
+ 30
+0.0
+ 40
+2.0
+  1
+3 Stk
+ 72
+1
+ 11
+571.0
+ 21
+142.9999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+F3
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+127.1999999999998
+ 30
+0.0
+ 11
+582.0
+ 21
+127.1999999999998
+ 31
+0.0
+  0
+TEXT
+  5
+F4
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+132.3999999999998
+ 30
+0.0
+ 40
+2.0
+  1
+25
+ 72
+1
+ 11
+422.0
+ 21
+132.3999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+F5
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+132.3999999999998
+ 30
+0.0
+ 40
+1.95
+  1
+MSR: PDT-101A, TT-101A, TIC-101A
+ 11
+429.5
+ 21
+132.3999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+F6
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+132.3999999999998
+ 30
+0.0
+ 40
+1.9
+  1
+Ex ia SIL2
+ 72
+1
+ 11
+516.0
+ 21
+132.3999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+F7
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+132.3999999999998
+ 30
+0.0
+ 40
+1.9
+  1
+E+H / WIKA
+ 72
+1
+ 11
+545.0
+ 21
+132.3999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+F8
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+132.3999999999998
+ 30
+0.0
+ 40
+2.0
+  1
+4 Stk
+ 72
+1
+ 11
+571.0
+ 21
+132.3999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+F9
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+116.59999999999981
+ 30
+0.0
+ 11
+582.0
+ 21
+116.59999999999981
+ 31
+0.0
+  0
+TEXT
+  5
+FA
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+121.79999999999981
+ 30
+0.0
+ 40
+2.0
+  1
+26
+ 72
+1
+ 11
+422.0
+ 21
+121.79999999999981
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+FB
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+121.79999999999981
+ 30
+0.0
+ 40
+1.95
+  1
+WW-Anschluss E-101A (HV-203/204A)
+ 11
+429.5
+ 21
+121.79999999999981
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+FC
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+121.79999999999981
+ 30
+0.0
+ 40
+1.9
+  1
+DN100 PN40
+ 72
+1
+ 11
+516.0
+ 21
+121.79999999999981
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+FD
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+121.79999999999981
+ 30
+0.0
+ 40
+1.9
+  1
+TCV-201A
+ 72
+1
+ 11
+545.0
+ 21
+121.79999999999981
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+FE
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+121.79999999999981
+ 30
+0.0
+ 40
+2.0
+  1
+1 Satz
+ 72
+1
+ 11
+571.0
+ 21
+121.79999999999981
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+FF
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+9
+100
+AcDbLine
+ 10
+416.0
+ 20
+105.99999999999982
+ 30
+0.0
+ 11
+582.0
+ 21
+105.99999999999982
+ 31
+0.0
+  0
+TEXT
+  5
+100
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+422.0
+ 20
+111.19999999999982
+ 30
+0.0
+ 40
+2.0
+  1
+27
+ 72
+1
+ 11
+422.0
+ 21
+111.19999999999982
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+101
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+429.5
+ 20
+111.19999999999982
+ 30
+0.0
+ 40
+1.95
+  1
+Schweissnaehte (20 WS + 4 FW)
+ 11
+429.5
+ 21
+111.19999999999982
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+102
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+516.0
+ 20
+111.19999999999982
+ 30
+0.0
+ 40
+1.9
+  1
+100% RT/UT
+ 72
+1
+ 11
+516.0
+ 21
+111.19999999999982
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+103
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+545.0
+ 20
+111.19999999999982
+ 30
+0.0
+ 40
+1.9
+  1
+EN 13480-5
+ 72
+1
+ 11
+545.0
+ 21
+111.19999999999982
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+104
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+571.0
+ 20
+111.19999999999982
+ 30
+0.0
+ 40
+2.0
+  1
+24 Stk
+ 72
+1
+ 11
+571.0
+ 21
+111.19999999999982
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LWPOLYLINE
+  5
+105
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+35
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+416.0
+ 20
+10.0
+ 10
+582.0
+ 20
+10.0
+ 10
+582.0
+ 20
+92.0
+ 10
+416.0
+ 20
+92.0
+ 10
+416.0
+ 20
+10.0
+  0
+LINE
+  5
+106
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+20
+100
+AcDbLine
+ 10
+416.0
+ 20
+74.0
+ 30
+0.0
+ 11
+582.0
+ 21
+74.0
+ 31
+0.0
+  0
+LINE
+  5
+107
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+20
+100
+AcDbLine
+ 10
+416.0
+ 20
+52.0
+ 30
+0.0
+ 11
+582.0
+ 21
+52.0
+ 31
+0.0
+  0
+LINE
+  5
+108
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+20
+100
+AcDbLine
+ 10
+416.0
+ 20
+38.0
+ 30
+0.0
+ 11
+582.0
+ 21
+38.0
+ 31
+0.0
+  0
+LINE
+  5
+109
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+20
+100
+AcDbLine
+ 10
+416.0
+ 20
+24.0
+ 30
+0.0
+ 11
+582.0
+ 21
+24.0
+ 31
+0.0
+  0
+LINE
+  5
+10A
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+502.0
+ 20
+10.0
+ 30
+0.0
+ 11
+502.0
+ 21
+38.0
+ 31
+0.0
+  0
+LINE
+  5
+10B
+330
+17
+100
+AcDbEntity
+  8
+BORDER
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+546.0
+ 20
+10.0
+ 30
+0.0
+ 11
+546.0
+ 21
+38.0
+ 31
+0.0
+  0
+TEXT
+  5
+10C
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+419.0
+ 20
+86.0
+ 30
+0.0
+ 40
+2.1
+  1
+Eigentuemer / Planungsbuero (DIN EN ISO 7200):
+ 11
+419.0
+ 21
+86.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+10D
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+419.0
+ 20
+77.5
+ 30
+0.0
+ 40
+3.8
+  1
+Bavaria GasTech Engineering GmbH, Regen
+ 11
+419.0
+ 21
+77.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+10E
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+419.0
+ 20
+68.0
+ 30
+0.0
+ 40
+2.1
+  1
+Benennung / Titel:
+ 11
+419.0
+ 21
+68.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+10F
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+419.0
+ 20
+60.5
+ 30
+0.0
+ 40
+3.6
+  1
+Rohrisometrie Strang Schiene A (GDRA Skid)
+ 11
+419.0
+ 21
+60.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+110
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+419.0
+ 20
+54.5
+ 30
+0.0
+ 40
+2.5
+  1
+Standort Rinchnach | CL +800 mm OKF | 2x100 %
+ 11
+419.0
+ 21
+54.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+111
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+419.0
+ 20
+47.0
+ 30
+0.0
+ 40
+2.0
+  1
+Normen / Dokumentenart:
+ 11
+419.0
+ 21
+47.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+112
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+419.0
+ 20
+40.5
+ 30
+0.0
+ 40
+2.3
+  1
+Rohrisometrie nach DIN EN ISO 6412-2 | EN 13480 | DVGW G 491
+ 11
+419.0
+ 21
+40.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+113
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+419.0
+ 20
+33.5
+ 30
+0.0
+ 40
+2.0
+  1
+Dokumenten-Nr.:
+ 11
+419.0
+ 21
+33.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+114
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+419.0
+ 20
+27.0
+ 30
+0.0
+ 40
+2.9
+  1
+BGT-GDRA-RIN-2026-001-ISO-A
+ 11
+419.0
+ 21
+27.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+115
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+505.0
+ 20
+33.5
+ 30
+0.0
+ 40
+2.0
+  1
+Datum:
+ 11
+505.0
+ 21
+33.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+116
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+505.0
+ 20
+27.0
+ 30
+0.0
+ 40
+2.8
+  1
+2026-12-22
+ 11
+505.0
+ 21
+27.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+117
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+549.0
+ 20
+33.5
+ 30
+0.0
+ 40
+2.0
+  1
+Revision:
+ 11
+549.0
+ 21
+33.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+118
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+549.0
+ 20
+27.0
+ 30
+0.0
+ 40
+3.0
+  1
+Rev. A
+ 11
+549.0
+ 21
+27.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+119
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+419.0
+ 20
+19.5
+ 30
+0.0
+ 40
+2.0
+  1
+Erstellt (SSOT):
+ 11
+419.0
+ 21
+19.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+11A
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+419.0
+ 20
+13.2
+ 30
+0.0
+ 40
+2.5
+  1
+Core-Benchmark v3.0 / CADCraft
+ 11
+419.0
+ 21
+13.2
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+11B
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+505.0
+ 20
+19.5
+ 30
+0.0
+ 40
+2.0
+  1
+Massstab / Format:
+ 11
+505.0
+ 21
+19.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+11C
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+505.0
+ 20
+13.2
+ 30
+0.0
+ 40
+2.8
+  1
+o. M. / DIN A2
+ 11
+505.0
+ 21
+13.2
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+11D
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+549.0
+ 20
+19.5
+ 30
+0.0
+ 40
+2.0
+  1
+Blatt:
+ 11
+549.0
+ 21
+19.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+11E
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+549.0
+ 20
+13.2
+ 30
+0.0
+ 40
+2.9
+  1
+1 / 1
+ 11
+549.0
+ 21
+13.2
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+11F
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+DASHED
+370
+50
+100
+AcDbLine
+ 10
+54.47001110288827
+ 20
+135.88
+ 30
+0.0
+ 11
+62.57600888231062
+ 21
+140.56
+ 31
+0.0
+  0
+LINE
+  5
+120
+330
+17
+100
+AcDbEntity
+  8
+KKS
+  6
+CONTINUOUS
+370
+70
+100
+AcDbLine
+ 10
+62.57600888231062
+ 20
+140.56
+ 30
+0.0
+ 11
+71.30554495245775
+ 21
+145.6
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+121
+330
+17
+100
+AcDbEntity
+  8
+KKS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+63.940776917384184
+ 20
+140.07999999999998
+ 10
+69.94077691738418
+ 20
+140.07999999999998
+ 10
+69.94077691738418
+ 20
+146.07999999999998
+ 10
+63.940776917384184
+ 20
+146.07999999999998
+ 10
+63.940776917384184
+ 20
+140.07999999999998
+  0
+TEXT
+  5
+122
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+63.940776917384184
+ 20
+136.07999999999998
+ 30
+0.0
+ 40
+2.3
+  1
+IJ-101 (KKS DN200)
+ 72
+1
+ 11
+63.940776917384184
+ 21
+136.07999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+3
+  0
+TEXT
+  5
+123
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+63.940776917384184
+ 20
+132.57999999999998
+ 30
+0.0
+ 40
+1.9
+  1
+EL -1.000 m (ERDVERLEGT)
+ 72
+1
+ 11
+63.940776917384184
+ 21
+132.57999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+3
+  0
+CIRCLE
+  5
+124
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+62.57600888231062
+ 20
+140.56
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+125
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+62.57600888231062
+ 20
+140.56
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+126
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+62.57600888231062
+ 20
+140.56
+ 30
+0.0
+ 11
+56.57600888231062
+ 21
+147.56
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+127
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+18
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+52.376008882310614
+ 20
+145.56
+ 10
+60.77600888231061
+ 20
+145.56
+ 10
+60.77600888231061
+ 20
+149.56
+ 10
+52.376008882310614
+ 20
+149.56
+ 10
+52.376008882310614
+ 20
+145.56
+  0
+TEXT
+  5
+128
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+56.57600888231062
+ 20
+147.56
+ 30
+0.0
+ 40
+1.85
+  1
+W01
+ 72
+1
+ 11
+56.57600888231062
+ 21
+147.56
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+CIRCLE
+  5
+129
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+71.30554495245775
+ 20
+145.6
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+12A
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+71.30554495245775
+ 20
+145.6
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+12B
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+71.30554495245775
+ 20
+145.6
+ 30
+0.0
+ 11
+76.30554495245775
+ 21
+139.6
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+12C
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+18
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+72.10554495245775
+ 20
+137.6
+ 10
+80.50554495245775
+ 20
+137.6
+ 10
+80.50554495245775
+ 20
+141.6
+ 10
+72.10554495245775
+ 20
+141.6
+ 10
+72.10554495245775
+ 20
+137.6
+  0
+TEXT
+  5
+12D
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+76.30554495245775
+ 20
+139.6
+ 30
+0.0
+ 40
+1.85
+  1
+W02
+ 72
+1
+ 11
+76.30554495245775
+ 21
+139.6
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+12E
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+50
+100
+AcDbLine
+ 10
+71.30554495245775
+ 20
+145.6
+ 30
+0.0
+ 11
+80.0350810226049
+ 21
+150.64
+ 31
+0.0
+  0
+LINE
+  5
+12F
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+50
+100
+AcDbLine
+ 10
+80.0350810226049
+ 20
+150.64
+ 30
+0.0
+ 11
+80.0350810226049
+ 21
+189.52
+ 31
+0.0
+  0
+CIRCLE
+  5
+130
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+80.0350810226049
+ 20
+154.24
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+131
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+80.0350810226049
+ 20
+154.24
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+132
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+80.0350810226049
+ 20
+154.24
+ 30
+0.0
+ 11
+88.0350810226049
+ 21
+151.24
+ 31
+0.0
+  0
+CIRCLE
+  5
+133
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+88.0350810226049
+ 20
+151.24
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+134
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+88.0350810226049
+ 20
+151.24
+ 30
+0.0
+ 40
+1.85
+  1
+W03
+ 72
+1
+ 11
+88.0350810226049
+ 21
+151.24
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+135
+330
+17
+100
+AcDbEntity
+  8
+KKS
+  6
+DASHED
+370
+25
+100
+AcDbLine
+ 10
+72.0350810226049
+ 20
+169.36
+ 30
+0.0
+ 11
+88.0350810226049
+ 21
+169.36
+ 31
+0.0
+  0
+TEXT
+  5
+136
+330
+17
+100
+AcDbEntity
+  8
+KKS
+100
+AcDbText
+ 10
+70.0350810226049
+ 20
+169.36
+ 30
+0.0
+ 40
+2.1
+  1
+OKF +-0.000
+ 72
+2
+ 11
+70.0350810226049
+ 21
+169.36
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+137
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+80.0350810226049
+ 20
+150.64
+ 30
+0.0
+ 11
+71.30554495245775
+ 21
+155.68
+ 31
+0.0
+  0
+LINE
+  5
+138
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+80.0350810226049
+ 20
+189.52
+ 30
+0.0
+ 11
+71.30554495245775
+ 21
+194.56
+ 31
+0.0
+  0
+LINE
+  5
+139
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+71.30554495245775
+ 20
+155.68
+ 30
+0.0
+ 11
+71.30554495245775
+ 21
+194.56
+ 31
+0.0
+  0
+LINE
+  5
+13A
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+69.80554495245775
+ 20
+154.18
+ 30
+0.0
+ 11
+72.80554495245775
+ 21
+157.18
+ 31
+0.0
+  0
+LINE
+  5
+13B
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+69.80554495245775
+ 20
+193.06
+ 30
+0.0
+ 11
+72.80554495245775
+ 21
+196.06
+ 31
+0.0
+  0
+TEXT
+  5
+13C
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+100
+AcDbText
+ 10
+71.30554495245775
+ 20
+177.32
+ 30
+0.0
+ 40
+2.3
+  1
+1800
+ 50
+90.0
+ 72
+1
+ 11
+71.30554495245775
+ 21
+177.32
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+13D
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+50
+100
+AcDbLine
+ 10
+80.0350810226049
+ 20
+189.52
+ 30
+0.0
+ 11
+86.27046392985285
+ 21
+193.12
+ 31
+0.0
+  0
+CIRCLE
+  5
+13E
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+83.77631076695367
+ 20
+191.68
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+13F
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+83.77631076695367
+ 20
+191.68
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+140
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+83.77631076695367
+ 20
+191.68
+ 30
+0.0
+ 11
+78.77631076695367
+ 21
+199.68
+ 31
+0.0
+  0
+CIRCLE
+  5
+141
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+78.77631076695367
+ 20
+199.68
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+142
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+78.77631076695367
+ 20
+199.68
+ 30
+0.0
+ 40
+1.85
+  1
+W04
+ 72
+1
+ 11
+78.77631076695367
+ 21
+199.68
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LWPOLYLINE
+  5
+143
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+370
+35
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+87.20577136594005
+ 20
+196.684
+ 10
+87.20577136594005
+ 20
+190.636
+ 10
+95.3117691453624
+ 20
+201.364
+ 10
+95.3117691453624
+ 20
+195.316
+ 10
+87.20577136594005
+ 20
+196.684
+  0
+LINE
+  5
+144
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+86.4575254170703
+ 20
+189.772
+ 30
+0.0
+ 11
+86.4575254170703
+ 21
+196.684
+ 31
+0.0
+  0
+LINE
+  5
+145
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+96.06001509423216
+ 20
+195.316
+ 30
+0.0
+ 11
+96.06001509423216
+ 21
+202.228
+ 31
+0.0
+  0
+LINE
+  5
+146
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+91.25877025565123
+ 20
+196.0
+ 30
+0.0
+ 11
+91.25877025565123
+ 21
+202.12
+ 31
+0.0
+  0
+CIRCLE
+  5
+147
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+370
+25
+100
+AcDbCircle
+ 10
+91.25877025565123
+ 20
+196.0
+ 30
+0.0
+ 40
+2.0
+  0
+LINE
+  5
+148
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+  6
+CONTINUOUS
+370
+30
+100
+AcDbLine
+ 10
+87.75877025565123
+ 20
+202.12
+ 30
+0.0
+ 11
+94.75877025565123
+ 21
+202.12
+ 31
+0.0
+  0
+LINE
+  5
+149
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+91.25877025565123
+ 20
+199.6
+ 30
+0.0
+ 11
+91.25877025565123
+ 21
+206.96
+ 31
+0.0
+  0
+TEXT
+  5
+14A
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+91.25877025565123
+ 20
+208.96
+ 30
+0.0
+ 40
+2.3
+  1
+HV-100
+ 72
+1
+ 11
+91.25877025565123
+ 21
+208.96
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+TEXT
+  5
+14B
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+91.25877025565123
+ 20
+206.06
+ 30
+0.0
+ 40
+1.8
+  1
+DN200 PN100
+ 72
+1
+ 11
+91.25877025565123
+ 21
+206.06
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+14C
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+50
+100
+AcDbLine
+ 10
+96.24707658144959
+ 20
+198.88
+ 30
+0.0
+ 11
+106.22368923304633
+ 21
+204.64
+ 31
+0.0
+  0
+CIRCLE
+  5
+14D
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+100.61184461652316
+ 20
+201.4
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+14E
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+100.61184461652316
+ 20
+201.4
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+14F
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+100.61184461652316
+ 20
+201.4
+ 30
+0.0
+ 11
+96.61184461652316
+ 21
+210.4
+ 31
+0.0
+  0
+CIRCLE
+  5
+150
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+96.61184461652316
+ 20
+210.4
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+151
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+96.61184461652316
+ 20
+210.4
+ 30
+0.0
+ 40
+1.85
+  1
+W05
+ 72
+1
+ 11
+96.61184461652316
+ 21
+210.4
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+152
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+15
+100
+AcDbLine
+ 10
+103.72953607014715
+ 20
+203.2
+ 30
+0.0
+ 11
+98.72953607014715
+ 21
+218.2
+ 31
+0.0
+  0
+TEXT
+  5
+153
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+97.72953607014715
+ 20
+219.2
+ 30
+0.0
+ 40
+2.2
+  1
+PI-100 / PT-100 / TT-100
+ 72
+2
+ 11
+97.72953607014715
+ 21
+219.2
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+154
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+DASHED
+370
+35
+100
+AcDbLine
+ 10
+106.22368923304633
+ 20
+204.64
+ 30
+0.0
+ 11
+96.24707658144959
+ 21
+210.4
+ 31
+0.0
+  0
+TEXT
+  5
+155
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+93.0
+ 20
+213.12
+ 30
+0.0
+ 40
+2.1
+  1
+ZU SCHIENE B (+Y 1200)
+ 72
+2
+ 11
+93.0
+ 21
+213.12
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+156
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+50
+100
+AcDbLine
+ 10
+106.22368923304633
+ 20
+204.64
+ 30
+0.0
+ 11
+132.41229744348774
+ 21
+189.52
+ 31
+0.0
+  0
+CIRCLE
+  5
+157
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+128.67106769913897
+ 20
+191.68
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+158
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+128.67106769913897
+ 20
+191.68
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+159
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+128.67106769913897
+ 20
+191.68
+ 30
+0.0
+ 11
+135.67106769913897
+ 21
+195.68
+ 31
+0.0
+  0
+CIRCLE
+  5
+15A
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+135.67106769913897
+ 20
+195.68
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+15B
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+135.67106769913897
+ 20
+195.68
+ 30
+0.0
+ 40
+1.85
+  1
+W06
+ 72
+1
+ 11
+135.67106769913897
+ 21
+195.68
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+15C
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+106.22368923304633
+ 20
+204.64
+ 30
+0.0
+ 11
+106.22368923304633
+ 21
+194.56
+ 31
+0.0
+  0
+LINE
+  5
+15D
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+132.41229744348774
+ 20
+189.52
+ 30
+0.0
+ 11
+132.41229744348774
+ 21
+179.44
+ 31
+0.0
+  0
+LINE
+  5
+15E
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+106.22368923304633
+ 20
+194.56
+ 30
+0.0
+ 11
+132.41229744348774
+ 21
+179.44
+ 31
+0.0
+  0
+LINE
+  5
+15F
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+104.72368923304633
+ 20
+193.06
+ 30
+0.0
+ 11
+107.72368923304633
+ 21
+196.06
+ 31
+0.0
+  0
+LINE
+  5
+160
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+130.91229744348774
+ 20
+177.94
+ 30
+0.0
+ 11
+133.91229744348774
+ 21
+180.94
+ 31
+0.0
+  0
+TEXT
+  5
+161
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+100
+AcDbText
+ 10
+119.31799333826703
+ 20
+189.2
+ 30
+0.0
+ 40
+2.3
+  1
+1200 (Y_A)
+ 50
+-30.000000000000018
+ 72
+1
+ 11
+119.31799333826703
+ 21
+189.2
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+TEXT
+  5
+162
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+100
+AcDbText
+ 10
+140.90645060638693
+ 20
+179.96
+ 30
+0.0
+ 40
+2.4
+  1
+ROHRMITTENHOEHE CL = +800 mm UEBER OKF
+ 11
+140.90645060638693
+ 21
+179.96
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+163
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+50
+100
+AcDbLine
+ 10
+132.41229744348774
+ 20
+189.52
+ 30
+0.0
+ 11
+142.3889100950845
+ 21
+195.28
+ 31
+0.0
+  0
+CIRCLE
+  5
+164
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+138.6476803507357
+ 20
+193.12
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+165
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+138.6476803507357
+ 20
+193.12
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+166
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+138.6476803507357
+ 20
+193.12
+ 30
+0.0
+ 11
+140.6476803507357
+ 21
+186.12
+ 31
+0.0
+  0
+CIRCLE
+  5
+167
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+140.6476803507357
+ 20
+186.12
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+168
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+140.6476803507357
+ 20
+186.12
+ 30
+0.0
+ 40
+1.85
+  1
+W07
+ 72
+1
+ 11
+140.6476803507357
+ 21
+186.12
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LWPOLYLINE
+  5
+169
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+370
+35
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+142.70067924044687
+ 20
+198.484
+ 10
+142.70067924044687
+ 20
+192.436
+ 10
+150.80667701986923
+ 20
+203.164
+ 10
+150.80667701986923
+ 20
+197.11599999999999
+ 10
+142.70067924044687
+ 20
+198.484
+  0
+LINE
+  5
+16A
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+141.95243329157714
+ 20
+191.572
+ 30
+0.0
+ 11
+141.95243329157714
+ 21
+198.48399999999998
+ 31
+0.0
+  0
+LINE
+  5
+16B
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+151.554922968739
+ 20
+197.11599999999999
+ 30
+0.0
+ 11
+151.554922968739
+ 21
+204.028
+ 31
+0.0
+  0
+LINE
+  5
+16C
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+146.75367813015805
+ 20
+197.8
+ 30
+0.0
+ 11
+146.75367813015805
+ 21
+203.92
+ 31
+0.0
+  0
+CIRCLE
+  5
+16D
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+370
+25
+100
+AcDbCircle
+ 10
+146.75367813015805
+ 20
+197.8
+ 30
+0.0
+ 40
+2.0
+  0
+LINE
+  5
+16E
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+  6
+CONTINUOUS
+370
+30
+100
+AcDbLine
+ 10
+143.25367813015805
+ 20
+203.92
+ 30
+0.0
+ 11
+150.25367813015805
+ 21
+203.92
+ 31
+0.0
+  0
+LINE
+  5
+16F
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+146.75367813015805
+ 20
+201.4
+ 30
+0.0
+ 11
+146.75367813015805
+ 21
+211.64
+ 31
+0.0
+  0
+TEXT
+  5
+170
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+146.75367813015805
+ 20
+213.64
+ 30
+0.0
+ 40
+2.3
+  1
+HV-101A
+ 72
+1
+ 11
+146.75367813015805
+ 21
+213.64
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+TEXT
+  5
+171
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+146.75367813015805
+ 20
+210.73999999999998
+ 30
+0.0
+ 40
+1.8
+  1
+DN200 (650)
+ 72
+1
+ 11
+146.75367813015805
+ 21
+210.73999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+172
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+50
+100
+AcDbLine
+ 10
+151.7419844559564
+ 20
+200.68
+ 30
+0.0
+ 11
+161.09505881682838
+ 21
+206.07999999999998
+ 31
+0.0
+  0
+CIRCLE
+  5
+173
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+154.2361376188556
+ 20
+202.12
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+174
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+154.2361376188556
+ 20
+202.12
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+175
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+154.2361376188556
+ 20
+202.12
+ 30
+0.0
+ 11
+158.2361376188556
+ 21
+195.12
+ 31
+0.0
+  0
+CIRCLE
+  5
+176
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+158.2361376188556
+ 20
+195.12
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+177
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+158.2361376188556
+ 20
+195.12
+ 30
+0.0
+ 40
+1.85
+  1
+W08
+ 72
+1
+ 11
+158.2361376188556
+ 21
+195.12
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+178
+330
+17
+100
+AcDbEntity
+  8
+VENT
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+156.73029078175477
+ 20
+203.56
+ 30
+0.0
+ 11
+156.73029078175477
+ 21
+232.36
+ 31
+0.0
+  0
+CIRCLE
+  5
+179
+330
+17
+100
+AcDbEntity
+  8
+VENT
+370
+25
+100
+AcDbCircle
+ 10
+156.73029078175477
+ 20
+220.84
+ 30
+0.0
+ 40
+1.8
+  0
+TEXT
+  5
+17A
+330
+17
+100
+AcDbEntity
+  8
+VENT
+100
+AcDbText
+ 10
+153.73029078175477
+ 20
+221.84
+ 30
+0.0
+ 40
+1.9
+  1
+HV-103A
+ 72
+2
+ 11
+153.73029078175477
+ 21
+221.84
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+17B
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+161.09505881682838
+ 20
+202.768
+ 30
+0.0
+ 11
+161.09505881682838
+ 21
+209.392
+ 31
+0.0
+  0
+LINE
+  5
+17C
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+174.81290121277385
+ 20
+210.688
+ 30
+0.0
+ 11
+174.81290121277385
+ 21
+217.312
+ 31
+0.0
+  0
+LINE
+  5
+17D
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+40
+100
+AcDbLine
+ 10
+161.09505881682838
+ 20
+206.07999999999998
+ 30
+0.0
+ 11
+174.81290121277385
+ 21
+214.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+17E
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+  6
+CONTINUOUS
+370
+35
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+163.1539800148011
+ 20
+202.04
+ 10
+172.7539800148011
+ 20
+202.04
+ 10
+172.7539800148011
+ 20
+220.04
+ 10
+163.1539800148011
+ 20
+220.04
+ 10
+163.1539800148011
+ 20
+202.04
+  0
+LINE
+  5
+17F
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+DASHED
+370
+18
+100
+AcDbLine
+ 10
+167.95398001480112
+ 20
+204.04
+ 30
+0.0
+ 11
+167.95398001480112
+ 21
+218.04
+ 31
+0.0
+  0
+TEXT
+  5
+180
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+164.95398001480112
+ 20
+228.04
+ 30
+0.0
+ 40
+2.3
+  1
+F-101A (HFA-200)
+ 72
+1
+ 11
+164.95398001480112
+ 21
+228.04
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+TEXT
+  5
+181
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+164.95398001480112
+ 20
+224.84
+ 30
+0.0
+ 40
+1.8
+  1
+L=1100 | PDT-101A
+ 72
+1
+ 11
+164.95398001480112
+ 21
+224.84
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+182
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+167.95398001480112
+ 20
+220.04
+ 30
+0.0
+ 11
+165.95398001480112
+ 21
+224.54
+ 31
+0.0
+  0
+LINE
+  5
+183
+330
+17
+100
+AcDbEntity
+  8
+VENT
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+167.95398001480112
+ 20
+202.04
+ 30
+0.0
+ 11
+167.95398001480112
+ 21
+194.04
+ 31
+0.0
+  0
+TEXT
+  5
+184
+330
+17
+100
+AcDbEntity
+  8
+VENT
+100
+AcDbText
+ 10
+169.95398001480112
+ 20
+194.54
+ 30
+0.0
+ 40
+1.8
+  1
+HV-104A
+ 11
+169.95398001480112
+ 21
+194.54
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+185
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+159.22444394465396
+ 20
+205.0
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+186
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+159.22444394465396
+ 20
+205.0
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+187
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+159.22444394465396
+ 20
+205.0
+ 30
+0.0
+ 11
+163.22444394465396
+ 21
+198.0
+ 31
+0.0
+  0
+CIRCLE
+  5
+188
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+163.22444394465396
+ 20
+198.0
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+189
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+163.22444394465396
+ 20
+198.0
+ 30
+0.0
+ 40
+1.85
+  1
+W09
+ 72
+1
+ 11
+163.22444394465396
+ 21
+198.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+CIRCLE
+  5
+18A
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+177.30705437567303
+ 20
+215.44
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+18B
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+177.30705437567303
+ 20
+215.44
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+18C
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+177.30705437567303
+ 20
+215.44
+ 30
+0.0
+ 11
+181.30705437567303
+ 21
+208.44
+ 31
+0.0
+  0
+CIRCLE
+  5
+18D
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+181.30705437567303
+ 20
+208.44
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+18E
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+181.30705437567303
+ 20
+208.44
+ 30
+0.0
+ 40
+1.85
+  1
+W10
+ 72
+1
+ 11
+181.30705437567303
+ 21
+208.44
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+18F
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+50
+100
+AcDbLine
+ 10
+174.81290121277385
+ 20
+214.0
+ 30
+0.0
+ 11
+184.7895138643706
+ 21
+219.76
+ 31
+0.0
+  0
+LINE
+  5
+190
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+184.7895138643706
+ 20
+216.304
+ 30
+0.0
+ 11
+184.7895138643706
+ 21
+223.216
+ 31
+0.0
+  0
+LINE
+  5
+191
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+212.22519865626163
+ 20
+232.144
+ 30
+0.0
+ 11
+212.22519865626163
+ 21
+239.05599999999998
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+192
+330
+17
+100
+AcDbEntity
+  8
+VALVES
+370
+35
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+187.2836670272698
+ 20
+225.51999999999998
+ 10
+209.73104549336244
+ 20
+238.48
+ 10
+209.73104549336244
+ 20
+229.83999999999997
+ 10
+187.2836670272698
+ 20
+216.88
+ 10
+187.2836670272698
+ 20
+225.51999999999998
+  0
+LINE
+  5
+193
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+50
+100
+AcDbLine
+ 10
+184.7895138643706
+ 20
+219.76
+ 30
+0.0
+ 11
+187.2836670272698
+ 21
+221.2
+ 31
+0.0
+  0
+LINE
+  5
+194
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+50
+100
+AcDbLine
+ 10
+209.73104549336244
+ 20
+234.16
+ 30
+0.0
+ 11
+212.22519865626163
+ 21
+235.6
+ 31
+0.0
+  0
+TEXT
+  5
+195
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+202.5073562603161
+ 20
+216.68
+ 30
+0.0
+ 40
+2.3
+  1
+E-101A (FUNKE 900 kW)
+ 72
+1
+ 11
+202.5073562603161
+ 21
+216.68
+ 31
+0.0
+100
+AcDbText
+ 73
+3
+  0
+TEXT
+  5
+196
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+202.5073562603161
+ 20
+213.48000000000002
+ 30
+0.0
+ 40
+1.8
+  1
+L=2600 | DN200/DN100
+ 72
+1
+ 11
+202.5073562603161
+ 21
+213.48000000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+3
+  0
+CIRCLE
+  5
+197
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+182.29536070147142
+ 20
+218.32
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+198
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+182.29536070147142
+ 20
+218.32
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+199
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+182.29536070147142
+ 20
+218.32
+ 30
+0.0
+ 11
+186.29536070147142
+ 21
+211.32
+ 31
+0.0
+  0
+CIRCLE
+  5
+19A
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+186.29536070147142
+ 20
+211.32
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+19B
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+186.29536070147142
+ 20
+211.32
+ 30
+0.0
+ 40
+1.85
+  1
+W11
+ 72
+1
+ 11
+186.29536070147142
+ 21
+211.32
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+CIRCLE
+  5
+19C
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+214.7193518191608
+ 20
+237.04
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+19D
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+214.7193518191608
+ 20
+237.04
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+19E
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+214.7193518191608
+ 20
+237.04
+ 30
+0.0
+ 11
+218.7193518191608
+ 21
+230.04
+ 31
+0.0
+  0
+CIRCLE
+  5
+19F
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+218.7193518191608
+ 20
+230.04
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+1A0
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+218.7193518191608
+ 20
+230.04
+ 30
+0.0
+ 40
+1.85
+  1
+W12
+ 72
+1
+ 11
+218.7193518191608
+ 21
+230.04
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+1A1
+330
+17
+100
+AcDbEntity
+  8
+WW_VL
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+192.27197335306815
+ 20
+228.4
+ 30
+0.0
+ 11
+192.27197335306815
+ 21
+260.08
+ 31
+0.0
+  0
+LINE
+  5
+1A2
+330
+17
+100
+AcDbEntity
+  8
+WW_VL
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+190.40135848089375
+ 20
+233.07999999999998
+ 30
+0.0
+ 11
+194.14258822524255
+ 21
+235.24
+ 31
+0.0
+  0
+TEXT
+  5
+1A3
+330
+17
+100
+AcDbEntity
+  8
+WW_VL
+100
+AcDbText
+ 10
+190.27197335306815
+ 20
+261.58
+ 30
+0.0
+ 40
+1.9
+  1
+WW VL 90C (HV-203A, EL +2.050)
+ 72
+2
+ 11
+190.27197335306815
+ 21
+261.58
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+1A4
+330
+17
+100
+AcDbEntity
+  8
+WW_RL
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+204.74273916756408
+ 20
+235.6
+ 30
+0.0
+ 11
+204.74273916756408
+ 21
+261.52
+ 31
+0.0
+  0
+LINE
+  5
+1A5
+330
+17
+100
+AcDbEntity
+  8
+WW_RL
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+202.8721242953897
+ 20
+240.27999999999997
+ 30
+0.0
+ 11
+206.61335403973845
+ 21
+242.44
+ 31
+0.0
+  0
+TEXT
+  5
+1A6
+330
+17
+100
+AcDbEntity
+  8
+WW_RL
+100
+AcDbText
+ 10
+202.74273916756408
+ 20
+263.02
+ 30
+0.0
+ 40
+1.9
+  1
+WW RL 70C (HV-204A/TCV-201A, +2.220)
+ 72
+2
+ 11
+202.74273916756408
+ 21
+263.02
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+1A7
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+50
+100
+AcDbLine
+ 10
+212.22519865626163
+ 20
+235.6
+ 30
+0.0
+ 11
+222.20181130785835
+ 21
+241.35999999999999
+ 31
+0.0
+  0
+LINE
+  5
+1A8
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+15
+100
+AcDbLine
+ 10
+217.21350498206
+ 20
+238.48
+ 30
+0.0
+ 11
+213.21350498206
+ 21
+251.48
+ 31
+0.0
+  0
+TEXT
+  5
+1A9
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+213.21350498206
+ 20
+252.48
+ 30
+0.0
+ 40
+2.2
+  1
+TT-101A
+ 72
+2
+ 11
+213.21350498206
+ 21
+252.48
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LWPOLYLINE
+  5
+1AA
+330
+17
+100
+AcDbEntity
+  8
+SAFETY
+370
+35
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+222.82534959858316
+ 20
+244.74399999999997
+ 10
+222.82534959858316
+ 20
+238.69599999999997
+ 10
+231.5548856687303
+ 20
+249.784
+ 10
+231.5548856687303
+ 20
+243.736
+ 10
+222.82534959858316
+ 20
+244.74399999999997
+  0
+LINE
+  5
+1AB
+330
+17
+100
+AcDbEntity
+  8
+SAFETY
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+222.0771036497134
+ 20
+237.832
+ 30
+0.0
+ 11
+222.0771036497134
+ 21
+244.74399999999997
+ 31
+0.0
+  0
+LINE
+  5
+1AC
+330
+17
+100
+AcDbEntity
+  8
+SAFETY
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+232.30313161760003
+ 20
+243.736
+ 30
+0.0
+ 11
+232.30313161760003
+ 21
+250.64799999999997
+ 31
+0.0
+  0
+LINE
+  5
+1AD
+330
+17
+100
+AcDbEntity
+  8
+SAFETY
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+227.19011763365674
+ 20
+244.23999999999998
+ 30
+0.0
+ 11
+227.19011763365674
+ 21
+250.35999999999999
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+1AE
+330
+17
+100
+AcDbEntity
+  8
+SAFETY
+  6
+CONTINUOUS
+370
+30
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+222.99011763365675
+ 20
+250.35999999999999
+ 10
+231.39011763365676
+ 20
+250.35999999999999
+ 10
+231.39011763365676
+ 20
+254.85999999999999
+ 10
+222.99011763365675
+ 20
+254.85999999999999
+ 10
+222.99011763365675
+ 20
+250.35999999999999
+  0
+TEXT
+  5
+1AF
+330
+17
+100
+AcDbEntity
+  8
+SAFETY
+100
+AcDbText
+ 10
+227.19011763365674
+ 20
+252.55999999999997
+ 30
+0.0
+ 40
+2.0
+  1
+SAV
+ 72
+1
+ 11
+227.19011763365674
+ 21
+252.55999999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+1B0
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+227.19011763365674
+ 20
+247.83999999999997
+ 30
+0.0
+ 11
+227.19011763365674
+ 21
+256.64
+ 31
+0.0
+  0
+TEXT
+  5
+1B1
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+227.19011763365674
+ 20
+258.64
+ 30
+0.0
+ 40
+2.3
+  1
+XV-101A
+ 72
+1
+ 11
+227.19011763365674
+ 21
+258.64
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+TEXT
+  5
+1B2
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+227.19011763365674
+ 20
+255.73999999999998
+ 30
+0.0
+ 40
+1.8
+  1
+HON 711 (725 mm)
+ 72
+1
+ 11
+227.19011763365674
+ 21
+255.73999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+CIRCLE
+  5
+1B3
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+220.33119643568398
+ 20
+240.27999999999997
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+1B4
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+220.33119643568398
+ 20
+240.27999999999997
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+1B5
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+220.33119643568398
+ 20
+240.27999999999997
+ 30
+0.0
+ 11
+225.33119643568398
+ 21
+232.27999999999997
+ 31
+0.0
+  0
+CIRCLE
+  5
+1B6
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+225.33119643568398
+ 20
+232.27999999999997
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+1B7
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+225.33119643568398
+ 20
+232.27999999999997
+ 30
+0.0
+ 40
+1.85
+  1
+W13
+ 72
+1
+ 11
+225.33119643568398
+ 21
+232.27999999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+CIRCLE
+  5
+1B8
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+234.04903883162947
+ 20
+248.2
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+1B9
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+234.04903883162947
+ 20
+248.2
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+1BA
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+234.04903883162947
+ 20
+248.2
+ 30
+0.0
+ 11
+239.04903883162947
+ 21
+240.2
+ 31
+0.0
+  0
+CIRCLE
+  5
+1BB
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+239.04903883162947
+ 20
+240.2
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+1BC
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+239.04903883162947
+ 20
+240.2
+ 30
+0.0
+ 40
+1.85
+  1
+W14
+ 72
+1
+ 11
+239.04903883162947
+ 21
+240.2
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LWPOLYLINE
+  5
+1BD
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+370
+35
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+235.29611541307906
+ 20
+252.15999999999997
+ 10
+240.28442173887743
+ 20
+253.52799999999996
+ 10
+240.28442173887743
+ 20
+250.072
+ 10
+235.29611541307906
+ 20
+245.68
+ 10
+235.29611541307906
+ 20
+252.15999999999997
+  0
+TEXT
+  5
+1BE
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+100
+AcDbText
+ 10
+237.79026857597825
+ 20
+240.68
+ 30
+0.0
+ 40
+1.9
+  1
+RED 200x100
+ 72
+1
+ 11
+237.79026857597825
+ 21
+240.68
+ 31
+0.0
+100
+AcDbText
+ 73
+3
+  0
+LINE
+  5
+1BF
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+50
+100
+AcDbLine
+ 10
+232.17842395945507
+ 20
+247.12
+ 30
+0.0
+ 11
+235.29611541307906
+ 21
+248.92
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+1C0
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+370
+35
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+241.84326746568942
+ 20
+255.724
+ 10
+241.84326746568942
+ 20
+249.676
+ 10
+248.70218866366218
+ 20
+259.68399999999997
+ 10
+248.70218866366218
+ 20
+253.63599999999997
+ 10
+241.84326746568942
+ 20
+255.724
+  0
+LINE
+  5
+1C1
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+241.09502151681966
+ 20
+248.812
+ 30
+0.0
+ 11
+241.09502151681966
+ 21
+255.724
+ 31
+0.0
+  0
+LINE
+  5
+1C2
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+249.45043461253192
+ 20
+253.63599999999997
+ 30
+0.0
+ 11
+249.45043461253192
+ 21
+260.548
+ 31
+0.0
+  0
+LINE
+  5
+1C3
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+245.2727280646758
+ 20
+254.68
+ 30
+0.0
+ 11
+245.2727280646758
+ 21
+260.79999999999995
+ 31
+0.0
+  0
+ARC
+  5
+1C4
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+370
+30
+100
+AcDbCircle
+ 10
+245.2727280646758
+ 20
+260.79999999999995
+ 30
+0.0
+ 40
+4.2
+100
+AcDbArc
+ 50
+0.0
+ 51
+180.0
+  0
+LINE
+  5
+1C5
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+241.0727280646758
+ 20
+260.79999999999995
+ 30
+0.0
+ 11
+249.47272806467578
+ 21
+260.79999999999995
+ 31
+0.0
+  0
+TEXT
+  5
+1C6
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+100
+AcDbText
+ 10
+245.2727280646758
+ 20
+262.79999999999995
+ 30
+0.0
+ 40
+1.8
+  1
+MON
+ 72
+1
+ 11
+245.2727280646758
+ 21
+262.79999999999995
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+1C7
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+245.2727280646758
+ 20
+258.28
+ 30
+0.0
+ 11
+245.2727280646758
+ 21
+267.79999999999995
+ 31
+0.0
+  0
+TEXT
+  5
+1C8
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+245.2727280646758
+ 20
+269.79999999999995
+ 30
+0.0
+ 40
+2.3
+  1
+PCV-102A
+ 72
+1
+ 11
+245.2727280646758
+ 21
+269.79999999999995
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+TEXT
+  5
+1C9
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+245.2727280646758
+ 20
+266.9
+ 30
+0.0
+ 40
+1.8
+  1
+HON 512 (32,5b)
+ 72
+1
+ 11
+245.2727280646758
+ 21
+266.9
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+1CA
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+40
+100
+AcDbLine
+ 10
+249.63749609974937
+ 20
+257.2
+ 30
+0.0
+ 11
+254.62580242554773
+ 21
+260.08
+ 31
+0.0
+  0
+CIRCLE
+  5
+1CB
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+252.13164926264855
+ 20
+258.64
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+1CC
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+252.13164926264855
+ 20
+258.64
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+1CD
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+252.13164926264855
+ 20
+258.64
+ 30
+0.0
+ 11
+256.1316492626486
+ 21
+250.64
+ 31
+0.0
+  0
+CIRCLE
+  5
+1CE
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+256.1316492626486
+ 20
+250.64
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+1CF
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+256.1316492626486
+ 20
+250.64
+ 30
+0.0
+ 40
+1.85
+  1
+W15
+ 72
+1
+ 11
+256.1316492626486
+ 21
+250.64
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LWPOLYLINE
+  5
+1D0
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+370
+35
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+255.56110986163492
+ 20
+263.644
+ 10
+255.56110986163492
+ 20
+257.596
+ 10
+262.4200310596077
+ 20
+267.604
+ 10
+262.4200310596077
+ 20
+261.556
+ 10
+255.56110986163492
+ 20
+263.644
+  0
+LINE
+  5
+1D1
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+254.81286391276518
+ 20
+256.73199999999997
+ 30
+0.0
+ 11
+254.81286391276518
+ 21
+263.644
+ 31
+0.0
+  0
+LINE
+  5
+1D2
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+263.1682770084774
+ 20
+261.556
+ 30
+0.0
+ 11
+263.1682770084774
+ 21
+268.46799999999996
+ 31
+0.0
+  0
+LINE
+  5
+1D3
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+258.9905704606213
+ 20
+262.59999999999997
+ 30
+0.0
+ 11
+258.9905704606213
+ 21
+268.71999999999997
+ 31
+0.0
+  0
+ARC
+  5
+1D4
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+370
+30
+100
+AcDbCircle
+ 10
+258.9905704606213
+ 20
+268.71999999999997
+ 30
+0.0
+ 40
+4.2
+100
+AcDbArc
+ 50
+0.0
+ 51
+180.0
+  0
+LINE
+  5
+1D5
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+254.79057046062132
+ 20
+268.71999999999997
+ 30
+0.0
+ 11
+263.1905704606213
+ 21
+268.71999999999997
+ 31
+0.0
+  0
+TEXT
+  5
+1D6
+330
+17
+100
+AcDbEntity
+  8
+GAS_HD
+100
+AcDbText
+ 10
+258.9905704606213
+ 20
+270.71999999999997
+ 30
+0.0
+ 40
+1.8
+  1
+GDR
+ 72
+1
+ 11
+258.9905704606213
+ 21
+270.71999999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+1D7
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+258.9905704606213
+ 20
+259.0
+ 30
+0.0
+ 11
+258.9905704606213
+ 21
+253.07999999999998
+ 31
+0.0
+  0
+TEXT
+  5
+1D8
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+258.9905704606213
+ 20
+251.07999999999998
+ 30
+0.0
+ 40
+2.3
+  1
+PCV-101A
+ 72
+1
+ 11
+258.9905704606213
+ 21
+251.07999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+TEXT
+  5
+1D9
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+258.9905704606213
+ 20
+248.17999999999998
+ 30
+0.0
+ 40
+1.8
+  1
+HON 512 (30,0b)
+ 72
+1
+ 11
+258.9905704606213
+ 21
+248.17999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LWPOLYLINE
+  5
+1DA
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+370
+35
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+263.9788767864197
+ 20
+267.20799999999997
+ 10
+270.2142596936676
+ 20
+272.68
+ 10
+270.2142596936676
+ 20
+265.48
+ 10
+263.9788767864197
+ 20
+263.752
+ 10
+263.9788767864197
+ 20
+267.20799999999997
+  0
+LINE
+  5
+1DB
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+DASHED
+370
+25
+100
+AcDbLine
+ 10
+267.09656824004367
+ 20
+258.28
+ 30
+0.0
+ 11
+267.09656824004367
+ 21
+282.28
+ 31
+0.0
+  0
+TEXT
+  5
+1DC
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+267.09656824004367
+ 20
+283.28
+ 30
+0.0
+ 40
+2.3
+  1
+PN100 | PN40
+ 72
+1
+ 11
+267.09656824004367
+ 21
+283.28
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+CIRCLE
+  5
+1DD
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+272.08487456584203
+ 20
+270.15999999999997
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+1DE
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+272.08487456584203
+ 20
+270.15999999999997
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+1DF
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+272.08487456584203
+ 20
+270.15999999999997
+ 30
+0.0
+ 11
+277.08487456584203
+ 21
+262.15999999999997
+ 31
+0.0
+  0
+CIRCLE
+  5
+1E0
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+277.08487456584203
+ 20
+262.15999999999997
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+1E1
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+277.08487456584203
+ 20
+262.15999999999997
+ 30
+0.0
+ 40
+1.85
+  1
+W16
+ 72
+1
+ 11
+277.08487456584203
+ 21
+262.15999999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+1E2
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+60
+100
+AcDbLine
+ 10
+270.2142596936676
+ 20
+269.08
+ 30
+0.0
+ 11
+290.7910232875859
+ 21
+280.96
+ 31
+0.0
+  0
+LINE
+  5
+1E3
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+15
+100
+AcDbLine
+ 10
+275.20256601946596
+ 20
+271.96
+ 30
+0.0
+ 11
+278.20256601946596
+ 21
+260.96
+ 31
+0.0
+  0
+TEXT
+  5
+1E4
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+278.20256601946596
+ 20
+259.96
+ 30
+0.0
+ 40
+2.1
+  1
+TIC-101A (T2>=5C)
+ 11
+278.20256601946596
+ 21
+259.96
+ 31
+0.0
+100
+AcDbText
+ 73
+3
+  0
+LINE
+  5
+1E5
+330
+17
+100
+AcDbEntity
+  8
+VENT
+  6
+CONTINUOUS
+370
+30
+100
+AcDbLine
+ 10
+280.1908723452643
+ 20
+274.84000000000003
+ 30
+0.0
+ 11
+280.1908723452643
+ 21
+303.64
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+1E6
+330
+17
+100
+AcDbEntity
+  8
+SAFETY
+  6
+CONTINUOUS
+370
+30
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+277.1908723452643
+ 20
+283.14
+ 10
+283.1908723452643
+ 20
+283.14
+ 10
+283.1908723452643
+ 20
+288.14
+ 10
+277.1908723452643
+ 20
+288.14
+ 10
+277.1908723452643
+ 20
+283.14
+  0
+TEXT
+  5
+1E7
+330
+17
+100
+AcDbEntity
+  8
+SAFETY
+100
+AcDbText
+ 10
+275.6908723452643
+ 20
+286.64
+ 30
+0.0
+ 40
+2.2
+  1
+PSV-101A (34b)
+ 72
+2
+ 11
+275.6908723452643
+ 21
+286.64
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+1E8
+330
+17
+100
+AcDbEntity
+  8
+VENT
+  6
+CONTINUOUS
+370
+30
+100
+AcDbLine
+ 10
+156.73029078175477
+ 20
+232.36
+ 30
+0.0
+ 11
+285.8027169617875
+ 21
+306.88
+ 31
+0.0
+  0
+LINE
+  5
+1E9
+330
+17
+100
+AcDbEntity
+  8
+VENT
+  6
+CONTINUOUS
+370
+30
+100
+AcDbLine
+ 10
+285.8027169617875
+ 20
+278.08
+ 30
+0.0
+ 11
+285.8027169617875
+ 21
+319.84
+ 31
+0.0
+  0
+CIRCLE
+  5
+1EA
+330
+17
+100
+AcDbEntity
+  8
+VENT
+370
+25
+100
+AcDbCircle
+ 10
+285.8027169617875
+ 20
+289.59999999999997
+ 30
+0.0
+ 40
+2.0
+  0
+TEXT
+  5
+1EB
+330
+17
+100
+AcDbEntity
+  8
+VENT
+100
+AcDbText
+ 10
+289.3027169617875
+ 20
+289.59999999999997
+ 30
+0.0
+ 40
+2.0
+  1
+HV-105A / PI-101A
+ 11
+289.3027169617875
+ 21
+289.59999999999997
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1EC
+330
+17
+100
+AcDbEntity
+  8
+VENT
+100
+AcDbText
+ 10
+285.8027169617875
+ 20
+322.55999999999995
+ 30
+0.0
+ 40
+2.2
+  1
+L-103A-DN50-PN40 -> ATM (EL +2.400 m, EX ZONE 1)
+ 72
+2
+ 11
+285.8027169617875
+ 21
+322.55999999999995
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+CIRCLE
+  5
+1ED
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+280.1908723452643
+ 20
+303.64
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+1EE
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+280.1908723452643
+ 20
+303.64
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+1EF
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+280.1908723452643
+ 20
+303.64
+ 30
+0.0
+ 11
+275.1908723452643
+ 21
+309.64
+ 31
+0.0
+  0
+CIRCLE
+  5
+1F0
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+275.1908723452643
+ 20
+309.64
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+1F1
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+275.1908723452643
+ 20
+309.64
+ 30
+0.0
+ 40
+1.85
+  1
+W17
+ 72
+1
+ 11
+275.1908723452643
+ 21
+309.64
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+CIRCLE
+  5
+1F2
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+288.92040841541154
+ 20
+279.88
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+1F3
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+288.92040841541154
+ 20
+279.88
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+1F4
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+288.92040841541154
+ 20
+279.88
+ 30
+0.0
+ 11
+293.92040841541154
+ 21
+271.88
+ 31
+0.0
+  0
+CIRCLE
+  5
+1F5
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+293.92040841541154
+ 20
+271.88
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+1F6
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+293.92040841541154
+ 20
+271.88
+ 30
+0.0
+ 40
+1.85
+  1
+W18
+ 72
+1
+ 11
+293.92040841541154
+ 21
+271.88
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LWPOLYLINE
+  5
+1F7
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+370
+35
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+291.10279243294826
+ 20
+284.164
+ 10
+291.10279243294826
+ 20
+278.116
+ 10
+299.2087902123706
+ 20
+288.844
+ 10
+299.2087902123706
+ 20
+282.796
+ 10
+291.10279243294826
+ 20
+284.164
+  0
+LINE
+  5
+1F8
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+290.3545464840785
+ 20
+277.25199999999995
+ 30
+0.0
+ 11
+290.3545464840785
+ 21
+284.164
+ 31
+0.0
+  0
+LINE
+  5
+1F9
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+299.95703616124035
+ 20
+282.79599999999994
+ 30
+0.0
+ 11
+299.95703616124035
+ 21
+289.70799999999997
+ 31
+0.0
+  0
+LINE
+  5
+1FA
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+295.15579132265947
+ 20
+283.47999999999996
+ 30
+0.0
+ 11
+295.15579132265947
+ 21
+289.59999999999997
+ 31
+0.0
+  0
+CIRCLE
+  5
+1FB
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+370
+25
+100
+AcDbCircle
+ 10
+295.15579132265947
+ 20
+283.47999999999996
+ 30
+0.0
+ 40
+2.0
+  0
+LINE
+  5
+1FC
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+30
+100
+AcDbLine
+ 10
+291.65579132265947
+ 20
+289.59999999999997
+ 30
+0.0
+ 11
+298.65579132265947
+ 21
+289.59999999999997
+ 31
+0.0
+  0
+LINE
+  5
+1FD
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+295.15579132265947
+ 20
+279.88
+ 30
+0.0
+ 11
+295.15579132265947
+ 21
+273.96
+ 31
+0.0
+  0
+TEXT
+  5
+1FE
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+295.15579132265947
+ 20
+271.96
+ 30
+0.0
+ 40
+2.3
+  1
+HV-102A
+ 72
+1
+ 11
+295.15579132265947
+ 21
+271.96
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+TEXT
+  5
+1FF
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+295.15579132265947
+ 20
+269.06
+ 30
+0.0
+ 40
+1.8
+  1
+DN250 (600 mm)
+ 72
+1
+ 11
+295.15579132265947
+ 21
+269.06
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+CIRCLE
+  5
+200
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+302.0147125206322
+ 20
+287.43999999999994
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+201
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+302.0147125206322
+ 20
+287.43999999999994
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+202
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+302.0147125206322
+ 20
+287.43999999999994
+ 30
+0.0
+ 11
+307.0147125206322
+ 21
+279.43999999999994
+ 31
+0.0
+  0
+CIRCLE
+  5
+203
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+307.0147125206322
+ 20
+279.43999999999994
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+204
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+307.0147125206322
+ 20
+279.43999999999994
+ 30
+0.0
+ 40
+1.85
+  1
+W19
+ 72
+1
+ 11
+307.0147125206322
+ 21
+279.43999999999994
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+205
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+60
+100
+AcDbLine
+ 10
+300.14409764845783
+ 20
+286.35999999999996
+ 30
+0.0
+ 11
+307.00301884643056
+ 21
+290.32
+ 31
+0.0
+  0
+LINE
+  5
+206
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+60
+100
+AcDbLine
+ 10
+307.00301884643056
+ 20
+290.32
+ 30
+0.0
+ 11
+280.8144106359892
+ 21
+305.43999999999994
+ 31
+0.0
+  0
+LINE
+  5
+207
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+DASHED
+370
+35
+100
+AcDbLine
+ 10
+280.8144106359892
+ 20
+305.43999999999994
+ 30
+0.0
+ 11
+270.8377979843924
+ 21
+311.2
+ 31
+0.0
+  0
+TEXT
+  5
+208
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+267.59072140294285
+ 20
+313.91999999999996
+ 30
+0.0
+ 40
+2.1
+  1
+VON SCHIENE B (+Y 1200)
+ 72
+2
+ 11
+267.59072140294285
+ 21
+313.91999999999996
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+CIRCLE
+  5
+209
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+302.0147125206322
+ 20
+293.2
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+20A
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+302.0147125206322
+ 20
+293.2
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+20B
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+302.0147125206322
+ 20
+293.2
+ 30
+0.0
+ 11
+309.0147125206322
+ 21
+290.2
+ 31
+0.0
+  0
+CIRCLE
+  5
+20C
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+309.0147125206322
+ 20
+290.2
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+20D
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+309.0147125206322
+ 20
+290.2
+ 30
+0.0
+ 40
+1.85
+  1
+W20
+ 72
+1
+ 11
+309.0147125206322
+ 21
+290.2
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+20E
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+60
+100
+AcDbLine
+ 10
+280.8144106359892
+ 20
+305.43999999999994
+ 30
+0.0
+ 11
+285.8027169617875
+ 21
+308.31999999999994
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+20F
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+370
+35
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+286.1144861071499
+ 20
+311.524
+ 10
+286.1144861071499
+ 20
+305.476
+ 10
+294.2204838865723
+ 20
+316.20399999999995
+ 10
+294.2204838865723
+ 20
+310.15599999999995
+ 10
+286.1144861071499
+ 20
+311.524
+  0
+LINE
+  5
+210
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+285.3662401582802
+ 20
+304.61199999999997
+ 30
+0.0
+ 11
+285.3662401582802
+ 21
+311.524
+ 31
+0.0
+  0
+LINE
+  5
+211
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+35
+100
+AcDbLine
+ 10
+294.968729835442
+ 20
+310.15599999999995
+ 30
+0.0
+ 11
+294.968729835442
+ 21
+317.068
+ 31
+0.0
+  0
+LINE
+  5
+212
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+290.1674849968611
+ 20
+310.84
+ 30
+0.0
+ 11
+290.1674849968611
+ 21
+316.96
+ 31
+0.0
+  0
+CIRCLE
+  5
+213
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+370
+25
+100
+AcDbCircle
+ 10
+290.1674849968611
+ 20
+310.84
+ 30
+0.0
+ 40
+2.0
+  0
+LINE
+  5
+214
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+30
+100
+AcDbLine
+ 10
+286.6674849968611
+ 20
+316.96
+ 30
+0.0
+ 11
+293.6674849968611
+ 21
+316.96
+ 31
+0.0
+  0
+LINE
+  5
+215
+330
+17
+100
+AcDbEntity
+  8
+AUX
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+290.1674849968611
+ 20
+314.43999999999994
+ 30
+0.0
+ 11
+290.1674849968611
+ 21
+322.52
+ 31
+0.0
+  0
+TEXT
+  5
+216
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+290.1674849968611
+ 20
+324.52
+ 30
+0.0
+ 40
+2.3
+  1
+HV-199
+ 72
+1
+ 11
+290.1674849968611
+ 21
+324.52
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+TEXT
+  5
+217
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+290.1674849968611
+ 20
+321.62
+ 30
+0.0
+ 40
+1.8
+  1
+DN250 PN40
+ 72
+1
+ 11
+290.1674849968611
+ 21
+321.62
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+218
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+60
+100
+AcDbLine
+ 10
+295.15579132265947
+ 20
+313.71999999999997
+ 30
+0.0
+ 11
+303.2617891020818
+ 21
+318.4
+ 31
+0.0
+  0
+CIRCLE
+  5
+219
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+298.89702106700827
+ 20
+315.88
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+21A
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+298.89702106700827
+ 20
+315.88
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+21B
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+298.89702106700827
+ 20
+315.88
+ 30
+0.0
+ 11
+294.89702106700827
+ 21
+324.88
+ 31
+0.0
+  0
+CIRCLE
+  5
+21C
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+294.89702106700827
+ 20
+324.88
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+21D
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+294.89702106700827
+ 20
+324.88
+ 30
+0.0
+ 40
+1.85
+  1
+W21
+ 72
+1
+ 11
+294.89702106700827
+ 21
+324.88
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+21E
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+60
+100
+AcDbLine
+ 10
+303.2617891020818
+ 20
+318.4
+ 30
+0.0
+ 11
+303.2617891020818
+ 21
+279.52
+ 31
+0.0
+  0
+LINE
+  5
+21F
+330
+17
+100
+AcDbEntity
+  8
+KKS
+  6
+DASHED
+370
+25
+100
+AcDbLine
+ 10
+296.2617891020818
+ 20
+298.24
+ 30
+0.0
+ 11
+310.2617891020818
+ 21
+298.24
+ 31
+0.0
+  0
+TEXT
+  5
+220
+330
+17
+100
+AcDbEntity
+  8
+KKS
+100
+AcDbText
+ 10
+311.2617891020818
+ 20
+298.24
+ 30
+0.0
+ 40
+1.9
+  1
+OKF +-0.000
+ 11
+311.2617891020818
+ 21
+298.24
+ 31
+0.0
+100
+AcDbText
+  0
+CIRCLE
+  5
+221
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+303.2617891020818
+ 20
+283.84
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+222
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+303.2617891020818
+ 20
+283.84
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+223
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+303.2617891020818
+ 20
+283.84
+ 30
+0.0
+ 11
+296.2617891020818
+ 21
+281.84
+ 31
+0.0
+  0
+CIRCLE
+  5
+224
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+15
+100
+AcDbCircle
+ 10
+296.2617891020818
+ 20
+281.84
+ 30
+0.0
+ 40
+2.8
+  0
+TEXT
+  5
+225
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+296.2617891020818
+ 20
+281.84
+ 30
+0.0
+ 40
+1.85
+  1
+W22
+ 72
+1
+ 11
+296.2617891020818
+ 21
+281.84
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+226
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+CONTINUOUS
+370
+50
+100
+AcDbLine
+ 10
+303.2617891020818
+ 20
+279.52
+ 30
+0.0
+ 11
+309.4971720093298
+ 21
+283.12
+ 31
+0.0
+  0
+LINE
+  5
+227
+330
+17
+100
+AcDbEntity
+  8
+KKS
+  6
+CONTINUOUS
+370
+70
+100
+AcDbLine
+ 10
+309.4971720093298
+ 20
+283.12
+ 30
+0.0
+ 11
+318.2267080794769
+ 21
+288.15999999999997
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+228
+330
+17
+100
+AcDbEntity
+  8
+KKS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+310.86194004440335
+ 20
+282.64
+ 10
+316.86194004440335
+ 20
+282.64
+ 10
+316.86194004440335
+ 20
+288.64
+ 10
+310.86194004440335
+ 20
+288.64
+ 10
+310.86194004440335
+ 20
+282.64
+  0
+TEXT
+  5
+229
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+313.86194004440335
+ 20
+278.14
+ 30
+0.0
+ 40
+2.2
+  1
+IJ-102 (KKS DN250)
+ 72
+1
+ 11
+313.86194004440335
+ 21
+278.14
+ 31
+0.0
+100
+AcDbText
+ 73
+3
+  0
+TEXT
+  5
+22A
+330
+17
+100
+AcDbEntity
+  8
+AUX
+100
+AcDbText
+ 10
+313.86194004440335
+ 20
+274.64
+ 30
+0.0
+ 40
+1.9
+  1
+EL -1.000 m
+ 72
+1
+ 11
+313.86194004440335
+ 21
+274.64
+ 31
+0.0
+100
+AcDbText
+ 73
+3
+  0
+CIRCLE
+  5
+22B
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+309.4971720093298
+ 20
+283.12
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+22C
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+309.4971720093298
+ 20
+283.12
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+22D
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+309.4971720093298
+ 20
+283.12
+ 30
+0.0
+ 11
+305.4971720093298
+ 21
+290.12
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+22E
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+18
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+301.2971720093298
+ 20
+288.12
+ 10
+309.6971720093298
+ 20
+288.12
+ 10
+309.6971720093298
+ 20
+292.12
+ 10
+301.2971720093298
+ 20
+292.12
+ 10
+301.2971720093298
+ 20
+288.12
+  0
+TEXT
+  5
+22F
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+305.4971720093298
+ 20
+290.12
+ 30
+0.0
+ 40
+1.85
+  1
+W23
+ 72
+1
+ 11
+305.4971720093298
+ 21
+290.12
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+CIRCLE
+  5
+230
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+318.2267080794769
+ 20
+288.15999999999997
+ 30
+0.0
+ 40
+1.35
+  0
+CIRCLE
+  5
+231
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+370
+35
+100
+AcDbCircle
+ 10
+318.2267080794769
+ 20
+288.15999999999997
+ 30
+0.0
+ 40
+0.65
+  0
+LINE
+  5
+232
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+318.2267080794769
+ 20
+288.15999999999997
+ 30
+0.0
+ 11
+322.2267080794769
+ 21
+295.15999999999997
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+233
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+  6
+CONTINUOUS
+370
+18
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+318.0267080794769
+ 20
+293.15999999999997
+ 10
+326.4267080794769
+ 20
+293.15999999999997
+ 10
+326.4267080794769
+ 20
+297.15999999999997
+ 10
+318.0267080794769
+ 20
+297.15999999999997
+ 10
+318.0267080794769
+ 20
+293.15999999999997
+  0
+TEXT
+  5
+234
+330
+17
+100
+AcDbEntity
+  8
+WELDS
+100
+AcDbText
+ 10
+322.2267080794769
+ 20
+295.15999999999997
+ 30
+0.0
+ 40
+1.85
+  1
+W24
+ 72
+1
+ 11
+322.2267080794769
+ 21
+295.15999999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+235
+330
+17
+100
+AcDbEntity
+  8
+GAS_MD
+  6
+DASHED
+370
+50
+100
+AcDbLine
+ 10
+318.2267080794769
+ 20
+288.15999999999997
+ 30
+0.0
+ 11
+324.4620909867249
+ 21
+291.76
+ 31
+0.0
+  0
+LINE
+  5
+236
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+132.41229744348774
+ 20
+189.52
+ 30
+0.0
+ 11
+132.41229744348774
+ 21
+163.6
+ 31
+0.0
+  0
+LINE
+  5
+237
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+161.09505881682838
+ 20
+206.07999999999998
+ 30
+0.0
+ 11
+161.09505881682838
+ 21
+180.16
+ 31
+0.0
+  0
+LINE
+  5
+238
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+132.41229744348774
+ 20
+163.6
+ 30
+0.0
+ 11
+161.09505881682838
+ 21
+180.16
+ 31
+0.0
+  0
+LINE
+  5
+239
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+130.91229744348774
+ 20
+162.1
+ 30
+0.0
+ 11
+133.91229744348774
+ 21
+165.1
+ 31
+0.0
+  0
+LINE
+  5
+23A
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+159.59505881682838
+ 20
+178.66
+ 30
+0.0
+ 11
+162.59505881682838
+ 21
+181.66
+ 31
+0.0
+  0
+TEXT
+  5
+23B
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+100
+AcDbText
+ 10
+146.75367813015805
+ 20
+174.07999999999998
+ 30
+0.0
+ 40
+2.3
+  1
+1300 (HV-101A)
+ 50
+29.99999999999998
+ 72
+1
+ 11
+146.75367813015805
+ 21
+174.07999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+23C
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+161.09505881682838
+ 20
+206.07999999999998
+ 30
+0.0
+ 11
+161.09505881682838
+ 21
+180.16
+ 31
+0.0
+  0
+LINE
+  5
+23D
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+184.7895138643706
+ 20
+219.76
+ 30
+0.0
+ 11
+184.7895138643706
+ 21
+193.84
+ 31
+0.0
+  0
+LINE
+  5
+23E
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+161.09505881682838
+ 20
+180.16
+ 30
+0.0
+ 11
+184.7895138643706
+ 21
+193.84
+ 31
+0.0
+  0
+LINE
+  5
+23F
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+159.59505881682838
+ 20
+178.66
+ 30
+0.0
+ 11
+162.59505881682838
+ 21
+181.66
+ 31
+0.0
+  0
+LINE
+  5
+240
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+183.2895138643706
+ 20
+192.34
+ 30
+0.0
+ 11
+186.2895138643706
+ 21
+195.34
+ 31
+0.0
+  0
+TEXT
+  5
+241
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+100
+AcDbText
+ 10
+172.94228634059948
+ 20
+189.2
+ 30
+0.0
+ 40
+2.3
+  1
+1400 (F-101A)
+ 50
+30.000000000000036
+ 72
+1
+ 11
+172.94228634059948
+ 21
+189.2
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+242
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+184.7895138643706
+ 20
+219.76
+ 30
+0.0
+ 11
+184.7895138643706
+ 21
+193.84
+ 31
+0.0
+  0
+LINE
+  5
+243
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+222.20181130785835
+ 20
+241.35999999999999
+ 30
+0.0
+ 11
+222.20181130785835
+ 21
+215.44
+ 31
+0.0
+  0
+LINE
+  5
+244
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+184.7895138643706
+ 20
+193.84
+ 30
+0.0
+ 11
+222.20181130785835
+ 21
+215.44
+ 31
+0.0
+  0
+LINE
+  5
+245
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+183.2895138643706
+ 20
+192.34
+ 30
+0.0
+ 11
+186.2895138643706
+ 21
+195.34
+ 31
+0.0
+  0
+LINE
+  5
+246
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+220.70181130785835
+ 20
+213.94
+ 30
+0.0
+ 11
+223.70181130785835
+ 21
+216.94
+ 31
+0.0
+  0
+TEXT
+  5
+247
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+100
+AcDbText
+ 10
+203.49566258611446
+ 20
+206.83999999999997
+ 30
+0.0
+ 40
+2.3
+  1
+2900 (E-101A)
+ 50
+29.999999999999996
+ 72
+1
+ 11
+203.49566258611446
+ 21
+206.83999999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+248
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+222.20181130785835
+ 20
+241.35999999999999
+ 30
+0.0
+ 11
+222.20181130785835
+ 21
+215.44
+ 31
+0.0
+  0
+LINE
+  5
+249
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+270.2142596936676
+ 20
+269.08
+ 30
+0.0
+ 11
+270.2142596936676
+ 21
+243.15999999999997
+ 31
+0.0
+  0
+LINE
+  5
+24A
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+222.20181130785835
+ 20
+215.44
+ 30
+0.0
+ 11
+270.2142596936676
+ 21
+243.15999999999997
+ 31
+0.0
+  0
+LINE
+  5
+24B
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+220.70181130785835
+ 20
+213.94
+ 30
+0.0
+ 11
+223.70181130785835
+ 21
+216.94
+ 31
+0.0
+  0
+LINE
+  5
+24C
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+268.7142596936676
+ 20
+241.65999999999997
+ 30
+0.0
+ 11
+271.7142596936676
+ 21
+244.65999999999997
+ 31
+0.0
+  0
+TEXT
+  5
+24D
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+100
+AcDbText
+ 10
+246.20803550076297
+ 20
+231.49999999999997
+ 30
+0.0
+ 40
+2.3
+  1
+2505 (SAV+GDR)
+ 50
+29.999999999999993
+ 72
+1
+ 11
+246.20803550076297
+ 21
+231.49999999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+24E
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+270.2142596936676
+ 20
+269.08
+ 30
+0.0
+ 11
+270.2142596936676
+ 21
+243.15999999999997
+ 31
+0.0
+  0
+LINE
+  5
+24F
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+307.00301884643056
+ 20
+290.32
+ 30
+0.0
+ 11
+307.00301884643056
+ 21
+264.4
+ 31
+0.0
+  0
+LINE
+  5
+250
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+270.2142596936676
+ 20
+243.15999999999997
+ 30
+0.0
+ 11
+307.00301884643056
+ 21
+264.4
+ 31
+0.0
+  0
+LINE
+  5
+251
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+268.7142596936676
+ 20
+241.65999999999997
+ 30
+0.0
+ 11
+271.7142596936676
+ 21
+244.65999999999997
+ 31
+0.0
+  0
+LINE
+  5
+252
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+305.50301884643056
+ 20
+262.9
+ 30
+0.0
+ 11
+308.50301884643056
+ 21
+265.9
+ 31
+0.0
+  0
+TEXT
+  5
+253
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+100
+AcDbText
+ 10
+288.6086392700491
+ 20
+255.97999999999996
+ 30
+0.0
+ 40
+2.3
+  1
+2095 (MD+HV-102A)
+ 50
+30.000000000000004
+ 72
+1
+ 11
+288.6086392700491
+ 21
+255.97999999999996
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LINE
+  5
+254
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+132.41229744348774
+ 20
+189.52
+ 30
+0.0
+ 11
+132.41229744348774
+ 21
+150.64
+ 31
+0.0
+  0
+LINE
+  5
+255
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+13
+100
+AcDbLine
+ 10
+307.00301884643056
+ 20
+290.32
+ 30
+0.0
+ 11
+307.00301884643056
+ 21
+251.44
+ 31
+0.0
+  0
+LINE
+  5
+256
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+18
+100
+AcDbLine
+ 10
+132.41229744348774
+ 20
+150.64
+ 30
+0.0
+ 11
+307.00301884643056
+ 21
+251.44
+ 31
+0.0
+  0
+LINE
+  5
+257
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+130.91229744348774
+ 20
+149.14
+ 30
+0.0
+ 11
+133.91229744348774
+ 21
+152.14
+ 31
+0.0
+  0
+LINE
+  5
+258
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+  6
+CONTINUOUS
+370
+25
+100
+AcDbLine
+ 10
+305.50301884643056
+ 20
+249.94
+ 30
+0.0
+ 11
+308.50301884643056
+ 21
+252.94
+ 31
+0.0
+  0
+TEXT
+  5
+259
+330
+17
+100
+AcDbEntity
+  8
+DIMS
+100
+AcDbText
+ 10
+219.70765814495917
+ 20
+203.23999999999998
+ 30
+0.0
+ 40
+2.3
+  1
+GESAMTLAENGE SCHIENE A (SAMMLER-SAMMLER): 10200 mm
+ 50
+30.000000000000004
+ 72
+1
+ 11
+219.70765814495917
+ 21
+203.23999999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+A
+330
+0
+100
+AcDbDictionary
+281
+1
+  3
+ACAD_COLOR
+350
+B
+  3
+ACAD_GROUP
+350
+C
+  3
+ACAD_LAYOUT
+350
+D
+  3
+ACAD_MATERIAL
+350
+E
+  3
+ACAD_MLEADERSTYLE
+350
+F
+  3
+ACAD_MLINESTYLE
+350
+10
+  3
+ACAD_PLOTSETTINGS
+350
+11
+  3
+ACAD_PLOTSTYLENAME
+350
+12
+  3
+ACAD_SCALELIST
+350
+14
+  3
+ACAD_TABLESTYLE
+350
+15
+  3
+ACAD_VISUALSTYLE
+350
+16
+  3
+EZDXF_META
+350
+2D
+  0
+DICTIONARY
+  5
+B
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+C
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+D
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Model
+350
+1A
+  3
+Layout1
+350
+1E
+  0
+DICTIONARY
+  5
+E
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+ByBlock
+350
+1F
+  3
+ByLayer
+350
+20
+  3
+Global
+350
+21
+  0
+DICTIONARY
+  5
+F
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+2C
+  0
+DICTIONARY
+  5
+10
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+22
+  0
+DICTIONARY
+  5
+11
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+ACDBDICTIONARYWDFLT
+  5
+12
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Normal
+350
+13
+100
+AcDbDictionaryWithDefault
+340
+13
+  0
+ACDBPLACEHOLDER
+  5
+13
+330
+12
+  0
+DICTIONARY
+  5
+14
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+15
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+16
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+LAYOUT
+  5
+1A
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+1024
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+17
+  0
+LAYOUT
+  5
+1E
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+0
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Layout1
+ 70
+1
+ 71
+1
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+1B
+  0
+MATERIAL
+  5
+1F
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByBlock
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+20
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByLayer
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+21
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+Global
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MLINESTYLE
+  5
+22
+102
+{ACAD_REACTORS
+330
+10
+102
+}
+330
+10
+100
+AcDbMlineStyle
+  2
+Standard
+ 70
+0
+  3
+
+ 62
+256
+ 51
+90.0
+ 52
+90.0
+ 71
+2
+ 49
+0.5
+ 62
+256
+  6
+BYLAYER
+ 49
+-0.5
+ 62
+256
+  6
+BYLAYER
+  0
+MLEADERSTYLE
+  5
+2C
+102
+{ACAD_REACTORS
+330
+F
+102
+}
+330
+F
+100
+AcDbMLeaderStyle
+179
+2
+170
+2
+171
+1
+172
+0
+ 90
+2
+ 40
+0.0
+ 41
+0.0
+173
+1
+ 91
+-1056964608
+ 92
+-2
+290
+1
+ 42
+2.0
+291
+1
+ 43
+8.0
+  3
+Standard
+ 44
+4.0
+300
+
+342
+29
+174
+1
+175
+1
+176
+0
+178
+1
+ 93
+-1056964608
+ 45
+4.0
+292
+0
+297
+0
+ 46
+4.0
+ 94
+-1056964608
+ 47
+1.0
+ 49
+1.0
+140
+1.0
+294
+1
+141
+0.0
+177
+0
+142
+1.0
+295
+0
+296
+0
+143
+3.75
+271
+0
+272
+9
+273
+9
+  0
+DICTIONARY
+  5
+2D
+330
+A
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+CREATED_BY_EZDXF
+350
+2E
+  3
+WRITTEN_BY_EZDXF
+350
+25C
+  0
+DICTIONARYVAR
+  5
+2E
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.5 @ 2026-12-22T17:26:10.491246+00:00
+  0
+DICTIONARYVAR
+  5
+25C
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.5 @ 2026-12-22T17:26:10.513875+00:00
+  0
+ENDSEC
+  0
+EOF
