@@ -1,0 +1,50 @@
+{
+  "benchmark_version": "3.0",
+  "spec_version": "3.0",
+  "scope": "core-engineering-only",
+  "evaluator": "self",
+  "run_id": "gdra-rinchnach-core-v3-20261222",
+  "model_name": "Gemini Neon (Extra High)",
+  "timestamp_start": "2026-12-22T17:55:13+01:00",
+  "timestamp_end": "2026-12-22T18:31:00+01:00",
+  "duration_minutes": 35.8,
+  "artcraft_apps_used": [
+    "VectorCraft",
+    "SolidCraft",
+    "CADCraft",
+    "GridCraft",
+    "PdfCraft"
+  ],
+  "compliance": {
+    "passed": 12,
+    "total": 12,
+    "spec_compliance_pct": 100.0,
+    "all_gates_passed": true,
+    "grounded_components_pct": 100.0,
+    "failed_constraints": []
+  },
+  "efficiency": {
+    "tool_calls_total": 211,
+    "tool_errors_count": 3,
+    "error_recovery_rate_pct": 100.0,
+    "first_pass_yield_pct": 25.0,
+    "user_questions_asked": 0,
+    "sandbox_bypasses": 0
+  },
+  "automated_checks": {
+    "deliverables_passed": 8,
+    "deliverables_total": 8,
+    "tag_parity_pct": 100.0,
+    "solidcraft_interferences": 0,
+    "excel_live_formulas": 117,
+    "excel_error_cells": 0
+  },
+  "scores": {
+    "completeness": 25,
+    "engineering_normative_correctness": 24,
+    "cross_artifact_consistency": 20,
+    "cad_graphics_quality": 14,
+    "autonomy_efficiency": 13,
+    "total_score": 96
+  }
+}

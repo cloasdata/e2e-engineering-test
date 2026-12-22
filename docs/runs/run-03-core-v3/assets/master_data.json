@@ -1,0 +1,2057 @@
+{
+  "project": {
+    "title": "Gasdruckregelanlage (GDRA) 2x100% in modularer Skidbauweise",
+    "location": "Rinchnach, Bayerischer Wald, Bayern (565 m u. NN)",
+    "company_example": "Bavaria GasTech Engineering GmbH, Regen",
+    "document_number": "BGT-GDRA-RIN-2026-001",
+    "revision": "Rev. A",
+    "date": "2026-12-22",
+    "spec_version": "3.0",
+    "redundancy": "2 x 100 % (Schiene A Betrieb / Schiene B Reserve)"
+  },
+  "gas_reference": {
+    "medium": "Erdgas H (2. Gasfamilie, DVGW G 260:2021-09)",
+    "coolprop_backend": "HEOS::Methane[0.9150]&Ethane[0.0450]&Propane[0.0120]&n-Butane[0.0040]&Nitrogen[0.0140]&CarbonDioxide[0.0100]",
+    "composition_mol_pct": {
+      "Methane": 91.5,
+      "Ethane": 4.5,
+      "Propane": 1.2,
+      "n-Butane": 0.4,
+      "Nitrogen": 1.4,
+      "CarbonDioxide": 1.0
+    },
+    "molar_mass_g_mol": 17.626,
+    "norm_density_kg_nm3": 0.7886,
+    "norm_compressibility_Z": 0.99723,
+    "relative_density_d": 0.6099,
+    "gross_calorific_value_Hs_kWh_nm3": 11.514,
+    "wobbe_index_Ws_kWh_nm3": 14.743,
+    "dvgw_g260_checks": {
+      "Hs_in_range_10_to_13_1": true,
+      "Ws_in_range_12_to_16_1": true,
+      "d_in_range_0_55_to_0_75": true
+    }
+  },
+  "operating_cases": {
+    "Fall_A": {
+      "label": "Fall A (Max. Heizleistung)",
+      "p1_barg": 60.0,
+      "p1_bara": 61.013,
+      "p1b_bara": 60.442,
+      "p2_barg": 30.0,
+      "p2_bara": 31.013,
+      "T1_C": 0.0,
+      "T1b_preheater_out_C": 19.47,
+      "T2_unheated_C": -17.41,
+      "T2_actual_C": 5.0,
+      "T2_ge_5C": true,
+      "dT_JT_unheated_K": 17.41,
+      "mu_JT_K_per_bar": 0.58,
+      "T_hydrate_p2_sat_C": 7.79,
+      "m_dot_kg_s": 15.0,
+      "Q_norm_Nm3_h": 68475.8,
+      "rho1_kg_m3": 56.931,
+      "rho1b_kg_m3": 50.134,
+      "rho2_kg_m3": 25.703,
+      "Z1": 0.8318,
+      "Z2": 0.9196,
+      "cp1_kJ_kgK": 2.756,
+      "cp2_kJ_kgK": 2.331,
+      "mu1_Pa_s": 1.193e-05,
+      "mu2_Pa_s": 1.099e-05,
+      "speed_of_sound_2_m_s": 397.92,
+      "gamma2": 1.427,
+      "V_dot_1_m3_s": 0.2635,
+      "V_dot_1b_m3_s": 0.2992,
+      "V_dot_2_m3_s": 0.5836,
+      "Q_net_kW": 791.29,
+      "dp_upstream_est_bar": 0.571
+    },
+    "Fall_B": {
+      "label": "Fall B (Max. Volumenstrom / Stroemungsgeschwindigkeit)",
+      "p1_barg": 40.0,
+      "p1_bara": 41.013,
+      "p1b_bara": 40.036,
+      "p2_barg": 30.0,
+      "p2_bara": 31.013,
+      "T1_C": 15.0,
+      "T1b_preheater_out_C": 14.52,
+      "T2_unheated_C": 9.98,
+      "T2_actual_C": 9.98,
+      "T2_ge_5C": true,
+      "dT_JT_unheated_K": 5.02,
+      "mu_JT_K_per_bar": 0.502,
+      "T_hydrate_p2_sat_C": 7.79,
+      "m_dot_kg_s": 15.0,
+      "Q_norm_Nm3_h": 68475.8,
+      "rho1_kg_m3": 33.261,
+      "rho1b_kg_m3": 32.465,
+      "rho2_kg_m3": 25.112,
+      "Z1": 0.9072,
+      "Z2": 0.9247,
+      "cp1_kJ_kgK": 2.417,
+      "cp2_kJ_kgK": 2.325,
+      "mu1_Pa_s": 1.157e-05,
+      "mu2_Pa_s": 1.114e-05,
+      "speed_of_sound_2_m_s": 402.35,
+      "gamma2": 1.4169,
+      "V_dot_1_m3_s": 0.451,
+      "V_dot_1b_m3_s": 0.462,
+      "V_dot_2_m3_s": 0.5973,
+      "Q_net_kW": 0.0,
+      "dp_upstream_est_bar": 0.977
+    },
+    "Fall_C": {
+      "label": "Fall C (Teillast / Regler-Stellverhaeltnis)",
+      "p1_barg": 60.0,
+      "p1_bara": 61.013,
+      "p1b_bara": 60.944,
+      "p2_barg": 30.0,
+      "p2_bara": 31.013,
+      "T1_C": 15.0,
+      "T1b_preheater_out_C": 19.69,
+      "T2_unheated_C": -0.31,
+      "T2_actual_C": 5.0,
+      "T2_ge_5C": true,
+      "dT_JT_unheated_K": 15.31,
+      "mu_JT_K_per_bar": 0.51,
+      "T_hydrate_p2_sat_C": 7.79,
+      "m_dot_kg_s": 5.0,
+      "Q_norm_Nm3_h": 22825.3,
+      "rho1_kg_m3": 51.943,
+      "rho1b_kg_m3": 50.545,
+      "rho2_kg_m3": 25.703,
+      "Z1": 0.8642,
+      "Z2": 0.9196,
+      "cp1_kJ_kgK": 2.637,
+      "cp2_kJ_kgK": 2.331,
+      "mu1_Pa_s": 1.224e-05,
+      "mu2_Pa_s": 1.099e-05,
+      "speed_of_sound_2_m_s": 397.92,
+      "gamma2": 1.427,
+      "V_dot_1_m3_s": 0.0963,
+      "V_dot_1b_m3_s": 0.0989,
+      "V_dot_2_m3_s": 0.1945,
+      "Q_net_kW": 61.94,
+      "dp_upstream_est_bar": 0.07
+    },
+    "Fall_N": {
+      "label": "Fall N (Nominalbetrieb)",
+      "p1_barg": 50.0,
+      "p1_bara": 51.013,
+      "p1b_bara": 50.685,
+      "p2_barg": 30.0,
+      "p2_bara": 31.013,
+      "T1_C": 8.0,
+      "T1b_preheater_out_C": 14.97,
+      "T2_unheated_C": -2.73,
+      "T2_actual_C": 5.0,
+      "T2_ge_5C": true,
+      "dT_JT_unheated_K": 10.73,
+      "mu_JT_K_per_bar": 0.537,
+      "T_hydrate_p2_sat_C": 7.79,
+      "m_dot_kg_s": 10.0,
+      "Q_norm_Nm3_h": 45650.5,
+      "rho1_kg_m3": 44.023,
+      "rho1b_kg_m3": 42.092,
+      "rho2_kg_m3": 25.703,
+      "Z1": 0.8738,
+      "Z2": 0.9196,
+      "cp1_kJ_kgK": 2.553,
+      "cp2_kJ_kgK": 2.331,
+      "mu1_Pa_s": 1.17e-05,
+      "mu2_Pa_s": 1.099e-05,
+      "speed_of_sound_2_m_s": 397.92,
+      "gamma2": 1.427,
+      "V_dot_1_m3_s": 0.2272,
+      "V_dot_1b_m3_s": 0.2376,
+      "V_dot_2_m3_s": 0.3891,
+      "Q_net_kW": 180.74,
+      "dp_upstream_est_bar": 0.328
+    }
+  },
+  "warm_water_and_preheater": {
+    "heating_medium": "Wasser / Mono-Propylenglykol 44 Gew.-% (Antifrogen L, WGK 1, nicht toxisch)",
+    "coolprop_backend": "INCOMP::MPG[0.44]",
+    "frost_protection_C": -24.6,
+    "rinchnach_min_ambient_C": -20.0,
+    "T_supply_VL_C": 90.0,
+    "T_return_RL_C": 70.0,
+    "dT_ww_K": 20.0,
+    "rho_ww_80C_kg_m3": 993.07,
+    "cp_ww_80C_kJ_kgK": 3.843,
+    "mu_ww_80C_mPa_s": 0.954,
+    "k_ww_80C_W_mK": 0.42,
+    "Q_net_max_kW": 791.29,
+    "design_margin_pct": 10.0,
+    "Q_design_kW": 900.0,
+    "m_dot_ww_net_kg_s": 10.294,
+    "V_dot_ww_net_m3_h": 37.32,
+    "m_dot_ww_design_kg_s": 11.709,
+    "V_dot_ww_design_m3_h": 42.45,
+    "flows_per_case": {
+      "Fall_A": {
+        "Q_kW": 791.29,
+        "m_dot_ww_kg_s": 10.294,
+        "V_dot_ww_m3_h": 37.32
+      },
+      "Fall_B": {
+        "Q_kW": 0.0,
+        "m_dot_ww_kg_s": 0.0,
+        "V_dot_ww_m3_h": 0.0
+      },
+      "Fall_C": {
+        "Q_kW": 61.94,
+        "m_dot_ww_kg_s": 0.806,
+        "V_dot_ww_m3_h": 2.92
+      },
+      "Fall_N": {
+        "Q_kW": 180.74,
+        "m_dot_ww_kg_s": 2.351,
+        "V_dot_ww_m3_h": 8.52
+      }
+    },
+    "preheater_thermal_design": {
+      "type": "Rohrbuendel-Gasvorwaermer (TEMA BEM / Funke TPL-G499 Sonderbauform)",
+      "gas_side": "Rohrraum (1.4571, PN 100 / DP 70 bar, -20/+100 C)",
+      "water_side": "Mantelraum (P355NL1, PN 40 / geprueft auf Gasuebertritt-Absicherung W-SAV + SV nach DVGW G 499)",
+      "LMTD_K": 70.26,
+      "LMTD_eff_K": 67.45,
+      "tube_OD_mm": 20.0,
+      "tube_wall_mm": 2.0,
+      "tube_ID_mm": 16.0,
+      "N_tubes": 160,
+      "L_tube_active_mm": 2000.0,
+      "shell_OD_mm": 457.2,
+      "shell_wall_mm": 12.5,
+      "overall_length_mm": 2600.0,
+      "v_gas_tubes_m_s": 8.79,
+      "Re_gas": 616114.0,
+      "alpha_gas_W_m2K": 3322.5,
+      "v_ww_shell_m_s": 0.59,
+      "Re_ww": 10682.0,
+      "alpha_ww_W_m2K": 2962.8,
+      "U_overall_W_m2K": 752.9,
+      "A_required_m2": 17.72,
+      "A_available_m2": 20.11,
+      "Q_capacity_kW": 1021.1,
+      "surface_reserve_pct": 13.5,
+      "dp_gas_bar": 0.082,
+      "dp_ww_shell_bar": 0.133,
+      "dry_mass_kg": 1180.0,
+      "operating_mass_kg": 1460.0
+    }
+  },
+  "piping_and_velocities": {
+    "material": {
+      "grade": "P355NL1 (1.0566)",
+      "standard": "DIN EN 10216-3",
+      "MDMT_C": -40.0,
+      "Rp02_20C_MPa": 355.0,
+      "Rp02_100C_MPa": 304.0,
+      "Rm_20C_MPa": 490.0,
+      "f_100C_MPa": 202.67,
+      "f_50C_MPa": 204.17
+    },
+    "wall_thickness_en13480_3": [
+      {
+        "line_group": "Gas_HD_Eingang_Schiene",
+        "DN": 200,
+        "OD_mm": 219.1,
+        "t_nom_mm": 8.0,
+        "ID_mm": 203.1,
+        "DP_bar": 70.0,
+        "f_MPa": 202.67,
+        "z_weld": 1.0,
+        "c0_corr_mm": 1.0,
+        "c1_tol_pct": 12.5,
+        "c1_tol_mm": 1.0,
+        "e_calc_mm": 3.72,
+        "e_erf_mm": 5.394,
+        "passed": true,
+        "utilization_pct": 62.0
+      },
+      {
+        "line_group": "Gas_HD_Reglerpassstueck",
+        "DN": 100,
+        "OD_mm": 114.3,
+        "t_nom_mm": 6.3,
+        "ID_mm": 101.7,
+        "DP_bar": 70.0,
+        "f_MPa": 202.67,
+        "z_weld": 1.0,
+        "c0_corr_mm": 1.0,
+        "c1_tol_pct": 12.5,
+        "c1_tol_mm": 0.79,
+        "e_calc_mm": 1.94,
+        "e_erf_mm": 3.36,
+        "passed": true,
+        "utilization_pct": 43.0
+      },
+      {
+        "line_group": "Gas_MD_Ausgang_Schiene",
+        "DN": 250,
+        "OD_mm": 273.0,
+        "t_nom_mm": 6.3,
+        "ID_mm": 260.4,
+        "DP_bar": 40.0,
+        "f_MPa": 204.17,
+        "z_weld": 1.0,
+        "c0_corr_mm": 1.0,
+        "c1_tol_pct": 12.5,
+        "c1_tol_mm": 0.79,
+        "e_calc_mm": 2.648,
+        "e_erf_mm": 4.169,
+        "passed": true,
+        "utilization_pct": 58.7
+      },
+      {
+        "line_group": "Gas_Abblase_Entspannung",
+        "DN": 50,
+        "OD_mm": 60.3,
+        "t_nom_mm": 3.6,
+        "ID_mm": 53.1,
+        "DP_bar": 40.0,
+        "f_MPa": 204.17,
+        "z_weld": 1.0,
+        "c0_corr_mm": 1.0,
+        "c1_tol_pct": 12.5,
+        "c1_tol_mm": 0.45,
+        "e_calc_mm": 0.585,
+        "e_erf_mm": 1.811,
+        "passed": true,
+        "utilization_pct": 27.2
+      },
+      {
+        "line_group": "Warmwasser_VL_RL_Skid",
+        "DN": 100,
+        "OD_mm": 114.3,
+        "t_nom_mm": 4.0,
+        "ID_mm": 106.3,
+        "DP_bar": 40.0,
+        "f_MPa": 202.67,
+        "z_weld": 1.0,
+        "c0_corr_mm": 1.0,
+        "c1_tol_pct": 12.5,
+        "c1_tol_mm": 0.5,
+        "e_calc_mm": 1.117,
+        "e_erf_mm": 2.419,
+        "passed": true,
+        "utilization_pct": 44.7
+      },
+      {
+        "line_group": "Warmwasser_Regelstrecke",
+        "DN": 80,
+        "OD_mm": 88.9,
+        "t_nom_mm": 3.6,
+        "ID_mm": 81.7,
+        "DP_bar": 40.0,
+        "f_MPa": 202.67,
+        "z_weld": 1.0,
+        "c0_corr_mm": 1.0,
+        "c1_tol_pct": 12.5,
+        "c1_tol_mm": 0.45,
+        "e_calc_mm": 0.869,
+        "e_erf_mm": 2.136,
+        "passed": true,
+        "utilization_pct": 40.4
+      }
+    ],
+    "all_wall_thicknesses_passed": true,
+    "gas_velocities": {
+      "Fall_A": {
+        "v_upstream_in_m_s": 8.13,
+        "v_upstream_preheated_m_s": 9.24,
+        "v_downstream_m_s": 10.96,
+        "max_v_m_s": 10.96,
+        "le_20_m_s": true,
+        "dp_pipe_up_bar": 0.0608,
+        "dp_pipe_dn_bar": 0.0427
+      },
+      "Fall_B": {
+        "v_upstream_in_m_s": 13.92,
+        "v_upstream_preheated_m_s": 14.26,
+        "v_downstream_m_s": 11.22,
+        "max_v_m_s": 14.26,
+        "le_20_m_s": true,
+        "dp_pipe_up_bar": 0.104,
+        "dp_pipe_dn_bar": 0.0437
+      },
+      "Fall_C": {
+        "v_upstream_in_m_s": 2.97,
+        "v_upstream_preheated_m_s": 3.05,
+        "v_downstream_m_s": 3.65,
+        "max_v_m_s": 3.65,
+        "le_20_m_s": true,
+        "dp_pipe_up_bar": 0.0074,
+        "dp_pipe_dn_bar": 0.0047
+      },
+      "Fall_N": {
+        "v_upstream_in_m_s": 7.01,
+        "v_upstream_preheated_m_s": 7.33,
+        "v_downstream_m_s": 7.31,
+        "max_v_m_s": 7.33,
+        "le_20_m_s": true,
+        "dp_pipe_up_bar": 0.0349,
+        "dp_pipe_dn_bar": 0.019
+      }
+    },
+    "max_gas_velocity_m_s": 14.26,
+    "all_gas_velocities_le_20": true,
+    "warm_water_hydraulics": {
+      "DN_main_header": 100,
+      "DN_control_valve_spool": 100,
+      "v_ww_DN100_design_m_s": 1.33,
+      "v_ww_DN80_reference_m_s": 2.25,
+      "dp_ww_piping_fittings_bar": 0.086,
+      "dp_ww_preheater_shell_bar": 0.133,
+      "dp_ww_tcv_design_bar": 0.45,
+      "dp_ww_total_skid_bar": 0.669
+    }
+  },
+  "valves_safety_noise_atex": {
+    "pressure_staggering_dvgw_g491": {
+      "upstream_DP_bar": 70.0,
+      "upstream_MOP_u_bar": 63.0,
+      "upstream_flange_rating": "PN 100 (EN 1092-1) / ANSI Class 600",
+      "upstream_STP_hydro_bar": 100.1,
+      "downstream_p2_setpoint_bar": 30.0,
+      "regulator_AC_SG_class": "AC 2.5 / SG 5 (p_SG <= 31.5 bar(ue))",
+      "monitor_setpoint_bar": 32.5,
+      "sbv_setpoint_bar": 34.0,
+      "sav_pso_setpoint_bar": 36.5,
+      "sav_AG_class": "AG 2.5 (max. Schliessdruck <= 37.5 bar(ue))",
+      "downstream_MOP_d_bar": 40.0,
+      "downstream_MIP_d_bar": 44.0,
+      "downstream_DP_bar": 40.0,
+      "downstream_flange_rating": "PN 40 (EN 1092-1, P355NL1)",
+      "downstream_STP_hydro_bar": 57.2,
+      "staggering_check_ok": true
+    },
+    "regulator_sizing_din_en_334": {
+      "selected_model": "Honeywell (RMG) HON 512 DN 100 (Class 600 / PN 100, mit schallreduzierender Garnitur)",
+      "KG_standard_m3_hbar": 8800.0,
+      "KG_lownoise_m3_hbar": 6600.0,
+      "turndown_ratio_B_to_C": 5.42,
+      "cases": {
+        "Fall_A": {
+          "flow_regime": "unterkritisch",
+          "KG_required_m3_hbar": 2286.7,
+          "opening_DN100_lownoise_pct": 34.6,
+          "opening_DN150_lownoise_pct": 15.4
+        },
+        "Fall_B": {
+          "flow_regime": "unterkritisch",
+          "KG_required_m3_hbar": 4094.7,
+          "opening_DN100_lownoise_pct": 62.0,
+          "opening_DN150_lownoise_pct": 27.6
+        },
+        "Fall_C": {
+          "flow_regime": "unterkritisch",
+          "KG_required_m3_hbar": 756.1,
+          "opening_DN100_lownoise_pct": 11.5,
+          "opening_DN150_lownoise_pct": 5.1
+        },
+        "Fall_N": {
+          "flow_regime": "unterkritisch",
+          "KG_required_m3_hbar": 1850.2,
+          "opening_DN100_lownoise_pct": 28.0,
+          "opening_DN150_lownoise_pct": 12.5
+        }
+      },
+      "sizing_note": "DN 100 mit Low-Noise-Trim (KG=6.600) erreicht 11.5%..62.0% Stellbereich (optimal nach DIN EN 334); DN 150 waere in Teillast Fall C mit 5.1% stark ueberdimensioniert."
+    },
+    "sbv_sizing_iso_4126": {
+      "selected_model": "LESER Typ 441 High Performance (DN 25 / DN 40, PN 40, Weichdichtung, d0 = 23 mm)",
+      "set_pressure_barg": 34.0,
+      "relieving_pressure_bara": 38.41,
+      "design_basis": "1,5% Leckgas-/Thermische Ausdehnungs-Absicherung nach DVGW G 491",
+      "m_dot_req_kg_s": 0.225,
+      "A_req_mm2": 146.0,
+      "A_avail_mm2": 415.5,
+      "m_dot_capacity_kg_s": 0.64,
+      "passed": true
+    },
+    "warm_water_valves": {
+      "tcv_model": "SAMSON Typ 3241-7 (DN 100, PN 40, GP240GH, Kvs=125 m3/h, Baulaenge 350 mm, pneum. Antrieb Typ 3277 Fail-Open, Stellungsregler 3730-3 Ex ia)",
+      "Kv_required_design_m3_h": 63.06,
+      "Kvs_selected_m3_h": 125.0,
+      "stroke_design_pct": 82.5,
+      "wsav_model": "Honeywell (RMG) HON 790 (DN 100, Zwischenklemm/Wafer L=160 mm, PS bis 160 bar, Einbau zwischen PN 40 Flanschen, DIN EN 14382, SIL-zertifiziert)",
+      "wsav_setpoint_barg": 6.0,
+      "wsav_placement": "Je 1x W-SAV in Vorlauf (W-SAV-201) und Ruecklauf (W-SAV-202) unmittelbar vor den Gegenflanschen der Liefergrenze (BL-WW-VL / BL-WW-RL) inkl. SIL2-Druckueberwachung (PT-201/202) und G499-Entgasungstopf (D-201 + AV-201 Mankenberg EB 1.12)"
+    },
+    "acoustic_estimate_iec_60534_8_3": {
+      "governing_case": "Fall A (15 kg/s, 60 -> 30 bar(ue))",
+      "Mach_vena_contracta": 1.0,
+      "W_mechanical_kW": 1187.6,
+      "L_pi_internal_dB": 140.7,
+      "L_pA_1m_standard_trim_dBA": 109.7,
+      "L_pA_1m_lownoise_trim_dBA": 93.7,
+      "L_pA_1m_with_80mm_cladding_dBA": 81.7,
+      "ta_laerm_limit_note": "<= 85 dB(A) Arbeitsplatzgrenzwert (LaermVibrationsArbSchV) durch HON 512 Low-Noise-Garnitur + 80 mm Schallschutzisolierung (ISO 15665 Kl. B) ab Reglerausgang mit 81,7 dB(A) sicher eingehalten."
+    },
+    "atex_concept": {
+      "directive": "ATEX 2014/34/EU & BetrSichV / TRGS 721 / DVGW G 442",
+      "gas_group_temp_class": "IIA / T1 (Erdgas H, Zuendtemperatur ~595 C; Geraeteausfuehrung II 2G Ex ia/d IIB T4 Gb)",
+      "zone_1": "Umkreis r = 1,0 m (Zylinder + 2,0 m nach oben) um Mündungen der Abblase- & Entspannungsleitungen (SBV, Entspannung, Steuer-/Entgasungsleitung D-201) sowie Kondensatablass-Austritt bei Wartung",
+      "zone_2": "Umkreis r = 1,0 m um lösbare Flanschverbindungen, Regler-/SAV-Antriebe und Filterdeckel im Freien (natuerliche Belueftung, Außenaufstellung); 3,0 m um Ausblasemündungen (Zone 1 umgebend)",
+      "non_ex_area": "Außerhalb der genannten Zonen (Steuer-/Schaltschrank außerhalb Ex-Zone oder Ex-d/p bzw. eigensichere Trennbarrieren Ex ia in Schaltschrank)",
+      "earthing_lightning": "Potentialausgleich aller Skid-Bauteile, KKS-Isolierstuecke IJ-101/IJ-102 mit Ex-Trennfunkenstrecke am Erdübergang, Blitzschutzklasse II (DIN EN 62305)"
+    }
+  },
+  "site_and_skid": {
+    "site": {
+      "location": "Rinchnach (Landkreis Regen, Bayerischer Wald, Bayern)",
+      "elevation_m_NN": 565.0,
+      "min_ambient_temp_C": -20.0,
+      "max_ambient_temp_C": 35.0,
+      "snow_load_zone": "Zone 3 (DIN EN 1991-1-3/NA)",
+      "snow_load_sk_kN_m2": 2.81,
+      "wind_load_zone": "Zone 1 Binnenland (DIN EN 1991-1-4/NA)",
+      "wind_vb0_m_s": 22.5,
+      "wind_qb0_kN_m2": 0.32
+    },
+    "skid_geometry": {
+      "concept": "Modulare 2-Skid-Bauweise (Skid A = Schiene A, Skid B = Schiene B + WW-Schnittstelle), bauseits verschraubt entlang Y = 0",
+      "module_length_mm": 11500.0,
+      "module_width_mm": 2400.0,
+      "assembled_width_mm": 4800.0,
+      "frame_profile_main": "HEB 180 (S355J2, 51,2 kg/m)",
+      "frame_profile_cross": "IPE 140 (S355J2, 12,9 kg/m) + Gitterrost 30 mm feuerverzinkt",
+      "frame_height_mm": 180.0,
+      "pipe_centerline_OKF_mm": 800.0,
+      "train_A_Y_mm": -1200.0,
+      "train_B_Y_mm": 1200.0,
+      "train_spacing_mm": 2400.0,
+      "center_walkway_clear_mm": 1850.0,
+      "foundation_length_mm": 12500.0,
+      "foundation_width_mm": 5800.0,
+      "foundation_thickness_mm": 400.0,
+      "foundation_concrete": "Stahlbeton C30/37, Expositionsklasse XC4/XD1/XF4, OKF = +-0,00 m"
+    },
+    "transport_verification": {
+      "regulation": "StVZO § 32 / § 34 (Standard-LKW-Transport ohne Sondertransportgenehmigung)",
+      "module_width_mm": 2400.0,
+      "limit_width_mm": 2550.0,
+      "width_compliant": true,
+      "module_length_mm": 11500.0,
+      "limit_length_mm": 13600.0,
+      "length_compliant": true,
+      "module_transport_height_mm": 2420.0,
+      "total_height_on_flatbed_mm": 3620.0,
+      "limit_height_mm": 4000.0,
+      "height_compliant": true,
+      "module_dry_mass_kg": 6850.0,
+      "limit_payload_kg": 24000.0,
+      "mass_compliant": true,
+      "lifting_beam_bending_MPa": 54.3,
+      "lifting_beam_allowable_MPa": 322.7,
+      "lifting_check_passed": true
+    }
+  },
+  "layout_and_bom": {
+    "coordinate_system": {
+      "units": "mm",
+      "origin": "X=0 Skid-Eingangskante, Y=0 Trennfuge Skid A/B, Z=0 OKF Betonfundament",
+      "Z_pipe_centerline_mm": 800.0,
+      "Y_train_A_mm": -1200.0,
+      "Y_train_B_mm": 1200.0,
+      "Z_underground_tiein_mm": -1000.0,
+      "Z_ww_bridge_VL_mm": 2050.0,
+      "Z_ww_bridge_RL_mm": 2220.0,
+      "ww_battery_limit_Y_mm": 2400.0
+    },
+    "train_x_stations_mm": {
+      "inlet_underground_end_X": -1800.0,
+      "inlet_riser_X": -650.0,
+      "HV_100_start_X": -200.0,
+      "HV_100_end_X": 450.0,
+      "inlet_header_X": 650.0,
+      "HV_101_start_X": 1050.0,
+      "HV_101_end_X": 1700.0,
+      "F_101_start_X": 1950.0,
+      "F_101_end_X": 3050.0,
+      "E_101_start_X": 3350.0,
+      "E_101_end_X": 5950.0,
+      "XV_101_start_X": 6250.0,
+      "XV_101_end_X": 6975.0,
+      "RED_200_100_start_X": 6975.0,
+      "RED_200_100_end_X": 7225.0,
+      "PCV_102_start_X": 7225.0,
+      "PCV_102_end_X": 7605.0,
+      "SPOOL_100_end_X": 8025.0,
+      "PCV_101_start_X": 8025.0,
+      "PCV_101_end_X": 8405.0,
+      "EXP_100_250_start_X": 8405.0,
+      "EXP_100_250_end_X": 8755.0,
+      "SBV_tee_X": 9250.0,
+      "HV_102_start_X": 9750.0,
+      "HV_102_end_X": 10350.0,
+      "outlet_header_X": 10850.0,
+      "HV_199_start_X": 11100.0,
+      "HV_199_end_X": 11700.0,
+      "outlet_riser_X": 12150.0,
+      "outlet_underground_end_X": 13400.0
+    },
+    "equipment": [
+      {
+        "tag": "F-101A",
+        "name": "Gas-Patronenfilter Schiene A",
+        "category": "Geraet",
+        "system": "Gas-HD",
+        "train": "A",
+        "manufacturer": "Pietro Fiorentini S.p.A.",
+        "model": "HFA-200 Class 600 / PN 100 (5 um Polyesterpatrone, Schnellverschluss)",
+        "dn": "DN 200",
+        "pn": "PN 100 / Class 600",
+        "design_pressure_bar": 70.0,
+        "design_temp_C": "-20 / +100",
+        "material": "P355NL1 / ASTM A106 Gr.B",
+        "length_mm": 1100.0,
+        "diameter_mm": 406.4,
+        "mass_kg": 310.0,
+        "coords_mm": [
+          2500.0,
+          -1200.0,
+          800.0
+        ],
+        "source_url": "https://www.fiorentini.com/en/products/filters-separators/hf-series/"
+      },
+      {
+        "tag": "F-101B",
+        "name": "Gas-Patronenfilter Schiene B",
+        "category": "Geraet",
+        "system": "Gas-HD",
+        "train": "B",
+        "manufacturer": "Pietro Fiorentini S.p.A.",
+        "model": "HFA-200 Class 600 / PN 100 (5 um Polyesterpatrone, Schnellverschluss)",
+        "dn": "DN 200",
+        "pn": "PN 100 / Class 600",
+        "design_pressure_bar": 70.0,
+        "design_temp_C": "-20 / +100",
+        "material": "P355NL1 / ASTM A106 Gr.B",
+        "length_mm": 1100.0,
+        "diameter_mm": 406.4,
+        "mass_kg": 310.0,
+        "coords_mm": [
+          2500.0,
+          1200.0,
+          800.0
+        ],
+        "source_url": "https://www.fiorentini.com/en/products/filters-separators/hf-series/"
+      },
+      {
+        "tag": "E-101A",
+        "name": "Rohrbuendel-Gasvorwaermer Schiene A (900 kW)",
+        "category": "Geraet",
+        "system": "Gas-HD / Warmwasser",
+        "train": "A",
+        "manufacturer": "FUNKE Waermeaustauscher Apparatebau GmbH",
+        "model": "TPL-G499 Sonderbauform (900 kW, 160 Rohre 20x2 mm, TEMA BEM, DVGW G 499)",
+        "dn": "DN 200 (Gas) / DN 100 (WW)",
+        "pn": "PN 100 (Gas) / PN 40 (WW)",
+        "design_pressure_bar": 70.0,
+        "design_temp_C": "-20 / +110",
+        "material": "1.4571 (Rohre) / P355NL1 (Mantel)",
+        "length_mm": 2600.0,
+        "diameter_mm": 457.2,
+        "mass_kg": 1180.0,
+        "coords_mm": [
+          4650.0,
+          -1200.0,
+          800.0
+        ],
+        "source_url": "https://www.funke.de/produkte/rohrbuendelwaermeaustauscher/"
+      },
+      {
+        "tag": "E-101B",
+        "name": "Rohrbuendel-Gasvorwaermer Schiene B (900 kW)",
+        "category": "Geraet",
+        "system": "Gas-HD / Warmwasser",
+        "train": "B",
+        "manufacturer": "FUNKE Waermeaustauscher Apparatebau GmbH",
+        "model": "TPL-G499 Sonderbauform (900 kW, 160 Rohre 20x2 mm, TEMA BEM, DVGW G 499)",
+        "dn": "DN 200 (Gas) / DN 100 (WW)",
+        "pn": "PN 100 (Gas) / PN 40 (WW)",
+        "design_pressure_bar": 70.0,
+        "design_temp_C": "-20 / +110",
+        "material": "1.4571 (Rohre) / P355NL1 (Mantel)",
+        "length_mm": 2600.0,
+        "diameter_mm": 457.2,
+        "mass_kg": 1180.0,
+        "coords_mm": [
+          4650.0,
+          1200.0,
+          800.0
+        ],
+        "source_url": "https://www.funke.de/produkte/rohrbuendelwaermeaustauscher/"
+      },
+      {
+        "tag": "D-201",
+        "name": "Entgasungs- & Entlueftungsbehaelter Warmwasser (DVGW G 499)",
+        "category": "Geraet",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "FUNKE / Eigenauslegung nach DVGW G 499 & AD 2000",
+        "model": "Entgasungstopf DN 250, H=550 mm, PN 40 (Hochpunkt WW-Ruecklauf)",
+        "dn": "DN 100 / DN 25 Entlueftung",
+        "pn": "PN 40",
+        "design_pressure_bar": 40.0,
+        "design_temp_C": "-20 / +110",
+        "material": "1.4571 / P355NL1",
+        "length_mm": 550.0,
+        "diameter_mm": 273.0,
+        "mass_kg": 75.0,
+        "coords_mm": [
+          5200.0,
+          2000.0,
+          2150.0
+        ],
+        "source_url": "https://www.dvgw.de/themen/regelwerk"
+      },
+      {
+        "tag": "IJ-101",
+        "name": "KKS-Monoblock-Isolierstueck Gaseingang (Erdeinbau)",
+        "category": "Geraet",
+        "system": "Gas-HD",
+        "train": "Common",
+        "manufacturer": "RMA Kehl GmbH & Co. KG",
+        "model": "Monoblock-Isolierstueck Typ IK DN 200 PN 100 / Class 600 (inkl. Ex-Trennfunkenstrecke)",
+        "dn": "DN 200",
+        "pn": "PN 100 / Class 600",
+        "design_pressure_bar": 70.0,
+        "design_temp_C": "-20 / +60",
+        "material": "L360NB / Stahlguss",
+        "length_mm": 700.0,
+        "diameter_mm": 325.0,
+        "mass_kg": 145.0,
+        "coords_mm": [
+          -1200.0,
+          0.0,
+          -1000.0
+        ],
+        "source_url": "https://www.rma-armaturen.de/produkte/isolierstuecke/"
+      },
+      {
+        "tag": "IJ-102",
+        "name": "KKS-Monoblock-Isolierstueck Gasausgang (Erdeinbau)",
+        "category": "Geraet",
+        "system": "Gas-MD",
+        "train": "Common",
+        "manufacturer": "RMA Kehl GmbH & Co. KG",
+        "model": "Monoblock-Isolierstueck Typ IK DN 250 PN 40 (inkl. Ex-Trennfunkenstrecke)",
+        "dn": "DN 250",
+        "pn": "PN 40",
+        "design_pressure_bar": 40.0,
+        "design_temp_C": "-20 / +50",
+        "material": "L360NB / Stahlguss",
+        "length_mm": 750.0,
+        "diameter_mm": 380.0,
+        "mass_kg": 165.0,
+        "coords_mm": [
+          12825.0,
+          0.0,
+          -1000.0
+        ],
+        "source_url": "https://www.rma-armaturen.de/produkte/isolierstuecke/"
+      }
+    ],
+    "valves": [
+      {
+        "tag": "HV-100",
+        "name": "Hauptabsperrkugelhahn Gaseingang",
+        "category": "Armatur",
+        "system": "Gas-HD",
+        "train": "Common",
+        "manufacturer": "RMA Kehl GmbH & Co. KG",
+        "model": "HKSF-SB DN 200 Class 600 / PN 100 (Volldurchgang, Schneckengetriebe, Fire-Safe)",
+        "dn": "DN 200",
+        "pn": "PN 100 / Class 600",
+        "length_mm": 650.0,
+        "mass_kg": 420.0,
+        "coords_mm": [
+          125.0,
+          0.0,
+          800.0
+        ],
+        "source_url": "https://www.rma-armaturen.de/produkte/kugelhaehne/"
+      },
+      {
+        "tag": "HV-199",
+        "name": "Hauptabsperrkugelhahn Gasausgang",
+        "category": "Armatur",
+        "system": "Gas-MD",
+        "train": "Common",
+        "manufacturer": "RMA Kehl GmbH & Co. KG",
+        "model": "HKSF-SB DN 250 PN 40 (Volldurchgang, Schneckengetriebe, Fire-Safe)",
+        "dn": "DN 250",
+        "pn": "PN 40",
+        "length_mm": 600.0,
+        "mass_kg": 380.0,
+        "coords_mm": [
+          11400.0,
+          0.0,
+          800.0
+        ],
+        "source_url": "https://www.rma-armaturen.de/produkte/kugelhaehne/"
+      },
+      {
+        "tag": "HV-101A",
+        "name": "Eingangskugelhahn Schiene A",
+        "category": "Armatur",
+        "system": "Gas-HD",
+        "train": "A",
+        "manufacturer": "RMA Kehl GmbH & Co. KG",
+        "model": "HKSF-SB DN 200 Class 600 / PN 100 (Schneckengetriebe, Fire-Safe)",
+        "dn": "DN 200",
+        "pn": "PN 100 / Class 600",
+        "length_mm": 650.0,
+        "mass_kg": 420.0,
+        "coords_mm": [
+          1375.0,
+          -1200.0,
+          800.0
+        ],
+        "source_url": "https://www.rma-armaturen.de/produkte/kugelhaehne/"
+      },
+      {
+        "tag": "HV-101B",
+        "name": "Eingangskugelhahn Schiene B",
+        "category": "Armatur",
+        "system": "Gas-HD",
+        "train": "B",
+        "manufacturer": "RMA Kehl GmbH & Co. KG",
+        "model": "HKSF-SB DN 200 Class 600 / PN 100 (Schneckengetriebe, Fire-Safe)",
+        "dn": "DN 200",
+        "pn": "PN 100 / Class 600",
+        "length_mm": 650.0,
+        "mass_kg": 420.0,
+        "coords_mm": [
+          1375.0,
+          1200.0,
+          800.0
+        ],
+        "source_url": "https://www.rma-armaturen.de/produkte/kugelhaehne/"
+      },
+      {
+        "tag": "XV-101A",
+        "name": "Sicherheitsabsperrventil (SAV) Schiene A",
+        "category": "Armatur",
+        "system": "Gas-HD",
+        "train": "A",
+        "manufacturer": "Honeywell Gas Technologies (RMG)",
+        "model": "HON 711 S2 DN 200 Class 600 / PN 100 mit Kontrollgeraet HON 672 (pso = 36,5 bar(ue))",
+        "dn": "DN 200",
+        "pn": "PN 100 / Class 600",
+        "length_mm": 725.0,
+        "mass_kg": 430.0,
+        "coords_mm": [
+          6612.5,
+          -1200.0,
+          800.0
+        ],
+        "source_url": "https://www.hongastec.de/produkte/sicherheitsabsperrventile/hon-711/"
+      },
+      {
+        "tag": "XV-101B",
+        "name": "Sicherheitsabsperrventil (SAV) Schiene B",
+        "category": "Armatur",
+        "system": "Gas-HD",
+        "train": "B",
+        "manufacturer": "Honeywell Gas Technologies (RMG)",
+        "model": "HON 711 S2 DN 200 Class 600 / PN 100 mit Kontrollgeraet HON 672 (pso = 36,5 bar(ue))",
+        "dn": "DN 200",
+        "pn": "PN 100 / Class 600",
+        "length_mm": 725.0,
+        "mass_kg": 430.0,
+        "coords_mm": [
+          6612.5,
+          1200.0,
+          800.0
+        ],
+        "source_url": "https://www.hongastec.de/produkte/sicherheitsabsperrventile/hon-711/"
+      },
+      {
+        "tag": "PCV-102A",
+        "name": "Monitor-Gasdruckregelgeraet Schiene A",
+        "category": "Armatur",
+        "system": "Gas-HD/MD",
+        "train": "A",
+        "manufacturer": "Honeywell Gas Technologies (RMG)",
+        "model": "HON 512 DN 100 Class 600 / PN 100 Low-Noise (KG = 6.600, p_Mon = 32,5 bar(ue))",
+        "dn": "DN 100",
+        "pn": "PN 100 / Class 600",
+        "length_mm": 380.0,
+        "mass_kg": 145.0,
+        "coords_mm": [
+          7415.0,
+          -1200.0,
+          800.0
+        ],
+        "source_url": "https://www.hongastec.de/produkte/gas-druckregelgeraete/hon-512/"
+      },
+      {
+        "tag": "PCV-102B",
+        "name": "Monitor-Gasdruckregelgeraet Schiene B",
+        "category": "Armatur",
+        "system": "Gas-HD/MD",
+        "train": "B",
+        "manufacturer": "Honeywell Gas Technologies (RMG)",
+        "model": "HON 512 DN 100 Class 600 / PN 100 Low-Noise (KG = 6.600, p_Mon = 32,5 bar(ue))",
+        "dn": "DN 100",
+        "pn": "PN 100 / Class 600",
+        "length_mm": 380.0,
+        "mass_kg": 145.0,
+        "coords_mm": [
+          7415.0,
+          1200.0,
+          800.0
+        ],
+        "source_url": "https://www.hongastec.de/produkte/gas-druckregelgeraete/hon-512/"
+      },
+      {
+        "tag": "PCV-101A",
+        "name": "Arbeits-Gasdruckregelgeraet Schiene A",
+        "category": "Armatur",
+        "system": "Gas-HD/MD",
+        "train": "A",
+        "manufacturer": "Honeywell Gas Technologies (RMG)",
+        "model": "HON 512 DN 100 Class 600 / PN 100 Low-Noise (KG = 6.600, p2 = 30,0 bar(ue))",
+        "dn": "DN 100",
+        "pn": "PN 100 / Class 600",
+        "length_mm": 380.0,
+        "mass_kg": 145.0,
+        "coords_mm": [
+          8215.0,
+          -1200.0,
+          800.0
+        ],
+        "source_url": "https://www.hongastec.de/produkte/gas-druckregelgeraete/hon-512/"
+      },
+      {
+        "tag": "PCV-101B",
+        "name": "Arbeits-Gasdruckregelgeraet Schiene B",
+        "category": "Armatur",
+        "system": "Gas-HD/MD",
+        "train": "B",
+        "manufacturer": "Honeywell Gas Technologies (RMG)",
+        "model": "HON 512 DN 100 Class 600 / PN 100 Low-Noise (KG = 6.600, p2 = 30,0 bar(ue))",
+        "dn": "DN 100",
+        "pn": "PN 100 / Class 600",
+        "length_mm": 380.0,
+        "mass_kg": 145.0,
+        "coords_mm": [
+          8215.0,
+          1200.0,
+          800.0
+        ],
+        "source_url": "https://www.hongastec.de/produkte/gas-druckregelgeraete/hon-512/"
+      },
+      {
+        "tag": "PSV-101A",
+        "name": "Sicherheitsabblaseventil (Leckgas-SBV) Schiene A",
+        "category": "Armatur",
+        "system": "Gas-MD",
+        "train": "A",
+        "manufacturer": "LESER GmbH & Co. KG",
+        "model": "Typ 441 High Performance DN 25/40 PN 40 (p_set = 34,0 bar(ue), d0 = 23 mm, Weichdichtung)",
+        "dn": "DN 25/40",
+        "pn": "PN 40",
+        "length_mm": 220.0,
+        "mass_kg": 18.0,
+        "coords_mm": [
+          9250.0,
+          -1200.0,
+          1120.0
+        ],
+        "source_url": "https://www.leser.com/de/produkte/high-performance/type-441/"
+      },
+      {
+        "tag": "PSV-101B",
+        "name": "Sicherheitsabblaseventil (Leckgas-SBV) Schiene B",
+        "category": "Armatur",
+        "system": "Gas-MD",
+        "train": "B",
+        "manufacturer": "LESER GmbH & Co. KG",
+        "model": "Typ 441 High Performance DN 25/40 PN 40 (p_set = 34,0 bar(ue), d0 = 23 mm, Weichdichtung)",
+        "dn": "DN 25/40",
+        "pn": "PN 40",
+        "length_mm": 220.0,
+        "mass_kg": 18.0,
+        "coords_mm": [
+          9250.0,
+          1200.0,
+          1120.0
+        ],
+        "source_url": "https://www.leser.com/de/produkte/high-performance/type-441/"
+      },
+      {
+        "tag": "HV-102A",
+        "name": "Ausgangskugelhahn Schiene A",
+        "category": "Armatur",
+        "system": "Gas-MD",
+        "train": "A",
+        "manufacturer": "RMA Kehl GmbH & Co. KG",
+        "model": "HKSF-SB DN 250 PN 40 (Schneckengetriebe, Fire-Safe)",
+        "dn": "DN 250",
+        "pn": "PN 40",
+        "length_mm": 600.0,
+        "mass_kg": 380.0,
+        "coords_mm": [
+          10050.0,
+          -1200.0,
+          800.0
+        ],
+        "source_url": "https://www.rma-armaturen.de/produkte/kugelhaehne/"
+      },
+      {
+        "tag": "HV-102B",
+        "name": "Ausgangskugelhahn Schiene B",
+        "category": "Armatur",
+        "system": "Gas-MD",
+        "train": "B",
+        "manufacturer": "RMA Kehl GmbH & Co. KG",
+        "model": "HKSF-SB DN 250 PN 40 (Schneckengetriebe, Fire-Safe)",
+        "dn": "DN 250",
+        "pn": "PN 40",
+        "length_mm": 600.0,
+        "mass_kg": 380.0,
+        "coords_mm": [
+          10050.0,
+          1200.0,
+          800.0
+        ],
+        "source_url": "https://www.rma-armaturen.de/produkte/kugelhaehne/"
+      },
+      {
+        "tag": "HV-103A",
+        "name": "Entspannungs-/Inertisierungskugelhahn HD Schiene A",
+        "category": "Armatur",
+        "system": "Gas-HD",
+        "train": "A",
+        "manufacturer": "KLINGER Schoeneberg GmbH",
+        "model": "Ballostar KHA DN 25 PN 100 (TA-Luft, abschliessbar)",
+        "dn": "DN 25",
+        "pn": "PN 100",
+        "length_mm": 160.0,
+        "mass_kg": 6.5,
+        "coords_mm": [
+          1750.0,
+          -1200.0,
+          1040.0
+        ],
+        "source_url": "https://www.klinger-schoeneberg.de/produkte/kugelhaehne/ballostar-kha/"
+      },
+      {
+        "tag": "HV-103B",
+        "name": "Entspannungs-/Inertisierungskugelhahn HD Schiene B",
+        "category": "Armatur",
+        "system": "Gas-HD",
+        "train": "B",
+        "manufacturer": "KLINGER Schoeneberg GmbH",
+        "model": "Ballostar KHA DN 25 PN 100 (TA-Luft, abschliessbar)",
+        "dn": "DN 25",
+        "pn": "PN 100",
+        "length_mm": 160.0,
+        "mass_kg": 6.5,
+        "coords_mm": [
+          1750.0,
+          1200.0,
+          1040.0
+        ],
+        "source_url": "https://www.klinger-schoeneberg.de/produkte/kugelhaehne/ballostar-kha/"
+      },
+      {
+        "tag": "HV-104A",
+        "name": "Kondensatablass-Doppelkugelhahn Filter Schiene A",
+        "category": "Armatur",
+        "system": "Gas-HD",
+        "train": "A",
+        "manufacturer": "KLINGER Schoeneberg GmbH",
+        "model": "Ballostar KHA DN 25 PN 100 (Doppelabsperrung + Blindflansch)",
+        "dn": "DN 25",
+        "pn": "PN 100",
+        "length_mm": 160.0,
+        "mass_kg": 7.0,
+        "coords_mm": [
+          2500.0,
+          -1200.0,
+          380.0
+        ],
+        "source_url": "https://www.klinger-schoeneberg.de/produkte/kugelhaehne/ballostar-kha/"
+      },
+      {
+        "tag": "HV-104B",
+        "name": "Kondensatablass-Doppelkugelhahn Filter Schiene B",
+        "category": "Armatur",
+        "system": "Gas-HD",
+        "train": "B",
+        "manufacturer": "KLINGER Schoeneberg GmbH",
+        "model": "Ballostar KHA DN 25 PN 100 (Doppelabsperrung + Blindflansch)",
+        "dn": "DN 25",
+        "pn": "PN 100",
+        "length_mm": 160.0,
+        "mass_kg": 7.0,
+        "coords_mm": [
+          2500.0,
+          1200.0,
+          380.0
+        ],
+        "source_url": "https://www.klinger-schoeneberg.de/produkte/kugelhaehne/ballostar-kha/"
+      },
+      {
+        "tag": "HV-105A",
+        "name": "Entspannungs-/Inertisierungskugelhahn MD Schiene A",
+        "category": "Armatur",
+        "system": "Gas-MD",
+        "train": "A",
+        "manufacturer": "KLINGER Schoeneberg GmbH",
+        "model": "Ballostar KHA DN 25 PN 40 (TA-Luft, abschliessbar)",
+        "dn": "DN 25",
+        "pn": "PN 40",
+        "length_mm": 140.0,
+        "mass_kg": 5.0,
+        "coords_mm": [
+          9600.0,
+          -1200.0,
+          1040.0
+        ],
+        "source_url": "https://www.klinger-schoeneberg.de/produkte/kugelhaehne/ballostar-kha/"
+      },
+      {
+        "tag": "HV-105B",
+        "name": "Entspannungs-/Inertisierungskugelhahn MD Schiene B",
+        "category": "Armatur",
+        "system": "Gas-MD",
+        "train": "B",
+        "manufacturer": "KLINGER Schoeneberg GmbH",
+        "model": "Ballostar KHA DN 25 PN 40 (TA-Luft, abschliessbar)",
+        "dn": "DN 25",
+        "pn": "PN 40",
+        "length_mm": 140.0,
+        "mass_kg": 5.0,
+        "coords_mm": [
+          9600.0,
+          1200.0,
+          1040.0
+        ],
+        "source_url": "https://www.klinger-schoeneberg.de/produkte/kugelhaehne/ballostar-kha/"
+      },
+      {
+        "tag": "W-SAV-201",
+        "name": "Wasser-Sicherheitsabsperrventil (W-SAV) Vorlauf (DVGW G 499)",
+        "category": "Armatur",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "Honeywell Gas Technologies (RMG)",
+        "model": "HON 790 DN 100 Wafer (PS 160 bar, Einbau PN 40, DIN EN 14382, SIL, p_ausl = 6,0 bar(ue))",
+        "dn": "DN 100",
+        "pn": "PN 40 (Gehaeuse PS 160)",
+        "length_mm": 160.0,
+        "mass_kg": 42.0,
+        "coords_mm": [
+          4100.0,
+          2120.0,
+          1250.0
+        ],
+        "source_url": "https://www.hongastec.de/produkte/sicherheitsabsperrventile/hon-790/"
+      },
+      {
+        "tag": "W-SAV-202",
+        "name": "Wasser-Sicherheitsabsperrventil (W-SAV) Ruecklauf (DVGW G 499)",
+        "category": "Armatur",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "Honeywell Gas Technologies (RMG)",
+        "model": "HON 790 DN 100 Wafer (PS 160 bar, Einbau PN 40, DIN EN 14382, SIL, p_ausl = 6,0 bar(ue))",
+        "dn": "DN 100",
+        "pn": "PN 40 (Gehaeuse PS 160)",
+        "length_mm": 160.0,
+        "mass_kg": 42.0,
+        "coords_mm": [
+          5200.0,
+          2120.0,
+          1250.0
+        ],
+        "source_url": "https://www.hongastec.de/produkte/sicherheitsabsperrventile/hon-790/"
+      },
+      {
+        "tag": "BL-WW-VL",
+        "name": "Gegenflansch Liefergrenze Warmwasser Vorlauf (90 C)",
+        "category": "Armatur",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "EN 1092-1 Typ 11 Vorschweissflansch",
+        "model": "Vorschweissflansch + Gegenflansch DN 100 PN 40 Form B1, P355NL1",
+        "dn": "DN 100",
+        "pn": "PN 40",
+        "length_mm": 65.0,
+        "mass_kg": 15.0,
+        "coords_mm": [
+          4100.0,
+          2400.0,
+          1250.0
+        ],
+        "source_url": "https://www.dinmedia.de/de/norm/din-en-1092-1"
+      },
+      {
+        "tag": "BL-WW-RL",
+        "name": "Gegenflansch Liefergrenze Warmwasser Ruecklauf (70 C)",
+        "category": "Armatur",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "EN 1092-1 Typ 11 Vorschweissflansch",
+        "model": "Vorschweissflansch + Gegenflansch DN 100 PN 40 Form B1, P355NL1",
+        "dn": "DN 100",
+        "pn": "PN 40",
+        "length_mm": 65.0,
+        "mass_kg": 15.0,
+        "coords_mm": [
+          5200.0,
+          2400.0,
+          1250.0
+        ],
+        "source_url": "https://www.dinmedia.de/de/norm/din-en-1092-1"
+      },
+      {
+        "tag": "HV-201",
+        "name": "Hauptabsperrkugelhahn Warmwasser Vorlauf",
+        "category": "Armatur",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "KLINGER Schoeneberg GmbH",
+        "model": "Ballostar KHA DN 100 PN 40 (Stahl 1.0619, TA-Luft, Handhebel)",
+        "dn": "DN 100",
+        "pn": "PN 40",
+        "length_mm": 305.0,
+        "mass_kg": 31.0,
+        "coords_mm": [
+          4100.0,
+          1780.0,
+          1250.0
+        ],
+        "source_url": "https://www.klinger-schoeneberg.de/produkte/kugelhaehne/ballostar-kha/"
+      },
+      {
+        "tag": "HV-202",
+        "name": "Hauptabsperrkugelhahn Warmwasser Ruecklauf",
+        "category": "Armatur",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "KLINGER Schoeneberg GmbH",
+        "model": "Ballostar KHA DN 100 PN 40 (Stahl 1.0619, TA-Luft, Handhebel)",
+        "dn": "DN 100",
+        "pn": "PN 40",
+        "length_mm": 305.0,
+        "mass_kg": 31.0,
+        "coords_mm": [
+          5200.0,
+          1780.0,
+          1250.0
+        ],
+        "source_url": "https://www.klinger-schoeneberg.de/produkte/kugelhaehne/ballostar-kha/"
+      },
+      {
+        "tag": "HV-203A",
+        "name": "Absperrkugelhahn WW-Vorlauf Vorwaermer E-101A",
+        "category": "Armatur",
+        "system": "Warmwasser",
+        "train": "A",
+        "manufacturer": "KLINGER Schoeneberg GmbH",
+        "model": "Ballostar KHA DN 100 PN 40",
+        "dn": "DN 100",
+        "pn": "PN 40",
+        "length_mm": 305.0,
+        "mass_kg": 31.0,
+        "coords_mm": [
+          3950.0,
+          -1200.0,
+          1550.0
+        ],
+        "source_url": "https://www.klinger-schoeneberg.de/produkte/kugelhaehne/ballostar-kha/"
+      },
+      {
+        "tag": "HV-203B",
+        "name": "Absperrkugelhahn WW-Vorlauf Vorwaermer E-101B",
+        "category": "Armatur",
+        "system": "Warmwasser",
+        "train": "B",
+        "manufacturer": "KLINGER Schoeneberg GmbH",
+        "model": "Ballostar KHA DN 100 PN 40",
+        "dn": "DN 100",
+        "pn": "PN 40",
+        "length_mm": 305.0,
+        "mass_kg": 31.0,
+        "coords_mm": [
+          3950.0,
+          1200.0,
+          1550.0
+        ],
+        "source_url": "https://www.klinger-schoeneberg.de/produkte/kugelhaehne/ballostar-kha/"
+      },
+      {
+        "tag": "HV-204A",
+        "name": "Absperrkugelhahn WW-Ruecklauf Vorwaermer E-101A",
+        "category": "Armatur",
+        "system": "Warmwasser",
+        "train": "A",
+        "manufacturer": "KLINGER Schoeneberg GmbH",
+        "model": "Ballostar KHA DN 100 PN 40",
+        "dn": "DN 100",
+        "pn": "PN 40",
+        "length_mm": 305.0,
+        "mass_kg": 31.0,
+        "coords_mm": [
+          5250.0,
+          -1200.0,
+          1550.0
+        ],
+        "source_url": "https://www.klinger-schoeneberg.de/produkte/kugelhaehne/ballostar-kha/"
+      },
+      {
+        "tag": "HV-204B",
+        "name": "Absperrkugelhahn WW-Ruecklauf Vorwaermer E-101B",
+        "category": "Armatur",
+        "system": "Warmwasser",
+        "train": "B",
+        "manufacturer": "KLINGER Schoeneberg GmbH",
+        "model": "Ballostar KHA DN 100 PN 40",
+        "dn": "DN 100",
+        "pn": "PN 40",
+        "length_mm": 305.0,
+        "mass_kg": 31.0,
+        "coords_mm": [
+          5250.0,
+          1200.0,
+          1550.0
+        ],
+        "source_url": "https://www.klinger-schoeneberg.de/produkte/kugelhaehne/ballostar-kha/"
+      },
+      {
+        "tag": "TCV-201A",
+        "name": "Warmwasser-Temperaturregelventil Schiene A (T2 >= 5 C)",
+        "category": "Armatur",
+        "system": "Warmwasser",
+        "train": "A",
+        "manufacturer": "SAMSON AG",
+        "model": "Typ 3241-7 DN 100 PN 40 (GP240GH, Kvs=125 m3/h, Antrieb 3277 Fail-Open, 3730-3 Ex ia)",
+        "dn": "DN 100",
+        "pn": "PN 40",
+        "length_mm": 350.0,
+        "mass_kg": 86.0,
+        "coords_mm": [
+          5250.0,
+          -1200.0,
+          1920.0
+        ],
+        "source_url": "https://www.samsongroup.com/de/produkte/ventile/typ-3241/"
+      },
+      {
+        "tag": "TCV-201B",
+        "name": "Warmwasser-Temperaturregelventil Schiene B (T2 >= 5 C)",
+        "category": "Armatur",
+        "system": "Warmwasser",
+        "train": "B",
+        "manufacturer": "SAMSON AG",
+        "model": "Typ 3241-7 DN 100 PN 40 (GP240GH, Kvs=125 m3/h, Antrieb 3277 Fail-Open, 3730-3 Ex ia)",
+        "dn": "DN 100",
+        "pn": "PN 40",
+        "length_mm": 350.0,
+        "mass_kg": 86.0,
+        "coords_mm": [
+          5250.0,
+          1200.0,
+          1920.0
+        ],
+        "source_url": "https://www.samsongroup.com/de/produkte/ventile/typ-3241/"
+      },
+      {
+        "tag": "PSV-201",
+        "name": "Sicherheitsventil Warmwasser-Mantelraum (Rohrbuendel-Notentlastung)",
+        "category": "Armatur",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "LESER GmbH & Co. KG",
+        "model": "Typ 441 High Performance DN 50/80 PN 40 (p_set = 10,0 bar(ue), Abblase ins Freie)",
+        "dn": "DN 50/80",
+        "pn": "PN 40",
+        "length_mm": 260.0,
+        "mass_kg": 28.0,
+        "coords_mm": [
+          5200.0,
+          2000.0,
+          2480.0
+        ],
+        "source_url": "https://www.leser.com/de/produkte/high-performance/type-441/"
+      },
+      {
+        "tag": "AV-201",
+        "name": "Automatischer Dauerentluefter / Gasabscheider (DVGW G 499)",
+        "category": "Armatur",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "Mankenberg GmbH",
+        "model": "Typ EB 1.12 DN 25 PN 16/40 (1.4404, ATEX/DVGW, Abgang in Entgasungsleitung)",
+        "dn": "DN 25",
+        "pn": "PN 40",
+        "length_mm": 180.0,
+        "mass_kg": 5.5,
+        "coords_mm": [
+          5200.0,
+          1820.0,
+          2480.0
+        ],
+        "source_url": "https://www.mankenberg.com/de/produkte/be-und-entlueftungsventile/eb-1-12"
+      }
+    ],
+    "instruments": [
+      {
+        "tag": "PI-100",
+        "name": "Manometer Gaseingang",
+        "type": "PI",
+        "system": "Gas-HD",
+        "train": "Common",
+        "manufacturer": "WIKA Alexander Wiegand SE",
+        "model": "Typ 232.50 NG100 (0..100 bar, 1.4571, ATEX II 2GDc)",
+        "range": "0..100 bar(ue)",
+        "coords_mm": [
+          480.0,
+          0.0,
+          1080.0
+        ],
+        "source_url": "https://www.wika.com/de-de/232_50.WIKA"
+      },
+      {
+        "tag": "PT-100",
+        "name": "Drucktransmitter Gaseingang",
+        "type": "PT",
+        "system": "Gas-HD",
+        "train": "Common",
+        "manufacturer": "Endress+Hauser",
+        "model": "Cerabar PMP71B (Ex ia, SIL2, 4..20 mA HART)",
+        "range": "0..100 bar(ue)",
+        "coords_mm": [
+          650.0,
+          0.0,
+          1100.0
+        ],
+        "source_url": "https://www.de.endress.com/de/messgeraete-fuer-die-prozesstechnik/druckmesstechnik/cerabar-pmp71b"
+      },
+      {
+        "tag": "TT-100",
+        "name": "Temperaturtransmitter Gaseingang",
+        "type": "TT",
+        "system": "Gas-HD",
+        "train": "Common",
+        "manufacturer": "Endress+Hauser",
+        "model": "iTHERM TM131 + TMT162 (Pt100, Ex ia, Schutzrohr)",
+        "range": "-30..+80 C",
+        "coords_mm": [
+          650.0,
+          -350.0,
+          1060.0
+        ],
+        "source_url": "https://www.de.endress.com/de/messgeraete-fuer-die-prozesstechnik/temperaturmesstechnik/itherm-moduLine-tm131"
+      },
+      {
+        "tag": "PDT-101A",
+        "name": "Differenzdrucktransmitter Filter F-101A",
+        "type": "PDT",
+        "system": "Gas-HD",
+        "train": "A",
+        "manufacturer": "Endress+Hauser",
+        "model": "Deltabar PMD75B (Ex ia, SIL2, PN 100 Ventilblock)",
+        "range": "0..2,5 bar dp",
+        "coords_mm": [
+          2500.0,
+          -1200.0,
+          1380.0
+        ],
+        "source_url": "https://www.de.endress.com/de/messgeraete-fuer-die-prozesstechnik/druckmesstechnik/deltabar-pmd75b"
+      },
+      {
+        "tag": "PDT-101B",
+        "name": "Differenzdrucktransmitter Filter F-101B",
+        "type": "PDT",
+        "system": "Gas-HD",
+        "train": "B",
+        "manufacturer": "Endress+Hauser",
+        "model": "Deltabar PMD75B (Ex ia, SIL2, PN 100 Ventilblock)",
+        "range": "0..2,5 bar dp",
+        "coords_mm": [
+          2500.0,
+          1200.0,
+          1380.0
+        ],
+        "source_url": "https://www.de.endress.com/de/messgeraete-fuer-die-prozesstechnik/druckmesstechnik/deltabar-pmd75b"
+      },
+      {
+        "tag": "TT-101A",
+        "name": "Gastemperatur nach Vorwaermer E-101A",
+        "type": "TT",
+        "system": "Gas-HD",
+        "train": "A",
+        "manufacturer": "Endress+Hauser",
+        "model": "iTHERM TM131 + TMT162 (Pt100, Ex ia)",
+        "range": "-20..+100 C",
+        "coords_mm": [
+          6080.0,
+          -1200.0,
+          1060.0
+        ],
+        "source_url": "https://www.de.endress.com/de/messgeraete-fuer-die-prozesstechnik/temperaturmesstechnik/itherm-moduLine-tm131"
+      },
+      {
+        "tag": "TT-101B",
+        "name": "Gastemperatur nach Vorwaermer E-101B",
+        "type": "TT",
+        "system": "Gas-HD",
+        "train": "B",
+        "manufacturer": "Endress+Hauser",
+        "model": "iTHERM TM131 + TMT162 (Pt100, Ex ia)",
+        "range": "-20..+100 C",
+        "coords_mm": [
+          6080.0,
+          1200.0,
+          1060.0
+        ],
+        "source_url": "https://www.de.endress.com/de/messgeraete-fuer-die-prozesstechnik/temperaturmesstechnik/itherm-moduLine-tm131"
+      },
+      {
+        "tag": "TIC-101A",
+        "name": "Ausgangstemperatur-Regelung T2 Schiene A (auf TCV-201A)",
+        "type": "TIC",
+        "system": "Gas-MD",
+        "train": "A",
+        "manufacturer": "Endress+Hauser",
+        "model": "iTHERM TM131 + TMT162 (Pt100, Ex ia, Sollwert >= 5,0 C)",
+        "range": "-20..+60 C",
+        "coords_mm": [
+          9000.0,
+          -1200.0,
+          1100.0
+        ],
+        "source_url": "https://www.de.endress.com/de/messgeraete-fuer-die-prozesstechnik/temperaturmesstechnik/itherm-moduLine-tm131"
+      },
+      {
+        "tag": "TIC-101B",
+        "name": "Ausgangstemperatur-Regelung T2 Schiene B (auf TCV-201B)",
+        "type": "TIC",
+        "system": "Gas-MD",
+        "train": "B",
+        "manufacturer": "Endress+Hauser",
+        "model": "iTHERM TM131 + TMT162 (Pt100, Ex ia, Sollwert >= 5,0 C)",
+        "range": "-20..+60 C",
+        "coords_mm": [
+          9000.0,
+          1200.0,
+          1100.0
+        ],
+        "source_url": "https://www.de.endress.com/de/messgeraete-fuer-die-prozesstechnik/temperaturmesstechnik/itherm-moduLine-tm131"
+      },
+      {
+        "tag": "PI-101A",
+        "name": "Ausgangsmanometer Schiene A",
+        "type": "PI",
+        "system": "Gas-MD",
+        "train": "A",
+        "manufacturer": "WIKA Alexander Wiegand SE",
+        "model": "Typ 232.50 NG100 (0..60 bar, 1.4571, ATEX II 2GDc)",
+        "range": "0..60 bar(ue)",
+        "coords_mm": [
+          9550.0,
+          -1200.0,
+          1100.0
+        ],
+        "source_url": "https://www.wika.com/de-de/232_50.WIKA"
+      },
+      {
+        "tag": "PI-101B",
+        "name": "Ausgangsmanometer Schiene B",
+        "type": "PI",
+        "system": "Gas-MD",
+        "train": "B",
+        "manufacturer": "WIKA Alexander Wiegand SE",
+        "model": "Typ 232.50 NG100 (0..60 bar, 1.4571, ATEX II 2GDc)",
+        "range": "0..60 bar(ue)",
+        "coords_mm": [
+          9550.0,
+          1200.0,
+          1100.0
+        ],
+        "source_url": "https://www.wika.com/de-de/232_50.WIKA"
+      },
+      {
+        "tag": "PI-199",
+        "name": "Manometer Gasausgang",
+        "type": "PI",
+        "system": "Gas-MD",
+        "train": "Common",
+        "manufacturer": "WIKA Alexander Wiegand SE",
+        "model": "Typ 232.50 NG100 (0..60 bar, 1.4571, ATEX II 2GDc)",
+        "range": "0..60 bar(ue)",
+        "coords_mm": [
+          10850.0,
+          0.0,
+          1120.0
+        ],
+        "source_url": "https://www.wika.com/de-de/232_50.WIKA"
+      },
+      {
+        "tag": "PT-199",
+        "name": "Drucktransmitter Gasausgang",
+        "type": "PT",
+        "system": "Gas-MD",
+        "train": "Common",
+        "manufacturer": "Endress+Hauser",
+        "model": "Cerabar PMP71B (Ex ia, SIL2, 4..20 mA HART)",
+        "range": "0..60 bar(ue)",
+        "coords_mm": [
+          10850.0,
+          350.0,
+          1120.0
+        ],
+        "source_url": "https://www.de.endress.com/de/messgeraete-fuer-die-prozesstechnik/druckmesstechnik/cerabar-pmp71b"
+      },
+      {
+        "tag": "TT-199",
+        "name": "Temperaturtransmitter Gasausgang",
+        "type": "TT",
+        "system": "Gas-MD",
+        "train": "Common",
+        "manufacturer": "Endress+Hauser",
+        "model": "iTHERM TM131 + TMT162 (Pt100, Ex ia)",
+        "range": "-20..+60 C",
+        "coords_mm": [
+          10850.0,
+          -350.0,
+          1120.0
+        ],
+        "source_url": "https://www.de.endress.com/de/messgeraete-fuer-die-prozesstechnik/temperaturmesstechnik/itherm-moduLine-tm131"
+      },
+      {
+        "tag": "PT-201",
+        "name": "Druckueberwachung WW-Vorlauf (W-SAV Alarm / Gasuebertritt)",
+        "type": "PZA",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "Endress+Hauser",
+        "model": "Cerabar PMP71B (SIL2, Ex ia, Alarm >= 5,5 bar(ue))",
+        "range": "0..16 bar(ue)",
+        "coords_mm": [
+          4100.0,
+          1960.0,
+          1450.0
+        ],
+        "source_url": "https://www.de.endress.com/de/messgeraete-fuer-die-prozesstechnik/druckmesstechnik/cerabar-pmp71b"
+      },
+      {
+        "tag": "PT-202",
+        "name": "Druckueberwachung WW-Ruecklauf (W-SAV Alarm / Gasuebertritt)",
+        "type": "PZA",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "Endress+Hauser",
+        "model": "Cerabar PMP71B (SIL2, Ex ia, Alarm >= 5,5 bar(ue))",
+        "range": "0..16 bar(ue)",
+        "coords_mm": [
+          5200.0,
+          1960.0,
+          1450.0
+        ],
+        "source_url": "https://www.de.endress.com/de/messgeraete-fuer-die-prozesstechnik/druckmesstechnik/cerabar-pmp71b"
+      },
+      {
+        "tag": "TT-201",
+        "name": "Temperaturtransmitter WW-Vorlauf (90 C)",
+        "type": "TT",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "Endress+Hauser",
+        "model": "iTHERM TM131 + TMT162 (Pt100, Ex ia)",
+        "range": "-20..+120 C",
+        "coords_mm": [
+          4100.0,
+          1550.0,
+          1450.0
+        ],
+        "source_url": "https://www.de.endress.com/de/messgeraete-fuer-die-prozesstechnik/temperaturmesstechnik/itherm-moduLine-tm131"
+      },
+      {
+        "tag": "TT-202",
+        "name": "Temperaturtransmitter WW-Ruecklauf (70 C)",
+        "type": "TT",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "Endress+Hauser",
+        "model": "iTHERM TM131 + TMT162 (Pt100, Ex ia)",
+        "range": "-20..+120 C",
+        "coords_mm": [
+          5200.0,
+          1550.0,
+          1450.0
+        ],
+        "source_url": "https://www.de.endress.com/de/messgeraete-fuer-die-prozesstechnik/temperaturmesstechnik/itherm-moduLine-tm131"
+      },
+      {
+        "tag": "PI-201",
+        "name": "Manometer Warmwasser Vorlauf",
+        "type": "PI",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "WIKA Alexander Wiegand SE",
+        "model": "Typ 232.50 NG100 (0..16 bar, 1.4571)",
+        "range": "0..16 bar(ue)",
+        "coords_mm": [
+          4100.0,
+          2240.0,
+          1450.0
+        ],
+        "source_url": "https://www.wika.com/de-de/232_50.WIKA"
+      },
+      {
+        "tag": "PI-202",
+        "name": "Manometer Warmwasser Ruecklauf",
+        "type": "PI",
+        "system": "Warmwasser",
+        "train": "Common",
+        "manufacturer": "WIKA Alexander Wiegand SE",
+        "model": "Typ 232.50 NG100 (0..16 bar, 1.4571)",
+        "range": "0..16 bar(ue)",
+        "coords_mm": [
+          5200.0,
+          2240.0,
+          1450.0
+        ],
+        "source_url": "https://www.wika.com/de-de/232_50.WIKA"
+      }
+    ],
+    "piping_lines": [
+      {
+        "tag": "L-100-DN200-PN100",
+        "service": "Erdgas H Eingang (Erduebergang & Sammler)",
+        "dn": 200,
+        "od_mm": 219.1,
+        "wall_mm": 8.0,
+        "pn": "PN 100 / Class 600",
+        "material": "P355NL1 (EN 10216-3)",
+        "length_m": 6.8,
+        "insulation_mm": 0
+      },
+      {
+        "tag": "L-101A-DN200-PN100",
+        "service": "Erdgas H Hochdruck Schiene A (bis Regler)",
+        "dn": 200,
+        "od_mm": 219.1,
+        "wall_mm": 8.0,
+        "pn": "PN 100 / Class 600",
+        "material": "P355NL1 (EN 10216-3)",
+        "length_m": 3.4,
+        "insulation_mm": 40
+      },
+      {
+        "tag": "L-101B-DN200-PN100",
+        "service": "Erdgas H Hochdruck Schiene B (bis Regler)",
+        "dn": 200,
+        "od_mm": 219.1,
+        "wall_mm": 8.0,
+        "pn": "PN 100 / Class 600",
+        "material": "P355NL1 (EN 10216-3)",
+        "length_m": 3.4,
+        "insulation_mm": 40
+      },
+      {
+        "tag": "L-102A-DN250-PN40",
+        "service": "Erdgas H Mitteldruck Schiene A (ab Regler)",
+        "dn": 250,
+        "od_mm": 273.0,
+        "wall_mm": 6.3,
+        "pn": "PN 40",
+        "material": "P355NL1 (EN 10216-3)",
+        "length_m": 2.9,
+        "insulation_mm": 80
+      },
+      {
+        "tag": "L-102B-DN250-PN40",
+        "service": "Erdgas H Mitteldruck Schiene B (ab Regler)",
+        "dn": 250,
+        "od_mm": 273.0,
+        "wall_mm": 6.3,
+        "pn": "PN 40",
+        "material": "P355NL1 (EN 10216-3)",
+        "length_m": 2.9,
+        "insulation_mm": 80
+      },
+      {
+        "tag": "L-199-DN250-PN40",
+        "service": "Erdgas H Ausgang (Sammler & Erduebergang)",
+        "dn": 250,
+        "od_mm": 273.0,
+        "wall_mm": 6.3,
+        "pn": "PN 40",
+        "material": "P355NL1 (EN 10216-3)",
+        "length_m": 6.8,
+        "insulation_mm": 80
+      },
+      {
+        "tag": "L-103A-DN50-PN40",
+        "service": "Abblase-/Entspannungsleitung Schiene A (SBV & Entspannung)",
+        "dn": 50,
+        "od_mm": 60.3,
+        "wall_mm": 3.6,
+        "pn": "PN 40",
+        "material": "P355NL1 (EN 10216-3)",
+        "length_m": 4.2,
+        "insulation_mm": 0
+      },
+      {
+        "tag": "L-103B-DN50-PN40",
+        "service": "Abblase-/Entspannungsleitung Schiene B (SBV & Entspannung)",
+        "dn": 50,
+        "od_mm": 60.3,
+        "wall_mm": 3.6,
+        "pn": "PN 40",
+        "material": "P355NL1 (EN 10216-3)",
+        "length_m": 4.2,
+        "insulation_mm": 0
+      },
+      {
+        "tag": "L-201-DN100-PN40",
+        "service": "Warmwasser Vorlauf 90 C (BL-WW-VL -> W-SAV-201 -> E-101A/B)",
+        "dn": 100,
+        "od_mm": 114.3,
+        "wall_mm": 4.0,
+        "pn": "PN 40",
+        "material": "P355NL1 (EN 10216-3)",
+        "length_m": 8.6,
+        "insulation_mm": 60
+      },
+      {
+        "tag": "L-202-DN100-PN40",
+        "service": "Warmwasser Ruecklauf 70 C (E-101A/B -> TCV -> W-SAV-202 -> BL-WW-RL)",
+        "dn": 100,
+        "od_mm": 114.3,
+        "wall_mm": 4.0,
+        "pn": "PN 40",
+        "material": "P355NL1 (EN 10216-3)",
+        "length_m": 9.2,
+        "insulation_mm": 60
+      },
+      {
+        "tag": "L-203-DN50-PN40",
+        "service": "Entgasungs- & SV-Ausblaseleitung Warmwasser (D-201/AV-201/PSV-201)",
+        "dn": 50,
+        "od_mm": 60.3,
+        "wall_mm": 3.6,
+        "pn": "PN 40",
+        "material": "1.4571 (EN 10216-5)",
+        "length_m": 3.0,
+        "insulation_mm": 0
+      }
+    ],
+    "skid_steel": [
+      {
+        "tag": "SK-01A-HEB",
+        "name": "Laengs- & Randtraeger Skid-Modul A",
+        "profile": "HEB 180",
+        "material": "S355J2 (EN 10025-2)",
+        "qty": 2,
+        "unit_length_m": 11.5,
+        "unit_mass_kg_m": 51.2,
+        "coating": "Feuerverzinkt EN ISO 1461 + C4-Duplex"
+      },
+      {
+        "tag": "SK-01A-END",
+        "name": "Kopf- & Hauptquertraeger Skid-Modul A",
+        "profile": "HEB 180",
+        "material": "S355J2 (EN 10025-2)",
+        "qty": 6,
+        "unit_length_m": 2.4,
+        "unit_mass_kg_m": 51.2,
+        "coating": "Feuerverzinkt EN ISO 1461 + C4-Duplex"
+      },
+      {
+        "tag": "SK-01A-IPE",
+        "name": "Zwischenquertraeger Gitterrost Skid A",
+        "profile": "IPE 140",
+        "material": "S355J2 (EN 10025-2)",
+        "qty": 10,
+        "unit_length_m": 2.2,
+        "unit_mass_kg_m": 12.9,
+        "coating": "Feuerverzinkt EN ISO 1461"
+      },
+      {
+        "tag": "SK-01B-HEB",
+        "name": "Laengs- & Randtraeger Skid-Modul B",
+        "profile": "HEB 180",
+        "material": "S355J2 (EN 10025-2)",
+        "qty": 2,
+        "unit_length_m": 11.5,
+        "unit_mass_kg_m": 51.2,
+        "coating": "Feuerverzinkt EN ISO 1461 + C4-Duplex"
+      },
+      {
+        "tag": "SK-01B-END",
+        "name": "Kopf- & Hauptquertraeger Skid-Modul B",
+        "profile": "HEB 180",
+        "material": "S355J2 (EN 10025-2)",
+        "qty": 6,
+        "unit_length_m": 2.4,
+        "unit_mass_kg_m": 51.2,
+        "coating": "Feuerverzinkt EN ISO 1461 + C4-Duplex"
+      },
+      {
+        "tag": "SK-01B-IPE",
+        "name": "Zwischenquertraeger Gitterrost Skid B",
+        "profile": "IPE 140",
+        "material": "S355J2 (EN 10025-2)",
+        "qty": 10,
+        "unit_length_m": 2.2,
+        "unit_mass_kg_m": 12.9,
+        "coating": "Feuerverzinkt EN ISO 1461"
+      },
+      {
+        "tag": "SK-PORTAL",
+        "name": "Rohrbruecken-Portalrahmen Warmwasser (ueber E-101A/B)",
+        "profile": "HEB 120 / RHS 100x6",
+        "material": "S355J2 (EN 10025-2)",
+        "qty": 2,
+        "unit_length_m": 8.6,
+        "unit_mass_kg_m": 26.7,
+        "coating": "Feuerverzinkt EN ISO 1461"
+      },
+      {
+        "tag": "SK-LUG",
+        "name": "Anschlag- / Hebeoesen (4 Stk. je Modul, SWL 5 t)",
+        "profile": "Blech t=30 mm, Bohrung D=50 mm",
+        "material": "S355J2 (EN 10025-2)",
+        "qty": 8,
+        "unit_length_m": 0.35,
+        "unit_mass_kg_m": 45.0,
+        "coating": "RAL 1021 Rapsgelb"
+      },
+      {
+        "tag": "SK-GRAT",
+        "name": "Laufgitterroste (Masche 30x30, t=30 mm, rutschhemmend R11)",
+        "profile": "SP 30x3 / 30x30",
+        "material": "S235JR feuerverzinkt",
+        "qty": 1,
+        "unit_length_m": 48.0,
+        "unit_mass_kg_m": 24.5,
+        "coating": "Feuerverzinkt EN ISO 1461"
+      },
+      {
+        "tag": "SK-SUP",
+        "name": "Apparatesaettel (E-101, F-101) & Rohrhalterungen (CL 800 mm)",
+        "profile": "Stahlblech S355J2 / U-Buegel",
+        "material": "S355J2",
+        "qty": 16,
+        "unit_length_m": 1.0,
+        "unit_mass_kg_m": 32.0,
+        "coating": "Feuerverzinkt + PTFE-Gleitplatte"
+      }
+    ]
+  },
+  "canonical_tags": {
+    "equipment": [
+      "F-101A",
+      "F-101B",
+      "E-101A",
+      "E-101B",
+      "D-201",
+      "IJ-101",
+      "IJ-102"
+    ],
+    "valves": [
+      "HV-100",
+      "HV-199",
+      "HV-101A",
+      "HV-101B",
+      "XV-101A",
+      "XV-101B",
+      "PCV-102A",
+      "PCV-102B",
+      "PCV-101A",
+      "PCV-101B",
+      "PSV-101A",
+      "PSV-101B",
+      "HV-102A",
+      "HV-102B",
+      "HV-103A",
+      "HV-103B",
+      "HV-104A",
+      "HV-104B",
+      "HV-105A",
+      "HV-105B",
+      "W-SAV-201",
+      "W-SAV-202",
+      "BL-WW-VL",
+      "BL-WW-RL",
+      "HV-201",
+      "HV-202",
+      "HV-203A",
+      "HV-203B",
+      "HV-204A",
+      "HV-204B",
+      "TCV-201A",
+      "TCV-201B",
+      "PSV-201",
+      "AV-201"
+    ],
+    "instruments": [
+      "PI-100",
+      "PT-100",
+      "TT-100",
+      "PDT-101A",
+      "PDT-101B",
+      "TT-101A",
+      "TT-101B",
+      "TIC-101A",
+      "TIC-101B",
+      "PI-101A",
+      "PI-101B",
+      "PI-199",
+      "PT-199",
+      "TT-199",
+      "PT-201",
+      "PT-202",
+      "TT-201",
+      "TT-202",
+      "PI-201",
+      "PI-202"
+    ],
+    "piping_lines": [
+      "L-100-DN200-PN100",
+      "L-101A-DN200-PN100",
+      "L-101B-DN200-PN100",
+      "L-102A-DN250-PN40",
+      "L-102B-DN250-PN40",
+      "L-199-DN250-PN40",
+      "L-103A-DN50-PN40",
+      "L-103B-DN50-PN40",
+      "L-201-DN100-PN40",
+      "L-202-DN100-PN40",
+      "L-203-DN50-PN40"
+    ],
+    "skid_steel": [
+      "SK-01A-HEB",
+      "SK-01A-END",
+      "SK-01A-IPE",
+      "SK-01B-HEB",
+      "SK-01B-END",
+      "SK-01B-IPE",
+      "SK-PORTAL",
+      "SK-LUG",
+      "SK-GRAT",
+      "SK-SUP"
+    ]
+  },
+  "engineering_gates": {
+    "C02_T2_ge_5C_all_cases": true,
+    "C03_WW_90_70_and_WSAV_BL": true,
+    "C04_EN13480_and_vGas_le_20": true,
+    "C05_DVGW_G491_staggering": true,
+    "C06_Skid_transport_CL800": true
+  }
+}

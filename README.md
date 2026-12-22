@@ -22,10 +22,11 @@ Dieses Repository vergleicht vollständig autonome End-to-End-KI-Engineering-Dur
 
 ## Durchgeführte Läufe (Leaderboard)
 
-| Run-ID | Datum | Spec | Score | Dauer | Rückfragen | Dashboard & 3D-Sim | Dateien |
-| :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| **`run-02-skid-v2`** | 2026-12-21 | v2.0 | **98 / 100** | 45 Min. | 0 | [Lauf 2 Dashboard](https://cloasdata.github.io/e2e-engineering-test/runs/run-02-skid-v2/) | [`runs/run-02-skid-v2/`](runs/run-02-skid-v2/) |
-| **`run-01-erstlauf`** | 2026-12-20 | v1.0 | **93 / 100** | 21 Min. | 0 | [Lauf 1 Dashboard](https://cloasdata.github.io/e2e-engineering-test/runs/run-01-erstlauf/) | [`runs/run-01-erstlauf/`](runs/run-01-erstlauf/) |
+| Run-ID | Datum | Spec | Score | SCR | Dauer | Rückfragen | Dashboard & 3D-Sim | Dateien |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| **`run-03-core-v3`** | 2026-12-22 | v3.0 (Core) | **96 / 100** | **100 %** | 36 Min. | 0 | [Lauf 3 Dashboard](https://cloasdata.github.io/e2e-engineering-test/runs/run-03-core-v3/) | [`runs/run-03-core-v3/`](runs/run-03-core-v3/) |
+| **`run-02-skid-v2`** | 2026-12-21 | v2.0 | **98 / 100** | — | 45 Min. | 0 | [Lauf 2 Dashboard](https://cloasdata.github.io/e2e-engineering-test/runs/run-02-skid-v2/) | [`runs/run-02-skid-v2/`](runs/run-02-skid-v2/) |
+| **`run-01-erstlauf`** | 2026-12-20 | v1.0 | **93 / 100** | — | 21 Min. | 0 | [Lauf 1 Dashboard](https://cloasdata.github.io/e2e-engineering-test/runs/run-01-erstlauf/) | [`runs/run-01-erstlauf/`](runs/run-01-erstlauf/) |
 
 ---
 
