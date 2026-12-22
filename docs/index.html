@@ -85,7 +85,8 @@
     <div class="nav-in">
       <div class="brand"><span class="dot"></span> E2E AI-Engineering Benchmark</div>
       <div style="display:flex;gap:0.7rem;flex-wrap:wrap">
-        <a class="btn" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/spec.md" target="_blank">Aktuelle spec.md (v2.0)</a>
+        <a class="btn" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/spec.md" target="_blank">Core-Spec (v3.0)</a>
+        <a class="btn" href="https://github.com/cloasdata/e2e-engineering-test/tree/main/prompts" target="_blank">Add-on-Prompts</a>
         <a class="btn btn-primary" href="https://github.com/cloasdata/e2e-engineering-test" target="_blank">GitHub Repo ↗</a>
       </div>
     </div>
@@ -124,6 +125,8 @@
               <th>Konsist. (/20)</th>
               <th>Qualität (/15)</th>
               <th>Auton. (/15)</th>
+              <th>SCR %</th>
+              <th>FPY / Calls</th>
               <th>Gesamt</th>
               <th>Dauer</th>
               <th>Details</th>
@@ -211,6 +214,8 @@
           <td class="num">${r.scores.consistency}</td>
           <td class="num">${r.scores.quality}</td>
           <td class="num">${r.scores.autonomy}</td>
+          <td class="num">${r.spec_compliance_pct != null ? r.spec_compliance_pct + '%' : '—'}</td>
+          <td class="mono" style="font-size:0.78rem">${r.first_pass_yield_pct != null ? r.first_pass_yield_pct + '%' : '—'}${r.tool_calls_total != null ? ' / ' + r.tool_calls_total : ''}</td>
           <td class="num" style="color:var(--green)">${r.total_score} / 100</td>
           <td class="mono">${r.duration_minutes} m</td>
           <td><a href="${r.page_url}">Öffnen →</a></td>

@@ -67,8 +67,9 @@ if (Test-Path "$destDocs/assets/gdra_marketing_iso.png") {
     $thumb = "runs/$RunId/assets/gdra_marketing_iso.png"
 }
 
-# metrics.json auslesen (unterstuetzt v1.0 und v2.0 Schemas)
-$metricsPath = Join-Path $destRun "11_report\metrics.json"
+# metrics.json auslesen (unterstuetzt v3.0 08_report, v2.0 11_report und v1.0 10_report)
+$metricsPath = Join-Path $destRun "08_report\metrics.json"
+if (-not (Test-Path $metricsPath)) { $metricsPath = Join-Path $destRun "11_report\metrics.json" }
 if (-not (Test-Path $metricsPath)) { $metricsPath = Join-Path $destRun "10_report\metrics.json" }
 
 if (Test-Path $metricsPath) {
@@ -83,7 +84,8 @@ if (Test-Path $metricsPath) {
     }
 
     $clarif = 0
-    if ($null -ne $m.autonomy) {
+    if ($null -ne $m.efficiency -and $null -ne $m.efficiency.user_questions_asked) { $clarif = [int]$m.efficiency.user_questions_asked }
+    elseif ($null -ne $m.autonomy) {
         if ($null -ne $m.autonomy.user_questions_asked) { $clarif = [int]$m.autonomy.user_questions_asked }
         elseif ($null -ne $m.autonomy.user_clarifications_needed) { $clarif = [int]$m.autonomy.user_clarifications_needed }
     }
@@ -94,30 +96,38 @@ if (Test-Path $metricsPath) {
     $toolingShort = ($apps | ForEach-Object { ($_ -split '\(')[0].Trim() }) -join ", "
     if (-not $toolingShort) { $toolingShort = "ArtCraft MCP" }
 
-    $specVer = if ($m.spec_version) { "$($m.spec_version)" } else { "2.0" }
+    $specVer = if ($m.spec_version) { "$($m.spec_version)" } else { "3.0" }
     $dateStr = if ($m.timestamp_start) { "$($m.timestamp_start)".Substring(0, 10) } else { (Get-Date -Format "yyyy-MM-dd") }
+    $scrPct  = if ($null -ne $m.compliance -and $null -ne $m.compliance.spec_compliance_pct) { [double]$m.compliance.spec_compliance_pct } else { $null }
+    $fpyPct  = if ($null -ne $m.efficiency -and $null -ne $m.efficiency.first_pass_yield_pct) { [double]$m.efficiency.first_pass_yield_pct } else { $null }
+    $tCalls  = if ($null -ne $m.efficiency -and $null -ne $m.efficiency.tool_calls_total) { [int]$m.efficiency.tool_calls_total } else { $null }
+    $hasWeb  = Test-Path "$destDocs/index.html"
 
     $entry = [ordered]@{
-        run_id           = $RunId
-        title            = "$RunId (v$specVer) – GDRA Rinchnach"
-        date             = $dateStr
-        spec_version     = $specVer
-        model            = if ($m.model_name) { "$($m.model_name)" } else { "AI-Agent" }
-        duration_minutes = if ($m.duration_minutes) { [int][math]::Round([double]$m.duration_minutes) } else { 0 }
-        clarifications   = $clarif
-        total_score      = [int]$m.scores.total_score
-        scores           = [ordered]@{
+        run_id              = $RunId
+        title               = "$RunId (v$specVer) – GDRA Rinchnach"
+        date                = $dateStr
+        spec_version        = $specVer
+        scope               = if ($m.scope) { "$($m.scope)" } else { "full" }
+        model               = if ($m.model_name) { "$($m.model_name)" } else { "AI-Agent" }
+        duration_minutes    = if ($m.duration_minutes) { [int][math]::Round([double]$m.duration_minutes) } else { 0 }
+        clarifications      = $clarif
+        spec_compliance_pct = $scrPct
+        first_pass_yield_pct = $fpyPct
+        tool_calls_total    = $tCalls
+        total_score         = [int]$m.scores.total_score
+        scores              = [ordered]@{
             completeness = Get-ScoreVal $m.scores @("completeness")
             engineering  = Get-ScoreVal $m.scores @("engineering_normative_correctness", "engineering")
             consistency  = Get-ScoreVal $m.scores @("cross_artifact_consistency", "consistency")
-            quality      = Get-ScoreVal $m.scores @("cad_graphics_manufacturing_sim_quality", "graphical_cad_manufacturing_quality", "quality")
-            autonomy     = Get-ScoreVal $m.scores @("autonomy_robustness_efficiency", "autonomy")
+            quality      = Get-ScoreVal $m.scores @("cad_graphics_quality", "cad_graphics_manufacturing_sim_quality", "graphical_cad_manufacturing_quality", "quality")
+            autonomy     = Get-ScoreVal $m.scores @("autonomy_efficiency", "autonomy_robustness_efficiency", "autonomy")
         }
-        highlights       = "Spec v$specVer Clean-Room-Lauf: DVGW-Recherche, Warmwasser 90/70 C + W-SAV, Skidbauweise (0 Kollisionen), OrcaSlicer Headless-Slicing (Anycubic Chiron) & 3D-PCV-Strömungssimulation."
-        tooling          = $toolingShort
-        page_url         = "runs/$RunId/index.html"
-        repo_path        = "runs/$RunId"
-        thumb            = $thumb
+        highlights          = "Spec v$specVer Clean-Room-Lauf ($RunId)."
+        tooling             = $toolingShort
+        page_url            = if ($hasWeb) { "runs/$RunId/index.html" } else { "https://github.com/cloasdata/e2e-engineering-test/tree/main/runs/$RunId" }
+        repo_path           = "runs/$RunId"
+        thumb               = $thumb
     }
     $list += $entry
     $list | ConvertTo-Json -Depth 6 | Set-Content -Path $runsFile -Encoding UTF8

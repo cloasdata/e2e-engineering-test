@@ -34,11 +34,11 @@ if (-not $tplExists) {
     git checkout template
 }
 
-git checkout main -- spec.md .gitignore requirements.txt
+git checkout main -- spec.md .gitignore requirements.txt prompts
 $tplDirty = git status --porcelain
 if ($tplDirty) {
-    git add spec.md .gitignore requirements.txt
-    git commit -m "Sync Clean-Room template with current spec.md"
+    git add spec.md .gitignore requirements.txt prompts
+    git commit -m "Sync Clean-Room template with current spec.md and addon prompts"
 }
 
 $runBranch = "run/$RunId"
@@ -47,9 +47,12 @@ git checkout -b $runBranch template
 
 Write-Host ""
 Write-Host "=== BEREIT FUER CLEAN-ROOM-LAUF: $RunId ===" -ForegroundColor Green
-Write-Host "Branch: $runBranch (enthaelt ausschliesslich spec.md, .gitignore, requirements.txt)"
+Write-Host "Branch: $runBranch (enthaelt spec.md, .gitignore, requirements.txt, prompts/)"
 Write-Host "Naechster Schritt:"
 Write-Host "  1. Neue KI-Konversation oeffnen (kein alter Chat-Kontext!)"
-Write-Host "  2. Prompt: 'Lies spec.md und fuehre den Lauf durch.'"
-Write-Host "  3. Nach Abschluss auf '$runBranch' committen und auf main archivieren:"
+Write-Host "  2. Core-Benchmark starten: 'Lies spec.md und fuehre den Core-Benchmark durch.'"
+Write-Host "  3. (Optional nach Report-Stopp) Add-ons starten:"
+Write-Host "     - Visualisierung/Web: 'Fuehre prompts/addon_visualization_web.md aus.'"
+Write-Host "     - 3D-Druck (OrcaSlicer): 'Fuehre prompts/addon_3d_print.md aus.'"
+Write-Host "  4. Abschliessen & auf main archivieren:"
 Write-Host "     git add -A; git commit -m 'Complete $RunId'; git checkout main; .\scripts\archive_run.ps1 -RunId '$RunId'"

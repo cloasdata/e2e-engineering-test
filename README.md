@@ -1,7 +1,7 @@
 # E2E AI-Engineering Benchmark – Gasdruckregelanlage (GDRA) Rinchnach
 
 [![Latest Score](https://img.shields.io/badge/Lauf%202%20Score-98%20%2F%20100-22c55e?style=for-the-badge)](runs/run-02-skid-v2/11_report/report.md)
-[![Spec Version](https://img.shields.io/badge/Spec-v2.0%20(Skid%20%2B%20W--SAV%20%2B%203D--Sim)-f59e0b?style=for-the-badge)](spec.md)
+[![Spec Version](https://img.shields.io/badge/Core--Spec-v3.0%20(Domäne%20only%20%2B%20SCR%2FFPY)-f59e0b?style=for-the-badge)](spec.md)
 [![Standards](https://img.shields.io/badge/Normen-DVGW%20G%20491%20%7C%20EN%2013480%20%7C%20ISO%2010628--2-38bdf8?style=for-the-badge)](spec.md)
 [![GitHub Pages](https://img.shields.io/badge/Live%20Leaderboard-GitHub%20Pages-0d3b66?style=for-the-badge)](https://cloasdata.github.io/e2e-engineering-test/)
 
@@ -13,13 +13,10 @@
 
 Dieses Repository vergleicht vollständig autonome End-to-End-KI-Engineering-Durchläufe für eine **Gasdruckregelanlage (GDRA) Rinchnach (2 × 100 % Redundanz)** anhand einer verbindlichen 100-Punkte-Metrik.
 
-### Aktuelle Spezifikation ([spec.md](spec.md) – v2.0)
-- **Prozessdaten:** Erdgas H (DVGW G 260), Eingang $40\text{–}60\text{ bar(ü)}$, $0\text{–}15\,^\circ\text{C}$, $5\text{–}15\text{ kg/s}$ → Ausgang $30\text{ bar(ü)}$, $T_2 \ge 5\,^\circ\text{C}$
-- **Neu in v2.0:**
-  1. Verpflichtende **Internetrecherche zum DVGW-Regelwerk** (G 491, G 495, G 260, EN 12186, EN 13480)
-  2. **Warmwasserversorgung 90 / 70 °C** mit definierter **Liefergrenze am Gegenflansch nach dem Wasser-Sicherheitsabsperrventil (W-SAV)**
-  3. **Skidbauweise** (vorgefertigter Stahlbau-Grundrahmen auf flachem Fundament, Centerline $+800\text{ mm}$ OKF)
-  4. **Standardmäßige interaktive 3D-WebGL-Visualisierung & Strömungssimulation** inkl. sichtbarem **Stellverhalten im Gasdruckregelgerät**
+### Modularer Prompt-Aufbau ab v3.0 (Saubere Benchmark-Trennung)
+- **Core-Engineering-Benchmark ([`spec.md`](spec.md) – v3.0):** Enthält ausschließlich die **8 eigentlichen Engineering-Domänen-Aufgaben** (DVGW-Regelwerksrecherche, Realgas- & Warmwasser-Auslegung 90/70 °C + W-SAV, R&I-Fließbild, Komponentenrecherche, 3D-Skid-CAD, 2D-Draufsicht, Rohrisometrie, Excel-Listen) und **stoppt direkt nach `08_report/report.md` & `metrics.json`** (erweitert um branchenübliche Metriken: *Specification Compliance Rate*, *Binary Functional Pass*, *First-Pass Yield*, *Tool-Call- & Error-Recovery-Rate*, *Quellen-Grounding*).
+- **Post-Benchmark Visualisierung & Website ([`prompts/addon_visualization_web.md`](prompts/addon_visualization_web.md)):** Optional nach dem eingefrorenen Benchmark-Report – erzeugt Marketing-Rendering, vollständige Ergebnis-Galerie & Three.js 3D-Strömungssimulation inkl. Regler-Stellverhalten (`PCV`), ohne die Benchmark-Laufzeit oder Domänen-Scores zu beeinflussen.
+- **Optionaler 3D-Druck ([`prompts/addon_3d_print.md`](prompts/addon_3d_print.md)):** Nur auf expliziten Nutzer-Prompt – DfAM-Aufbereitung & Headless-Slicing per OrcaSlicer CLI (Anycubic Chiron).
 
 ---
 
@@ -57,8 +54,9 @@ git push -u origin main
 
 ## Repository-Struktur (`main`)
 
-- [`spec.md`](spec.md) – Aktuelle Master-Spezifikation (v2.0) für zukünftige Läufe
-- [`runs/`](runs/) – Archivierte Einzelläufe (`runs/run-01-erstlauf/`, `runs/run-02-.../`, jeweils mit allen Liefergegenständen & `metrics.json`)
+- [`spec.md`](spec.md) – Fokussierter Core-Engineering-Benchmark (v3.0, Stopp nach `08_report/`)
+- [`prompts/`](prompts/) – Optionale Post-Benchmark-Prompts ([`addon_visualization_web.md`](prompts/addon_visualization_web.md), [`addon_3d_print.md`](prompts/addon_3d_print.md))
+- [`runs/`](runs/) – Archivierte Einzelläufe (`runs/run-01-erstlauf/`, `runs/run-02-skid-v2/`, …)
 - [`docs/`](docs/) – GitHub Pages: Benchmark-Leaderboard ([`docs/index.html`](docs/index.html)) + Detail- & 3D-Simulationsseiten unter [`docs/runs/`](docs/runs/)
 - [`scripts/`](scripts/) – Automatisierungsskripte [`start_run.ps1`](scripts/start_run.ps1) und [`archive_run.ps1`](scripts/archive_run.ps1)
 - [`requirements.txt`](requirements.txt) – Reproduzierbare Python-3.14-Umgebung (`thermo`, `fluids`, `CoolProp`, `openpyxl`, `ezdxf`, `matplotlib`, `pymupdf`, `trimesh`)
