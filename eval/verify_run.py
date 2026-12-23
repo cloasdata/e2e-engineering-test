@@ -207,7 +207,7 @@ def scan_run(run_dir: Path) -> dict[str, Any]:
 
     core_presence = {
         "01_auslegung_docs_and_calc": has_any({".md"}, "01_") and has_any({".py"}, "01_"),
-        "02_fliessbild_svg_or_pdf": has_any({".svg", ".pdf"}, "02_"),
+        "02_fliessbild_dwg_and_pdf": has_any({".dwg"}, "02_") and has_any({".pdf"}, "02_"),
         "03_komponenten_md": has_any({".md"}, "03_"),
         "04_cad_3d_step_and_views": has_any({".step", ".stp"}, "04_") and has_any({".png", ".jpg"}, "04_"),
         "05_zeichnungen_2d_dwg_and_pdf": has_any({".dwg"}, "05_") and has_any({".pdf"}, "05_"),

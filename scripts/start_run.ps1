@@ -53,6 +53,9 @@ $runBranch = "run/$RunId"
 Write-Host "Erstelle und wechsle auf Clean-Room-Branch '$runBranch'..."
 git checkout -b $runBranch template
 
+# Eventuelle git-ignorierte Altlasten (.bak, __pycache__, leere Ordner) bereinigen, .venv behalten
+git clean -fdx -e .venv | Out-Null
+
 # Externe Laufzeitmessung ausserhalb des Repositories ablegen (unsichtbar fuer den Agenten)
 $metaFile = Join-Path $env:TEMP "ai_eng_run_$RunId.json"
 $metaObj = [ordered]@{

@@ -32,7 +32,7 @@ Die HTML-Seite muss **beide Bereiche** vollständig abdecken (Zero-Build-Step, d
 #### B. Vollständiges Ergebnis-Dashboard (vergleichbar über alle Läufe)
 - **Alle Zeichnungen & Ansichten als zoombare Galerie (Vollbild-Lightbox):**
   - Marketing-Rendering (`gdra_marketing_iso.png`)
-  - R&I-Fließbild (`ri_fliessbild.png`)
+  - Gerendertes **R&I-Fließbild** (aus `02_fliessbild/ri_fliessbild.pdf` per `pymupdf` mit 180 DPI bzw. vorhandenes PNG)
   - Gerenderte **2D-Draufsicht** (aus `05_zeichnungen_2d/draufsicht.pdf` per `pymupdf` mit 180 DPI)
   - Gerenderte **Rohrisometrie Strang A** (aus `06_isometrie/isometrie_strang_a.pdf` per `pymupdf` mit 180 DPI)
   - 3D-CAD-Ansichten (`view_iso.png`, `view_front.png`, `view_top.png`)

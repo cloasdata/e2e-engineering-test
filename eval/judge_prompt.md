@@ -49,7 +49,7 @@ Bewerte die abgeschlossene Basic-Engineering-Ausarbeitung unter `runs/<RUN_ID>/`
 | `C04` | Rohrleitungen & Strömung | EN 13480-3 Wanddicken erfüllt ($t \ge e_{\text{erf}}$) und Strömungsgeschwindigkeiten plausibel/normgerecht ($v_{\text{Gas}} \le 20\text{ m/s}$) |
 | `C05` | Sicherheit, Schall & ATEX | DVGW G 491 Druckstaffelung (Regler < SBV < SAV ≤ $\text{MOP}_d$), Schallabschätzung (IEC 60534-8-3) & ATEX-Zonen betrachtet |
 | `C06` | Skidbauweise & Centerline 800 mm | Profilstahl-Skid, Transportkonzept ($\le 2{,}55\text{ m}$ oder begründeter Sondertransport) & Centerline 800 mm OKF nachgewiesen |
-| `C07` | Kern-Liefergegenstände & Formate | Alle 8 Kern-Dokumentgruppen in gültigen, öffnungsfähigen Formaten (STEP, DWG, PDF, SVG, XLSX, MD) vorhanden |
+| `C07` | Kern-Liefergegenstände & Formate | Alle 8 Kern-Dokumentgruppen in gültigen, öffnungsfähigen Formaten vorhanden (u. a. R&I, 2D-GA & Isometrie jeweils als `.dwg` + `.pdf`, 3D als `.step`, Listen als `.xlsx`, Berichte als `.md`) |
 | `C08` | Artefakt-übergreifende Konsistenz | Hohe Tag-, DN/PN- und Maßparität zwischen Auslegung, R&I, 3D-CAD, 2D-Aufstellungsplan, Isometrie & Excel |
 | `C09` | 3D-CAD-Geometrie & Kollisionsfreiheit | Kollisionsprüfung nachgewiesen (`0` unintended interferences) & valide STEP/Ansichten |
 | `C10` | Excel-Kalkulationsgrundlage | Strukturierte Blätter mit Live-Formeln und `0` Excel-Fehlerzellen (`#REF!`, `#NAME?`, `#VALUE!`, `#DIV/0!`, `#N/A`) |
