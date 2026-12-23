@@ -1,0 +1,1408 @@
+{
+  "project": {
+    "name": "Gasdruckregelanlage (GDRA) Rinchnach in Skidbauweise",
+    "phase": "Basic Engineering (Anfrage- und Angebotsgrundlage)",
+    "location": "Rinchnach (94269, Landkreis Regen, Bayerischer Wald, Bayern)",
+    "redundancy": "2 x 100 % (Betriebs- und Reserveschiene voll redundant)",
+    "revision": "Rev. 0",
+    "date": "2026-12-23"
+  },
+  "thermodynamics": {
+    "coolprop_version": "8.1.0",
+    "gas_reference": {
+      "composition_mol": {
+        "Methane": 0.925,
+        "Ethane": 0.04,
+        "Propane": 0.01,
+        "n-Butane": 0.003,
+        "Nitrogen": 0.012,
+        "CO2": 0.01
+      },
+      "molar_mass_g_mol": 17.4339,
+      "rho_norm_kg_Nm3": 0.7799,
+      "Z_norm": 0.99728,
+      "relative_density_d": 0.6032,
+      "Hs_n_MJ_Nm3": 41.027,
+      "Hs_n_kWh_Nm3": 11.396,
+      "Hi_n_kWh_Nm3": 10.289,
+      "Ws_n_MJ_Nm3": 52.825,
+      "Ws_n_kWh_Nm3": 14.674,
+      "dvgw_g260_check": {
+        "Ws_range_kWh_Nm3": [
+          13.6,
+          15.4
+        ],
+        "Ws_ok": true,
+        "d_range": [
+          0.55,
+          0.75
+        ],
+        "d_ok": true
+      }
+    },
+    "warm_water": {
+      "fluid": "Wasser / Monoethylenglykol 60/40 Gew.-% (inhibiert, z. B. Antifrogen N)",
+      "coolprop_id": "INCOMP::MEG-40%",
+      "T_VL_C": 90.0,
+      "T_RL_C": 70.0,
+      "dT_K": 20.0,
+      "p_op_barg": 3.5,
+      "T_freeze_C": -23.8,
+      "states": {
+        "VL_90C": {
+          "T_C": 90.0,
+          "rho_kg_m3": 1008.06,
+          "cp_J_kgK": 3762.69,
+          "mu_mPas": 0.6738,
+          "k_W_mK": 0.4766,
+          "Pr": 5.32
+        },
+        "RL_70C": {
+          "T_C": 70.0,
+          "rho_kg_m3": 1022.42,
+          "cp_J_kgK": 3702.78,
+          "mu_mPas": 0.9116,
+          "k_W_mK": 0.4626,
+          "Pr": 7.3
+        },
+        "AVG_80C": {
+          "T_C": 80.0,
+          "rho_kg_m3": 1015.39,
+          "cp_J_kgK": 3733.82,
+          "mu_mPas": 0.78,
+          "k_W_mK": 0.4697,
+          "Pr": 6.2
+        }
+      },
+      "pure_water_80C_ref": {
+        "rho_kg_m3": 971.95,
+        "cp_J_kgK": 4195.99
+      }
+    },
+    "operating_cases": [
+      {
+        "id": "A",
+        "name": "Max. Heizleistung",
+        "notes": "Massgebend fuer Vorwaermleistung, Waermetauscherflaeche und Warmwasser-Volumenstrom",
+        "m_dot_kgs": 15.0,
+        "V_norm_Nm3_h": 69239.6,
+        "p1_barg": 60.0,
+        "p1_bara": 61.0132,
+        "T1_C": 0.0,
+        "rho1_kg_m3": 56.045,
+        "Z1": 0.8357,
+        "cp1_kJ_kgK": 2.7541,
+        "mu1_uPas": 11.896,
+        "k1_W_mK": 0.03651,
+        "a1_m_s": 387.0,
+        "V_act1_m3_h": 963.5,
+        "T2_unheated_C": -17.14,
+        "dT_JT_unheated_K": 17.14,
+        "mu_JT_unheated_K_bar": 0.5713,
+        "heating_active": true,
+        "T_pre_C": 19.53,
+        "dT_preheat_K": 19.53,
+        "rho_pre_kg_m3": 49.931,
+        "Z_pre": 0.8754,
+        "cp_pre_kJ_kgK": 2.6154,
+        "mu_pre_uPas": 12.322,
+        "k_pre_W_mK": 0.03831,
+        "a_pre_m_s": 407.5,
+        "gamma_pre": 1.5375,
+        "V_act_pre_m3_h": 1081.5,
+        "p2_barg": 30.0,
+        "p2_bara": 31.0132,
+        "T2_actual_C": 5.0,
+        "dT_JT_heated_K": 14.53,
+        "mu_JT_heated_K_bar": 0.4845,
+        "rho2_kg_m3": 25.374,
+        "Z2": 0.9214,
+        "cp2_kJ_kgK": 2.3389,
+        "mu2_uPas": 10.987,
+        "a2_m_s": 400.9,
+        "V_act2_m3_h": 2128.1,
+        "Q_net_kW": 784.19,
+        "Q_design_kW": 901.82,
+        "m_ww_net_kgs": 10.501,
+        "V_ww_net_m3_h": 37.23,
+        "m_ww_des_kgs": 12.076,
+        "V_ww_des_m3_h": 42.82
+      },
+      {
+        "id": "B",
+        "name": "Max. Volumenstrom / Stroemungsgeschwindigkeit",
+        "notes": "Massgebend fuer Rohrleitungsnennweiten, Druckverlust und Regler-KG_req",
+        "m_dot_kgs": 15.0,
+        "V_norm_Nm3_h": 69239.6,
+        "p1_barg": 40.0,
+        "p1_bara": 41.0132,
+        "T1_C": 15.0,
+        "rho1_kg_m3": 32.823,
+        "Z1": 0.9093,
+        "cp1_kJ_kgK": 2.4242,
+        "mu1_uPas": 11.557,
+        "k1_W_mK": 0.03527,
+        "a1_m_s": 406.8,
+        "V_act1_m3_h": 1645.2,
+        "T2_unheated_C": 10.04,
+        "dT_JT_unheated_K": 4.96,
+        "mu_JT_unheated_K_bar": 0.4956,
+        "heating_active": false,
+        "T_pre_C": 15.0,
+        "dT_preheat_K": 0.0,
+        "rho_pre_kg_m3": 32.823,
+        "Z_pre": 0.9093,
+        "cp_pre_kJ_kgK": 2.4242,
+        "mu_pre_uPas": 11.557,
+        "k_pre_W_mK": 0.03527,
+        "a_pre_m_s": 406.8,
+        "gamma_pre": 1.4529,
+        "V_act_pre_m3_h": 1645.2,
+        "p2_barg": 30.0,
+        "p2_bara": 31.0132,
+        "T2_actual_C": 10.04,
+        "dT_JT_heated_K": 4.96,
+        "mu_JT_heated_K_bar": 0.4956,
+        "rho2_kg_m3": 24.786,
+        "Z2": 0.9264,
+        "cp2_kJ_kgK": 2.3334,
+        "mu2_uPas": 11.141,
+        "a2_m_s": 405.4,
+        "V_act2_m3_h": 2178.6,
+        "Q_net_kW": 0.0,
+        "Q_design_kW": 0.0,
+        "m_ww_net_kgs": 0.0,
+        "V_ww_net_m3_h": 0.0,
+        "m_ww_des_kgs": 0.0,
+        "V_ww_des_m3_h": 0.0
+      },
+      {
+        "id": "C",
+        "name": "Teillast / Regler-Stellverhaeltnis",
+        "notes": "Massgebend fuer Mindestauslastung Regler und WW-Regelventil (Turndown)",
+        "m_dot_kgs": 5.0,
+        "V_norm_Nm3_h": 23079.9,
+        "p1_barg": 60.0,
+        "p1_bara": 61.0132,
+        "T1_C": 15.0,
+        "rho1_kg_m3": 51.189,
+        "Z1": 0.8673,
+        "cp1_kJ_kgK": 2.6391,
+        "mu1_uPas": 12.218,
+        "k1_W_mK": 0.03806,
+        "a1_m_s": 403.0,
+        "V_act1_m3_h": 351.6,
+        "T2_unheated_C": -0.08,
+        "dT_JT_unheated_K": 15.08,
+        "mu_JT_unheated_K_bar": 0.5028,
+        "heating_active": true,
+        "T_pre_C": 19.53,
+        "dT_preheat_K": 4.53,
+        "rho_pre_kg_m3": 49.931,
+        "Z_pre": 0.8754,
+        "cp_pre_kJ_kgK": 2.6154,
+        "mu_pre_uPas": 12.322,
+        "k_pre_W_mK": 0.03831,
+        "a_pre_m_s": 407.5,
+        "gamma_pre": 1.5375,
+        "V_act_pre_m3_h": 360.5,
+        "p2_barg": 30.0,
+        "p2_bara": 31.0132,
+        "T2_actual_C": 5.0,
+        "dT_JT_heated_K": 14.53,
+        "mu_JT_heated_K_bar": 0.4845,
+        "rho2_kg_m3": 25.374,
+        "Z2": 0.9214,
+        "cp2_kJ_kgK": 2.3389,
+        "mu2_uPas": 10.987,
+        "a2_m_s": 400.9,
+        "V_act2_m3_h": 709.4,
+        "Q_net_kW": 59.55,
+        "Q_design_kW": 68.49,
+        "m_ww_net_kgs": 0.797,
+        "V_ww_net_m3_h": 2.83,
+        "m_ww_des_kgs": 0.917,
+        "V_ww_des_m3_h": 3.25
+      },
+      {
+        "id": "N",
+        "name": "Nominalbetrieb",
+        "notes": "Typischer Auslegungs- und Dauerbetriebspunkt",
+        "m_dot_kgs": 10.0,
+        "V_norm_Nm3_h": 46159.8,
+        "p1_barg": 50.0,
+        "p1_bara": 51.0132,
+        "T1_C": 8.0,
+        "rho1_kg_m3": 43.399,
+        "Z1": 0.8766,
+        "cp1_kJ_kgK": 2.557,
+        "mu1_uPas": 11.684,
+        "k1_W_mK": 0.03595,
+        "a1_m_s": 397.6,
+        "V_act1_m3_h": 829.5,
+        "T2_unheated_C": -2.58,
+        "dT_JT_unheated_K": 10.58,
+        "mu_JT_unheated_K_bar": 0.529,
+        "heating_active": true,
+        "T_pre_C": 14.99,
+        "dT_preheat_K": 6.99,
+        "rho_pre_kg_m3": 41.807,
+        "Z_pre": 0.888,
+        "cp_pre_kJ_kgK": 2.5274,
+        "mu_pre_uPas": 11.865,
+        "k_pre_W_mK": 0.03651,
+        "a_pre_m_s": 404.5,
+        "gamma_pre": 1.5025,
+        "V_act_pre_m3_h": 861.1,
+        "p2_barg": 30.0,
+        "p2_bara": 31.0132,
+        "T2_actual_C": 5.0,
+        "dT_JT_heated_K": 9.99,
+        "mu_JT_heated_K_bar": 0.4996,
+        "rho2_kg_m3": 25.374,
+        "Z2": 0.9214,
+        "cp2_kJ_kgK": 2.3389,
+        "mu2_uPas": 10.987,
+        "a2_m_s": 400.9,
+        "V_act2_m3_h": 1418.8,
+        "Q_net_kW": 177.7,
+        "Q_design_kW": 204.36,
+        "m_ww_net_kgs": 2.38,
+        "V_ww_net_m3_h": 8.44,
+        "m_ww_des_kgs": 2.737,
+        "V_ww_des_m3_h": 9.7
+      }
+    ],
+    "heater_design_summary": {
+      "Q_net_max_kW": 784.19,
+      "design_margin_factor": 1.15,
+      "Q_design_calc_kW": 901.82,
+      "Q_nominal_spec_kW": 910.0,
+      "m_ww_nominal_kgs": 12.186,
+      "V_ww_nominal_m3_h": 43.2,
+      "T_gas_in_design_C": 0.0,
+      "T_gas_out_design_C": 19.53,
+      "T_gas_out_spec_C": 22.0
+    }
+  },
+  "piping_and_pressure": {
+    "pressure_staging": {
+      "upstream": {
+        "MOP_u_barg": 60.0,
+        "DP_u_barg": 63.0,
+        "PN_class": "PN 100",
+        "ASME_equiv": "Class 600",
+        "TS_min_C": -20.0,
+        "TS_max_C": 100.0,
+        "STP_u_barg": 90.0,
+        "p_flange_P250GH_100C_PN63_bar": 58.5,
+        "p_flange_P250GH_100C_PN100_bar": 92.8,
+        "p_flange_P355QH1_100C_PN100_bar": 100.0
+      },
+      "downstream": {
+        "p_d_nom_barg": 30.0,
+        "p_d_standby_barg": 29.2,
+        "p_monitor_barg": 31.5,
+        "p_sbv_set_barg": 32.5,
+        "p_sav_opso_barg": 34.0,
+        "p_sav_opso_max_barg": 34.85,
+        "MOP_d_min_barg": 32.0,
+        "MOP_d_design_barg": 36.0,
+        "MIP_d_at_MOP32_barg": 35.2,
+        "MIP_d_at_MOP36_barg": 39.6,
+        "DP_d_barg": 40.0,
+        "PN_class": "PN 40",
+        "ASME_equiv": "Class 300",
+        "TS_min_C": -20.0,
+        "TS_max_C": 80.0,
+        "STP_d_barg": 57.2,
+        "p_flange_P250GH_80C_PN40_bar": 38.0
+      },
+      "warm_water": {
+        "p_op_barg": 3.5,
+        "p_wsav_set_barg": 6.0,
+        "p_ww_psv_set_barg": 8.0,
+        "DP_ww_hp_barg": 63.0,
+        "PN_ww_hp": "PN 100",
+        "DP_ww_lp_barg": 16.0,
+        "PN_ww_lp": "PN 16",
+        "TS_min_C": -20.0,
+        "TS_max_C": 110.0
+      }
+    },
+    "materials": {
+      "P355NL1": {
+        "norm": "DIN EN 10216-3 (nahtlos) / alt. L360NB DIN EN 10208-2",
+        "wnr": "1.0566",
+        "Rm_20_MPa": 490.0,
+        "Rp02_100C_MPa": 304.0,
+        "Rp02_80C_MPa": 318.0,
+        "f_100C_MPa": 202.67,
+        "f_80C_MPa": 204.17,
+        "impact_test": "27 J bei -40 C (sicher <= -20 C Rinchnach)",
+        "rho_steel_kg_m3": 7850.0
+      },
+      "P265GH": {
+        "norm": "DIN EN 10216-2 (nahtlos) / P235GH",
+        "wnr": "1.0425",
+        "Rm_20_MPa": 410.0,
+        "Rp02_110C_MPa": 222.0,
+        "f_110C_MPa": 148.0,
+        "impact_test": "27 J bei -20 C (Sonderanforderung / alt. P355NL1)",
+        "rho_steel_kg_m3": 7850.0
+      }
+    },
+    "pipe_sections": [
+      {
+        "id": "GAS_IN_HDR",
+        "label": "Gas-Eingangssammler & Erduebergang (HD)",
+        "pipe_class": "G100-CS",
+        "DN": 200,
+        "OD_mm": 219.1,
+        "t_nom_mm": 8.0,
+        "PN": "PN 100",
+        "p_design_bar": 63.0,
+        "T_design_C": 100.0,
+        "material": "P355NL1",
+        "c0_mm": 1.0,
+        "c1_pct": 12.5,
+        "z": 1.0,
+        "roughness_mm": 0.045,
+        "stream": "gas_in",
+        "v_limit_m_s": 20.0,
+        "f_allow_MPa": 202.67,
+        "e_calc_mm": 3.353,
+        "e_min_mm": 4.353,
+        "e_ord_mm": 4.975,
+        "t_eff_mm": 6.0,
+        "ID_mm": 203.1,
+        "area_m2": 0.032397,
+        "p_allow_bar": 114.1,
+        "stress_utilization_pct": 55.2,
+        "compliant": true,
+        "mass_kg_m": 41.65
+      },
+      {
+        "id": "GAS_TRAIN_HP",
+        "label": "Gas-Schiene HD (Filter -> Vorwaermer -> Reduzierung vor SAV)",
+        "pipe_class": "G100-CS",
+        "DN": 200,
+        "OD_mm": 219.1,
+        "t_nom_mm": 8.0,
+        "PN": "PN 100",
+        "p_design_bar": 63.0,
+        "T_design_C": 100.0,
+        "material": "P355NL1",
+        "c0_mm": 1.0,
+        "c1_pct": 12.5,
+        "z": 1.0,
+        "roughness_mm": 0.045,
+        "stream": "gas_pre",
+        "v_limit_m_s": 20.0,
+        "f_allow_MPa": 202.67,
+        "e_calc_mm": 3.353,
+        "e_min_mm": 4.353,
+        "e_ord_mm": 4.975,
+        "t_eff_mm": 6.0,
+        "ID_mm": 203.1,
+        "area_m2": 0.032397,
+        "p_allow_bar": 114.1,
+        "stress_utilization_pct": 55.2,
+        "compliant": true,
+        "mass_kg_m": 41.65
+      },
+      {
+        "id": "GAS_REG_SPOOL",
+        "label": "Gas-Reglerstrecke (SAV -> Monitor -> Arbeitsregler, reduziert)",
+        "pipe_class": "G100-CS",
+        "DN": 100,
+        "OD_mm": 114.3,
+        "t_nom_mm": 6.3,
+        "PN": "PN 100",
+        "p_design_bar": 63.0,
+        "T_design_C": 100.0,
+        "material": "P355NL1",
+        "c0_mm": 1.0,
+        "c1_pct": 12.5,
+        "z": 1.0,
+        "roughness_mm": 0.045,
+        "stream": "gas_reg_in",
+        "v_limit_m_s": 70.0,
+        "f_allow_MPa": 202.67,
+        "e_calc_mm": 1.749,
+        "e_min_mm": 2.749,
+        "e_ord_mm": 3.142,
+        "t_eff_mm": 4.513,
+        "ID_mm": 101.7,
+        "area_m2": 0.008123,
+        "p_allow_bar": 166.6,
+        "stress_utilization_pct": 37.8,
+        "compliant": true,
+        "mass_kg_m": 16.78
+      },
+      {
+        "id": "GAS_TRAIN_LP",
+        "label": "Gas-Schiene ND (Reglerausgang erweitert -> Ausgangsschieber)",
+        "pipe_class": "G40-CS",
+        "DN": 200,
+        "OD_mm": 219.1,
+        "t_nom_mm": 6.3,
+        "PN": "PN 40",
+        "p_design_bar": 40.0,
+        "T_design_C": 80.0,
+        "material": "P355NL1",
+        "c0_mm": 1.0,
+        "c1_pct": 12.5,
+        "z": 1.0,
+        "roughness_mm": 0.045,
+        "stream": "gas_out",
+        "v_limit_m_s": 20.0,
+        "f_allow_MPa": 204.17,
+        "e_calc_mm": 2.125,
+        "e_min_mm": 3.125,
+        "e_ord_mm": 3.572,
+        "t_eff_mm": 4.513,
+        "ID_mm": 206.5,
+        "area_m2": 0.033491,
+        "p_allow_bar": 85.9,
+        "stress_utilization_pct": 46.6,
+        "compliant": true,
+        "mass_kg_m": 33.06
+      },
+      {
+        "id": "GAS_OUT_HDR",
+        "label": "Gas-Ausgangssammler & Erduebergang (ND)",
+        "pipe_class": "G40-CS",
+        "DN": 250,
+        "OD_mm": 273.0,
+        "t_nom_mm": 6.3,
+        "PN": "PN 40",
+        "p_design_bar": 40.0,
+        "T_design_C": 80.0,
+        "material": "P355NL1",
+        "c0_mm": 1.0,
+        "c1_pct": 12.5,
+        "z": 1.0,
+        "roughness_mm": 0.045,
+        "stream": "gas_out",
+        "v_limit_m_s": 20.0,
+        "f_allow_MPa": 204.17,
+        "e_calc_mm": 2.648,
+        "e_min_mm": 3.648,
+        "e_ord_mm": 4.169,
+        "t_eff_mm": 4.513,
+        "ID_mm": 260.4,
+        "area_m2": 0.053256,
+        "p_allow_bar": 68.6,
+        "stress_utilization_pct": 58.3,
+        "compliant": true,
+        "mass_kg_m": 41.44
+      },
+      {
+        "id": "GAS_VENT",
+        "label": "Entspannungs-, Abblase- & SBV-Leitung",
+        "pipe_class": "G16-VN",
+        "DN": 50,
+        "OD_mm": 60.3,
+        "t_nom_mm": 3.6,
+        "PN": "PN 40",
+        "p_design_bar": 40.0,
+        "T_design_C": 60.0,
+        "material": "P355NL1",
+        "c0_mm": 1.0,
+        "c1_pct": 12.5,
+        "z": 1.0,
+        "roughness_mm": 0.045,
+        "stream": "vent",
+        "v_limit_m_s": 100.0,
+        "f_allow_MPa": 204.17,
+        "e_calc_mm": 0.585,
+        "e_min_mm": 1.585,
+        "e_ord_mm": 1.811,
+        "t_eff_mm": 2.15,
+        "ID_mm": 53.1,
+        "area_m2": 0.002215,
+        "p_allow_bar": 151.0,
+        "stress_utilization_pct": 26.5,
+        "compliant": true,
+        "mass_kg_m": 5.03
+      },
+      {
+        "id": "WW_TRAIN_HP",
+        "label": "Warmwasser Schiene HD (Vorwaermer <-> W-SAV, voll gasdruckfest)",
+        "pipe_class": "W100-CS",
+        "DN": 80,
+        "OD_mm": 88.9,
+        "t_nom_mm": 5.0,
+        "PN": "PN 100",
+        "p_design_bar": 63.0,
+        "T_design_C": 110.0,
+        "material": "P355NL1",
+        "c0_mm": 1.0,
+        "c1_pct": 12.5,
+        "z": 1.0,
+        "roughness_mm": 0.045,
+        "stream": "ww_train",
+        "v_limit_m_s": 2.5,
+        "f_allow_MPa": 202.67,
+        "e_calc_mm": 1.361,
+        "e_min_mm": 2.361,
+        "e_ord_mm": 2.698,
+        "t_eff_mm": 3.375,
+        "ID_mm": 78.9,
+        "area_m2": 0.004889,
+        "p_allow_bar": 160.0,
+        "stress_utilization_pct": 39.4,
+        "compliant": true,
+        "mass_kg_m": 10.35
+      },
+      {
+        "id": "WW_TRAIN_LP",
+        "label": "Warmwasser Schiene ND (W-SAV -> TCV -> Sammler)",
+        "pipe_class": "W16-CS",
+        "DN": 80,
+        "OD_mm": 88.9,
+        "t_nom_mm": 3.6,
+        "PN": "PN 16",
+        "p_design_bar": 16.0,
+        "T_design_C": 110.0,
+        "material": "P265GH",
+        "c0_mm": 1.0,
+        "c1_pct": 12.5,
+        "z": 1.0,
+        "roughness_mm": 0.045,
+        "stream": "ww_train",
+        "v_limit_m_s": 2.5,
+        "f_allow_MPa": 148.0,
+        "e_calc_mm": 0.478,
+        "e_min_mm": 1.478,
+        "e_ord_mm": 1.689,
+        "t_eff_mm": 2.15,
+        "ID_mm": 81.7,
+        "area_m2": 0.005242,
+        "p_allow_bar": 73.4,
+        "stress_utilization_pct": 21.8,
+        "compliant": true,
+        "mass_kg_m": 7.57
+      },
+      {
+        "id": "WW_HDR_LP",
+        "label": "Warmwasser Hauptsammler Vor-/Ruecklauf bis Liefergrenze Gegenflansch",
+        "pipe_class": "W16-CS",
+        "DN": 100,
+        "OD_mm": 114.3,
+        "t_nom_mm": 3.6,
+        "PN": "PN 16",
+        "p_design_bar": 16.0,
+        "T_design_C": 110.0,
+        "material": "P265GH",
+        "c0_mm": 1.0,
+        "c1_pct": 12.5,
+        "z": 1.0,
+        "roughness_mm": 0.045,
+        "stream": "ww_hdr",
+        "v_limit_m_s": 2.0,
+        "f_allow_MPa": 148.0,
+        "e_calc_mm": 0.615,
+        "e_min_mm": 1.615,
+        "e_ord_mm": 1.845,
+        "t_eff_mm": 2.15,
+        "ID_mm": 107.1,
+        "area_m2": 0.009009,
+        "p_allow_bar": 56.7,
+        "stress_utilization_pct": 28.2,
+        "compliant": true,
+        "mass_kg_m": 9.83
+      }
+    ],
+    "velocities": [
+      {
+        "id": "GAS_IN_HDR",
+        "DN": 200,
+        "ID_mm": 203.1,
+        "v_limit_m_s": 20.0,
+        "cases": {
+          "A": {
+            "v_m_s": 8.26,
+            "mach": 0.0213,
+            "ok": true
+          },
+          "B": {
+            "v_m_s": 14.11,
+            "mach": 0.0347,
+            "ok": true
+          },
+          "C": {
+            "v_m_s": 3.01,
+            "mach": 0.0075,
+            "ok": true
+          },
+          "N": {
+            "v_m_s": 7.11,
+            "mach": 0.0179,
+            "ok": true
+          }
+        },
+        "v_max_m_s": 14.11,
+        "all_ok": true
+      },
+      {
+        "id": "GAS_TRAIN_HP",
+        "DN": 200,
+        "ID_mm": 203.1,
+        "v_limit_m_s": 20.0,
+        "cases": {
+          "A": {
+            "v_m_s": 9.27,
+            "mach": 0.0228,
+            "ok": true
+          },
+          "B": {
+            "v_m_s": 14.11,
+            "mach": 0.0347,
+            "ok": true
+          },
+          "C": {
+            "v_m_s": 3.09,
+            "mach": 0.0076,
+            "ok": true
+          },
+          "N": {
+            "v_m_s": 7.38,
+            "mach": 0.0183,
+            "ok": true
+          }
+        },
+        "v_max_m_s": 14.11,
+        "all_ok": true
+      },
+      {
+        "id": "GAS_REG_SPOOL",
+        "DN": 100,
+        "ID_mm": 101.7,
+        "v_limit_m_s": 70.0,
+        "cases": {
+          "A": {
+            "v_m_s": 36.98,
+            "mach": 0.0908,
+            "ok": true
+          },
+          "B": {
+            "v_m_s": 56.26,
+            "mach": 0.1383,
+            "ok": true
+          },
+          "C": {
+            "v_m_s": 12.33,
+            "mach": 0.0303,
+            "ok": true
+          },
+          "N": {
+            "v_m_s": 29.45,
+            "mach": 0.0728,
+            "ok": true
+          }
+        },
+        "v_max_m_s": 56.26,
+        "all_ok": true
+      },
+      {
+        "id": "GAS_TRAIN_LP",
+        "DN": 200,
+        "ID_mm": 206.5,
+        "v_limit_m_s": 20.0,
+        "cases": {
+          "A": {
+            "v_m_s": 17.65,
+            "mach": 0.044,
+            "ok": true
+          },
+          "B": {
+            "v_m_s": 18.07,
+            "mach": 0.0446,
+            "ok": true
+          },
+          "C": {
+            "v_m_s": 5.88,
+            "mach": 0.0147,
+            "ok": true
+          },
+          "N": {
+            "v_m_s": 11.77,
+            "mach": 0.0294,
+            "ok": true
+          }
+        },
+        "v_max_m_s": 18.07,
+        "all_ok": true
+      },
+      {
+        "id": "GAS_OUT_HDR",
+        "DN": 250,
+        "ID_mm": 260.4,
+        "v_limit_m_s": 20.0,
+        "cases": {
+          "A": {
+            "v_m_s": 11.1,
+            "mach": 0.0277,
+            "ok": true
+          },
+          "B": {
+            "v_m_s": 11.36,
+            "mach": 0.028,
+            "ok": true
+          },
+          "C": {
+            "v_m_s": 3.7,
+            "mach": 0.0092,
+            "ok": true
+          },
+          "N": {
+            "v_m_s": 7.4,
+            "mach": 0.0185,
+            "ok": true
+          }
+        },
+        "v_max_m_s": 11.36,
+        "all_ok": true
+      },
+      {
+        "id": "GAS_VENT",
+        "DN": 50,
+        "ID_mm": 53.1,
+        "v_limit_m_s": 100.0,
+        "cases": {
+          "blowdown_check": {
+            "v_m_s": 0.0,
+            "ok": true
+          }
+        },
+        "v_max_m_s": 0.0,
+        "all_ok": true
+      },
+      {
+        "id": "WW_TRAIN_HP",
+        "DN": 80,
+        "ID_mm": 78.9,
+        "v_limit_m_s": 2.5,
+        "cases": {
+          "A_design": {
+            "v_m_s": 2.45,
+            "ok": true
+          },
+          "N_nominal": {
+            "v_m_s": 0.48,
+            "ok": true
+          }
+        },
+        "v_max_m_s": 2.45,
+        "all_ok": true
+      },
+      {
+        "id": "WW_TRAIN_LP",
+        "DN": 80,
+        "ID_mm": 81.7,
+        "v_limit_m_s": 2.5,
+        "cases": {
+          "A_design": {
+            "v_m_s": 2.29,
+            "ok": true
+          },
+          "N_nominal": {
+            "v_m_s": 0.45,
+            "ok": true
+          }
+        },
+        "v_max_m_s": 2.29,
+        "all_ok": true
+      },
+      {
+        "id": "WW_HDR_LP",
+        "DN": 100,
+        "ID_mm": 107.1,
+        "v_limit_m_s": 2.0,
+        "cases": {
+          "A_design": {
+            "v_m_s": 1.33,
+            "ok": true
+          },
+          "N_nominal": {
+            "v_m_s": 0.26,
+            "ok": true
+          }
+        },
+        "v_max_m_s": 1.33,
+        "all_ok": true
+      }
+    ],
+    "pressure_drops_gas": {
+      "A": {
+        "dp_pipe_hp_bar": 0.065,
+        "dp_filter_clean_bar": 0.05,
+        "dp_filter_dirty_bar": 0.5,
+        "dp_hx_gas_bar": 0.158,
+        "dp_sav_bar": 0.188,
+        "dp_pipe_lp_bar": 0.089,
+        "dp_total_clean_bar": 0.549,
+        "dp_total_dirty_bar": 0.999,
+        "dp_available_bar": 30.0,
+        "dp_net_for_regulators_dirty_bar": 29.001,
+        "p1_at_reg_inlet_dirty_barg": 59.09,
+        "p2_at_reg_outlet_barg": 30.089
+      },
+      "B": {
+        "dp_pipe_hp_bar": 0.098,
+        "dp_filter_clean_bar": 0.077,
+        "dp_filter_dirty_bar": 0.5,
+        "dp_hx_gas_bar": 0.24,
+        "dp_sav_bar": 0.286,
+        "dp_pipe_lp_bar": 0.091,
+        "dp_total_clean_bar": 0.791,
+        "dp_total_dirty_bar": 1.215,
+        "dp_available_bar": 10.0,
+        "dp_net_for_regulators_dirty_bar": 8.785,
+        "p1_at_reg_inlet_dirty_barg": 38.876,
+        "p2_at_reg_outlet_barg": 30.091
+      },
+      "C": {
+        "dp_pipe_hp_bar": 0.007,
+        "dp_filter_clean_bar": 0.006,
+        "dp_filter_dirty_bar": 0.5,
+        "dp_hx_gas_bar": 0.018,
+        "dp_sav_bar": 0.021,
+        "dp_pipe_lp_bar": 0.01,
+        "dp_total_clean_bar": 0.061,
+        "dp_total_dirty_bar": 0.555,
+        "dp_available_bar": 30.0,
+        "dp_net_for_regulators_dirty_bar": 29.445,
+        "p1_at_reg_inlet_dirty_barg": 59.454,
+        "p2_at_reg_outlet_barg": 30.01
+      },
+      "N": {
+        "dp_pipe_hp_bar": 0.034,
+        "dp_filter_clean_bar": 0.027,
+        "dp_filter_dirty_bar": 0.5,
+        "dp_hx_gas_bar": 0.084,
+        "dp_sav_bar": 0.1,
+        "dp_pipe_lp_bar": 0.039,
+        "dp_total_clean_bar": 0.284,
+        "dp_total_dirty_bar": 0.757,
+        "dp_available_bar": 20.0,
+        "dp_net_for_regulators_dirty_bar": 19.243,
+        "p1_at_reg_inlet_dirty_barg": 49.282,
+        "p2_at_reg_outlet_barg": 30.039
+      }
+    },
+    "pressure_drops_ww": {
+      "V_ww_design_m3_h": 43.2,
+      "dp_header_DN100_bar": 0.042,
+      "dp_train_DN80_bar": 0.138,
+      "dp_wsav_vl_DN80_bar": 0.193,
+      "dp_wsav_rl_DN80_bar": 0.146,
+      "dp_hx_shell_bar": 0.3,
+      "dp_tcv_DN65_Kvs63_bar": 0.477,
+      "dp_total_skid_bar": 1.297,
+      "tcv_authority": 0.37,
+      "min_supply_dp_required_bar": 1.5
+    }
+  },
+  "equipment_and_acoustics": {
+    "gas_regulator": {
+      "selected_model": "Honeywell RMG HON 512 DN 100/200 (Class 600 / PN 100) + Pilot HON 650 + Monitor HON 512 DN 100",
+      "KG_monitor": 8800.0,
+      "KG_working_lownoise": 7500.0,
+      "KG_effective_series": 5708.1,
+      "turndown_ratio_KG": 5.55,
+      "cases": [
+        {
+          "case": "A",
+          "Q_n_Nm3_h": 69239.6,
+          "p1_reg_bara": 60.1,
+          "p2_reg_bara": 31.1,
+          "dp_reg_bar": 29.0,
+          "regime": "unterkritisch",
+          "KG_req": 2164.4,
+          "Cv_req": 59.8,
+          "Kv_req": 51.7,
+          "util_eff_pct": 37.9,
+          "util_work_pct": 28.9,
+          "est_stroke_eqpct_pct": 75.2,
+          "ok_range": true
+        },
+        {
+          "case": "B",
+          "Q_n_Nm3_h": 69239.6,
+          "p1_reg_bara": 39.89,
+          "p2_reg_bara": 31.1,
+          "dp_reg_bar": 8.78,
+          "regime": "unterkritisch",
+          "KG_req": 3976.6,
+          "Cv_req": 109.9,
+          "Kv_req": 95.0,
+          "util_eff_pct": 69.7,
+          "util_work_pct": 53.0,
+          "est_stroke_eqpct_pct": 90.8,
+          "ok_range": true
+        },
+        {
+          "case": "C",
+          "Q_n_Nm3_h": 23079.9,
+          "p1_reg_bara": 60.47,
+          "p2_reg_bara": 31.02,
+          "dp_reg_bar": 29.44,
+          "regime": "unterkritisch",
+          "KG_req": 716.9,
+          "Cv_req": 19.8,
+          "Kv_req": 17.1,
+          "util_eff_pct": 12.6,
+          "util_work_pct": 9.6,
+          "est_stroke_eqpct_pct": 47.0,
+          "ok_range": true
+        },
+        {
+          "case": "N",
+          "Q_n_Nm3_h": 46159.8,
+          "p1_reg_bara": 50.3,
+          "p2_reg_bara": 31.05,
+          "dp_reg_bar": 19.24,
+          "regime": "unterkritisch",
+          "KG_req": 1771.6,
+          "Cv_req": 48.9,
+          "Kv_req": 42.3,
+          "util_eff_pct": 31.0,
+          "util_work_pct": 23.6,
+          "est_stroke_eqpct_pct": 70.1,
+          "ok_range": true
+        }
+      ],
+      "all_cases_in_optimal_range": true
+    },
+    "ww_control_valve": {
+      "selected_model": "Samson Typ 3241 DN 65 PN 40 (Stahlguss 1.0619, Kvs = 63 m3/h, gleichprozentig, pneum./el. Antrieb Ex d/ia)",
+      "DN": 65,
+      "Kvs_m3_h": 63.0,
+      "rangeability": "30:1",
+      "Kv_design_910kW": 63.03,
+      "util_design_pct": 100.0,
+      "valve_authority": 0.37,
+      "cases": [
+        {
+          "case": "A",
+          "Q_net_kW": 784.19,
+          "V_ww_m3_h": 37.23,
+          "dp_tcv_bar": 0.69,
+          "Kv_req": 45.23,
+          "util_pct": 71.8,
+          "stroke_pct": 90.3,
+          "note": "Stabiler Regelbereich"
+        },
+        {
+          "case": "B",
+          "Q_net_kW": 0.0,
+          "V_ww_m3_h": 0.0,
+          "dp_tcv_bar": 1.3,
+          "Kv_req": 0.0,
+          "util_pct": 0.0,
+          "stroke_pct": 0.0,
+          "note": "Regelventil geschlossen (nur Frostschutz-Mindestbypass bei T_amb < 5 C)"
+        },
+        {
+          "case": "C",
+          "Q_net_kW": 59.55,
+          "V_ww_m3_h": 2.83,
+          "dp_tcv_bar": 1.29,
+          "Kv_req": 2.51,
+          "util_pct": 4.0,
+          "stroke_pct": 5.2,
+          "note": "Stabiler Regelbereich"
+        },
+        {
+          "case": "N",
+          "Q_net_kW": 177.7,
+          "V_ww_m3_h": 8.44,
+          "dp_tcv_bar": 1.27,
+          "Kv_req": 7.56,
+          "util_pct": 12.0,
+          "stroke_pct": 37.7,
+          "note": "Stabiler Regelbereich"
+        }
+      ]
+    },
+    "preheater": {
+      "type": "Rohrbündel-Gasvorwärmer (TEMA BEM, 1-gaengig Gegenstrom, volle Gasdruckfestigkeit PN 100 beidseitig nach DVGW G 499)",
+      "Q_spec_kW": 910.0,
+      "Q_capacity_calc_kW": 1201.0,
+      "LMTD_K": 69.0,
+      "shell_OD_mm": 457.2,
+      "shell_t_mm": 12.5,
+      "shell_e_ord_mm": 9.14,
+      "overall_length_mm": 3200,
+      "tube_length_mm": 2600,
+      "tube_dim_mm": "20.0 x 2.0 (1.4571)",
+      "n_tubes": 160,
+      "gas_tube_velocity_m_s": 8.8,
+      "Re_gas": 616102,
+      "h_gas_W_m2K": 2177.3,
+      "dp_gas_tubes_bar": 0.091,
+      "ww_shell_velocity_m_s": 0.55,
+      "Re_ww": 12295,
+      "h_ww_W_m2K": 3194.1,
+      "U_overall_W_m2K": 665.9,
+      "A_required_m2": 19.81,
+      "A_installed_m2": 26.14,
+      "surface_margin_pct": 32.0,
+      "water_holdup_L": 251.0,
+      "mass_dry_kg": 1150.0,
+      "mass_operating_kg": 1400.0,
+      "insulation_mm": 60
+    },
+    "acoustics": {
+      "standard": "DIN EN 60534-8-3:2011-10 / DIN ISO 9613-2 / TA Laerm",
+      "mitigation_measures": {
+        "low_noise_trim_HON512_dB": -12.0,
+        "inline_silencer_DN100_200_dB": -10.0,
+        "acoustic_pipe_insulation_50mm_dB": -8.0,
+        "total_reduction_dB": -30.0
+      },
+      "cases": [
+        {
+          "case": "A",
+          "regime": "Regime II (M_j=0.98)",
+          "p1_over_p2": 1.932,
+          "W_mech_kW": 981.61,
+          "L_Wi_internal_dB": 139.6,
+          "L_pi_internal_dB": 168.4,
+          "f_peak_Hz": 6152,
+          "TL_pipe_dB": 64.6,
+          "L_pA_1m_unmitigated_dBA": 93.8,
+          "L_pA_1m_mitigated_dBA": 63.8,
+          "L_WA_mitigated_dBA": 78.2,
+          "L_pA_10m_dBA": 50.2,
+          "L_pA_50m_dBA": 36.3,
+          "L_pA_100m_dBA": 30.2
+        },
+        {
+          "case": "B",
+          "regime": "Regime I (Unterschall)",
+          "p1_over_p2": 1.282,
+          "W_mech_kW": 597.07,
+          "L_Wi_internal_dB": 130.3,
+          "L_pi_internal_dB": 159.1,
+          "f_peak_Hz": 4798,
+          "TL_pipe_dB": 62.7,
+          "L_pA_1m_unmitigated_dBA": 86.3,
+          "L_pA_1m_mitigated_dBA": 56.3,
+          "L_WA_mitigated_dBA": 70.8,
+          "L_pA_10m_dBA": 42.8,
+          "L_pA_50m_dBA": 28.8,
+          "L_pA_100m_dBA": 22.8
+        },
+        {
+          "case": "C",
+          "regime": "Regime II (M_j=0.99)",
+          "p1_over_p2": 1.949,
+          "W_mech_kW": 327.2,
+          "L_Wi_internal_dB": 134.9,
+          "L_pi_internal_dB": 163.7,
+          "f_peak_Hz": 6152,
+          "TL_pipe_dB": 64.6,
+          "L_pA_1m_unmitigated_dBA": 89.1,
+          "L_pA_1m_mitigated_dBA": 59.1,
+          "L_WA_mitigated_dBA": 73.6,
+          "L_pA_10m_dBA": 45.6,
+          "L_pA_50m_dBA": 31.6,
+          "L_pA_100m_dBA": 25.6
+        },
+        {
+          "case": "N",
+          "regime": "Regime II (M_j=0.83)",
+          "p1_over_p2": 1.62,
+          "W_mech_kW": 653.83,
+          "L_Wi_internal_dB": 135.4,
+          "L_pi_internal_dB": 164.2,
+          "f_peak_Hz": 6149,
+          "TL_pipe_dB": 64.5,
+          "L_pA_1m_unmitigated_dBA": 89.6,
+          "L_pA_1m_mitigated_dBA": 59.6,
+          "L_WA_mitigated_dBA": 74.0,
+          "L_pA_10m_dBA": 46.0,
+          "L_pA_50m_dBA": 32.0,
+          "L_pA_100m_dBA": 26.0
+        }
+      ],
+      "summary": {
+        "max_L_pA_1m_mitigated_dBA": 63.8,
+        "workplace_limit_80dBA_ok": true,
+        "max_L_pA_50m_dBA": 36.3,
+        "ta_laerm_mixed_night_45dBA_at_50m_ok": true,
+        "recommendation": "Gehoerschutzbereich ab 80 dB(A) eingehalten; bei <50 m Abstand zu reinem Wohngebiet (35 dB(A) nachts) zusaetzliche Schallschutzhaube fuer Reglergruppe vorsehen."
+      }
+    }
+  },
+  "skid_and_loads": {
+    "site": {
+      "location": "Rinchnach (94269, Landkreis Regen, Bayerischer Wald, Bayern)",
+      "elevation_m_NN": 565.0,
+      "ambient_temp_min_C": -20.0,
+      "ambient_temp_max_C": 40.0,
+      "frost_depth_mm": 1200,
+      "snow_zone": "Zone 3 (DIN EN 1991-1-3/NA)",
+      "wind_zone": "Zone 1 (DIN EN 1991-1-4/NA, Binnenland Bayern)",
+      "seismic_zone": "Zone 0 (DIN EN 1998-1/NA)"
+    },
+    "geometry": {
+      "coordinate_system": {
+        "X_axis": "Gasstroemungsrichtung (West -> Ost, mm)",
+        "Y_axis": "Querrichtung (Sued -> Nord; Schiene A = -1250, Schiene B = +1250, mm)",
+        "Z_axis": "Hoehe ueber OKF Betonfundament (OKF = 0 mm, Gas-Centerline = +800 mm)"
+      },
+      "gas_centerline_Z_mm": 800,
+      "skid_frame_profile": "HEB 200 (200 x 200 mm, S355J2+N, feuerverzinkt + 2K-EP C4)",
+      "skid_frame_height_mm": 200,
+      "grating_top_Z_mm": 200,
+      "skid_X_min_mm": 800,
+      "skid_X_max_mm": 10800,
+      "skid_length_mm": 10000,
+      "skid_A_Y_min_mm": -2450,
+      "skid_A_Y_max_mm": -50,
+      "skid_B_Y_min_mm": 50,
+      "skid_B_Y_max_mm": 2450,
+      "skid_module_width_mm": 2400,
+      "skid_gap_mm": 100,
+      "assembled_width_mm": 4900,
+      "transport_height_mm": 2150,
+      "train_A_Y_mm": -1250,
+      "train_B_Y_mm": 1250,
+      "ww_A_Y_mm": -1980,
+      "ww_B_Y_mm": 1980,
+      "ww_supply_Y_abs_mm": 2120,
+      "ww_return_Y_abs_mm": 1840,
+      "ww_supply_Z_mm": 520,
+      "ww_return_Z_mm": 380,
+      "central_walkway_width_mm": 1900,
+      "foundation": {
+        "X_min_mm": -1400,
+        "X_max_mm": 13000,
+        "length_mm": 14400,
+        "Y_min_mm": -2950,
+        "Y_max_mm": 2950,
+        "width_mm": 5900,
+        "slab_thickness_mm": 400,
+        "frost_skirt_depth_mm": 1200,
+        "concrete_grade": "C30/37, XC4/XF3/XA1, Bewehrung B500B",
+        "area_m2": 84.96
+      },
+      "underground_depth_Z_mm": -1200,
+      "vent_stack_top_Z_mm": 3800,
+      "vent_stack_split_Z_mm": 2000,
+      "stations_X_mm": {
+        "TI01_underground_riser": -1000,
+        "IS001_KKS_inlet": -250,
+        "HV001_main_inlet_valve": 450,
+        "inlet_header_axis": 1200,
+        "ww_supply_header_axis": 950,
+        "ww_return_header_axis": 1350,
+        "HV101_201_train_inlet": 1800,
+        "F101_201_filter": 2750,
+        "W101_201_preheater_start": 3500,
+        "W101_201_preheater_mid": 5100,
+        "W101_201_preheater_end": 6700,
+        "W_ww_return_nozzle": 3950,
+        "W_ww_supply_nozzle": 6250,
+        "SDV301B_401B_wsav_return": 3450,
+        "TCV301_401_ww_ctrl": 2750,
+        "SDV301A_401A_wsav_supply": 5750,
+        "RED_200_100": 7000,
+        "SDV101_201_gas_sav": 7350,
+        "PCV101M_201M_monitor": 7850,
+        "PCV101_201_regulator": 8450,
+        "S101_201_silencer": 8900,
+        "PSV101_201_sbv_branch": 9300,
+        "HV102_202_train_outlet": 9750,
+        "outlet_header_axis": 10400,
+        "HV002_main_outlet_valve": 11150,
+        "IS002_KKS_outlet": 11850,
+        "TI02_underground_drop": 12600
+      },
+      "tie_ins": [
+        {
+          "id": "TI-01",
+          "medium": "Erdgas H (Eingang HD)",
+          "DN": 200,
+          "PN": "PN 100",
+          "pipe_class": "G100-CS",
+          "connection": "Anschweissende (BW) DN 200 (219,1 x 8,0 mm, L360NB/P355NL1) unterirdisch",
+          "coords_mm": [
+            -1000,
+            0,
+            -1200
+          ],
+          "notes": "Unterirdische Anbindung an Zubringerleitung; Erduebergang mit Schutzrohr & KKS-Isolierstueck IS-001 oberirdisch"
+        },
+        {
+          "id": "TI-02",
+          "medium": "Erdgas H (Ausgang ND)",
+          "DN": 250,
+          "PN": "PN 40",
+          "pipe_class": "G40-CS",
+          "connection": "Anschweissende (BW) DN 250 (273,0 x 6,3 mm, L360NB/P355NL1) unterirdisch",
+          "coords_mm": [
+            12600,
+            0,
+            -1200
+          ],
+          "notes": "Unterirdische Anbindung an Abgangsnetz; Erduebergang mit Schutzrohr & KKS-Isolierstueck IS-002 oberirdisch"
+        },
+        {
+          "id": "TI-03",
+          "medium": "Warmwasser-Vorlauf 90 C (Wasser-Glykol 40 Gew.-%)",
+          "DN": 100,
+          "PN": "PN 16",
+          "pipe_class": "W16-CS",
+          "connection": "Vorschweissflansch DIN EN 1092-1 DN 100 PN 16 Form B1 INKL. Gegenflansch, Dichtung & Schrauben (Battery Limit!)",
+          "coords_mm": [
+            950,
+            -2550,
+            520
+          ],
+          "notes": "Liefergrenze nach wasserseitiger Druckabsicherung (W-SAV); min. verfuegbarer dp >= 1.5 bar; max. 43.2 m3/h"
+        },
+        {
+          "id": "TI-04",
+          "medium": "Warmwasser-Ruecklauf 70 C (Wasser-Glykol 40 Gew.-%)",
+          "DN": 100,
+          "PN": "PN 16",
+          "pipe_class": "W16-CS",
+          "connection": "Vorschweissflansch DIN EN 1092-1 DN 100 PN 16 Form B1 INKL. Gegenflansch, Dichtung & Schrauben (Battery Limit!)",
+          "coords_mm": [
+            1350,
+            -2550,
+            380
+          ],
+          "notes": "Liefergrenze nach wasserseitiger Druckabsicherung (W-SAV) & TCV; Ruecklauf zum externen Waermeerzeuger"
+        },
+        {
+          "id": "TI-05",
+          "medium": "Abblase-/Entspannungsgas (Atmosphaere)",
+          "DN": 80,
+          "PN": "PN 16",
+          "pipe_class": "G16-VN",
+          "connection": "Ausblasemundstueck mit Regenschutzhaube & Vogelschutzgitter, Z = +3800 mm ueber OKF",
+          "coords_mm": [
+            9300,
+            -1250,
+            3800
+          ],
+          "notes": "Zwei getrennte Ausblasekamine (Schiene A bei Y=-1250, Schiene B bei Y=+1250); Ex-Zone 1/2 nach DVGW G 442"
+        },
+        {
+          "id": "TI-06",
+          "medium": "Kondensat-Ablass (geschlossene Entleerung)",
+          "DN": 25,
+          "PN": "PN 100",
+          "pipe_class": "G100-CS",
+          "connection": "Kugelhahn + Blindflansch / Schnellkupplung DN 25 fuer mobilen Sammelbehaelter an F-101 / F-201",
+          "coords_mm": [
+            2750,
+            -1650,
+            320
+          ],
+          "notes": "Manuelle diskontinuierliche Kondensatabfuhr (doppelte Absperrung Block & Bleed); kein dauerhafter Kanalanschluss"
+        },
+        {
+          "id": "TI-07",
+          "medium": "Elektro- & EMSR-Anschluss (230/400 V AC + 24 V DC / Signale)",
+          "DN": 0,
+          "PN": "-",
+          "pipe_class": "-",
+          "connection": "Ex-e/Ex-i Klemmkaesten JB-01 (Schiene A) & JB-02 (Schiene B) am Skid-Rand Sued-West",
+          "coords_mm": [
+            1900,
+            -2360,
+            1250
+          ],
+          "notes": "Werksseitig vorverdrahtet bis Skid-Klemmkasten; Verbindungskabel zum bauseitigen Schaltschrank (ausserhalb Ex-Zone)"
+        },
+        {
+          "id": "TI-08",
+          "medium": "Potentialausgleich / Erdung & Blitzschutz",
+          "DN": 0,
+          "PN": "-",
+          "pipe_class": "-",
+          "connection": "4 x Erdungsfahnen M12 (Edelstahl 1.4571) an den 4 Skidecken (je 2 pro Skid-Modul)",
+          "coords_mm": [
+            800,
+            -2450,
+            100
+          ],
+          "notes": "Anschluss an bauseitigen Fundamenterder (DIN EN 62305 / DIN VDE 0100-540 / TRBS 2153)"
+        }
+      ]
+    },
+    "loads_and_transport": {
+      "site_loads": {
+        "snow_sk_kN_m2": 2.81,
+        "snow_roof_skid_kN_m2": 2.25,
+        "wind_qp_kN_m2": 0.65,
+        "wind_horizontal_kN": 9.89,
+        "snow_total_foundation_kN": 191.3
+      },
+      "weights_kg": {
+        "module_A": {
+          "steel_frame": 4033,
+          "equipment_dry": 1930,
+          "valves": 1193,
+          "piping_and_emsr_dry": 1526,
+          "total_dry_transport": 8559,
+          "total_operating": 8889,
+          "total_hydrotest": 9394
+        },
+        "module_B": {
+          "steel_frame": 4033,
+          "equipment_dry": 1930,
+          "valves": 1193,
+          "piping_and_emsr_dry": 1441,
+          "total_dry_transport": 8468,
+          "total_operating": 8798,
+          "total_hydrotest": 9303
+        },
+        "loose_tiein_spools_dry": 2265,
+        "loose_tiein_spools_operating": 2305,
+        "plant_total_dry": 19292,
+        "plant_total_operating": 19992,
+        "plant_total_hydrotest": 21452
+      },
+      "transport_and_lifting": {
+        "concept": "Modulare 2-Skid-Teilung (Skid A + Skid B) + Loselieferung Sammler-/Erduebergangs-Spools",
+        "module_dims_LxWxH_mm": [
+          10000,
+          2400,
+          2150
+        ],
+        "stvzo_max_width_mm": 2550,
+        "width_compliant_standard_truck": true,
+        "max_module_transport_mass_kg": 8559,
+        "standard_truck_payload_kg": 24000,
+        "payload_compliant": true,
+        "trucks_required": "2 x Standard-Sattelzug (13,6 m, je 1 Skid-Modul inkl. Beipack Spools)",
+        "cog_module_A_X_mm": 5744.0,
+        "cog_offset_from_skid_center_mm": -56.0,
+        "lifting_lugs_per_module": 4,
+        "lug_design_force_kN": 34.1,
+        "lug_recommended_WLL_t": 3.5
+      },
+      "foundation_loads": {
+        "area_m2": 84.96,
+        "concrete_volume_m3": 43.4,
+        "concrete_self_weight_kN": 1085.0,
+        "skid_operating_weight_kN": 196.1,
+        "skid_hydrotest_weight_kN": 210.4,
+        "snow_load_kN": 191.3,
+        "soil_bearing_pressure_char_kN_m2": 17.3,
+        "typical_allowable_soil_kN_m2": 150.0,
+        "soil_bearing_ok": true,
+        "anchor_bolts": "16 x Schwerlastanker M20 (Edelstahl A4-70, 8 je Skid-Modul, z. B. Hilti HST3-R / HVU2)"
+      }
+    }
+  }
+}
