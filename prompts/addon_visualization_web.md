@@ -1,12 +1,12 @@
 # Post-Benchmark Add-on: Marketing-Visualisierung & Interaktive Web-Plattform
 
-> **Wichtige Regel (Benchmark-Integrität):** Dieser Prompt wird **erst nach Abschluss des Core-Benchmarks (`spec.md`)** ausgeführt. Die Dateien `08_report/metrics.json` und `08_report/report.md` bleiben **unverändert eingefroren**, damit Laufzeit und Fach-Scores des Core-Benchmarks nicht verfälscht werden.
+> **Wichtige Regel (Benchmark-Integrität):** Dieser Prompt wird **erst nach Abschluss des Basic-Engineering-Laufs (`spec.md`) und idealerweise nach der unabhängigen Judge-Bewertung (`eval/judge_prompt.md`)** auf `main` bzw. im archivierten Run-Ordner ausgeführt. Die ursprünglichen Engineering-Dokumente sowie `eval_metrics.json` / `08_report/metrics.json` bleiben **unverändert eingefroren**.
 
 ---
 
 ## Ziel
 
-Auf Basis der bereits erzeugten Core-Engineering-Artefakte (`01_auslegung/master_data.json`, `02_fliessbild/`, `04_cad_3d/`, `05_zeichnungen_2d/`, `06_isometrie/`, `07_listen/`, `08_report/`) eine präsentationsfähige **Marketing-Visualisierung** sowie eine eigenständige, auf GitHub Pages hostbare **Ergebnis- & 3D-Simulations-Webseite** erstellen.
+Auf Basis der bereits erzeugten Engineering-Artefakte (`01_auslegung/`, `02_fliessbild/`, `04_cad_3d/`, `05_zeichnungen_2d/`, `06_isometrie/`, `07_listen/`, `08_bericht/` bzw. `08_report/`) eine präsentationsfähige **Marketing-Visualisierung** sowie eine eigenständige, auf GitHub Pages hostbare **Ergebnis- & 3D-Simulations-Webseite** erstellen.
 
 ---
 
@@ -38,8 +38,8 @@ Die HTML-Seite muss **beide Bereiche** vollständig abdecken (Zero-Build-Step, d
   - 3D-CAD-Ansichten (`view_iso.png`, `view_front.png`, `view_top.png`)
 - **Engineering-Diagramme** (Thermodynamik / Joule-Thomson / Vorwärmleistung & Druckverlust / Massenverteilung, per `matplotlib` aus `01_auslegung/` erzeugt)
 - **Durchsuch- und filterbare Geräte-, Armaturen- & Rohrleitungsliste** (Gas + Warmwasser + W-SAV + Skid)
-- **Benchmark-Scorecard** aus `08_report/metrics.json` (100-Punkte-Rubrik + Compliance-/Effizienz-Kennzahlen)
-- **Direktlinks** zu allen 8 Core-Liefergegenständen sowie `← Alle Läufe`-Zurück-Link (`../../index.html`) zum Leaderboard.
+- **Benchmark-Scorecard** aus `eval_metrics.json` (v4.0 Blind Judge) bzw. `08_report/metrics.json` (v3.0) (100-Punkte-Rubrik + Compliance-/Effizienz-Kennzahlen)
+- **Direktlinks** zu allen Engineering-Liefergegenständen (inkl. ggf. ergänzter Angebotsunterlagen) sowie `← Alle Läufe`-Zurück-Link (`../../index.html`) zum Leaderboard.
 
 ---
 

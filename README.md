@@ -1,22 +1,24 @@
 # E2E AI-Engineering Benchmark – Gasdruckregelanlage (GDRA) Rinchnach
 
-[![Latest Score](https://img.shields.io/badge/Lauf%202%20Score-98%20%2F%20100-22c55e?style=for-the-badge)](runs/run-02-skid-v2/11_report/report.md)
-[![Spec Version](https://img.shields.io/badge/Core--Spec-v3.0%20(Domäne%20only%20%2B%20SCR%2FFPY)-f59e0b?style=for-the-badge)](spec.md)
+[![Latest Score](https://img.shields.io/badge/Lauf%203%20Score-96%20%2F%20100-22c55e?style=for-the-badge)](runs/run-03-core-v3/08_report/report.md)
+[![Spec Version](https://img.shields.io/badge/Spec-v4.0%20Blind%20Basic%20Engineering-f59e0b?style=for-the-badge)](spec.md)
 [![Standards](https://img.shields.io/badge/Normen-DVGW%20G%20491%20%7C%20EN%2013480%20%7C%20ISO%2010628--2-38bdf8?style=for-the-badge)](spec.md)
 [![GitHub Pages](https://img.shields.io/badge/Live%20Leaderboard-GitHub%20Pages-0d3b66?style=for-the-badge)](https://cloasdata.github.io/e2e-engineering-test/)
 
 > **Live-Leaderboard & interaktive 3D-Strömungssimulation (GitHub Pages):** https://cloasdata.github.io/e2e-engineering-test/
 
-![Marketing-Rendering GDRA Rinchnach (Lauf 1)](docs/runs/run-01-erstlauf/assets/marketing_iso.png)
+![Marketing-Rendering GDRA Rinchnach (Lauf 3)](docs/runs/run-03-core-v3/assets/gdra_marketing_iso.png)
 
 ## Überblick & Benchmark-Architektur
 
-Dieses Repository vergleicht vollständig autonome End-to-End-KI-Engineering-Durchläufe für eine **Gasdruckregelanlage (GDRA) Rinchnach (2 × 100 % Redundanz)** anhand einer verbindlichen 100-Punkte-Metrik.
+Dieses Repository vergleicht vollständig autonome End-to-End-KI-Engineering-Durchläufe für das **Basic Engineering einer Gasdruckregelanlage (GDRA) Rinchnach (2 × 100 % Redundanz, Skidbauweise)**.
 
-### Modularer Prompt-Aufbau ab v3.0 (Saubere Benchmark-Trennung)
-- **Core-Engineering-Benchmark ([`spec.md`](spec.md) – v3.0):** Enthält ausschließlich die **8 eigentlichen Engineering-Domänen-Aufgaben** (DVGW-Regelwerksrecherche, Realgas- & Warmwasser-Auslegung 90/70 °C + W-SAV, R&I-Fließbild, Komponentenrecherche, 3D-Skid-CAD, 2D-Draufsicht, Rohrisometrie, Excel-Listen) und **stoppt direkt nach `08_report/report.md` & `metrics.json`** (erweitert um branchenübliche Metriken: *Specification Compliance Rate*, *Binary Functional Pass*, *First-Pass Yield*, *Tool-Call- & Error-Recovery-Rate*, *Quellen-Grounding*).
-- **Post-Benchmark Visualisierung & Website ([`prompts/addon_visualization_web.md`](prompts/addon_visualization_web.md)):** Optional nach dem eingefrorenen Benchmark-Report – erzeugt Marketing-Rendering, vollständige Ergebnis-Galerie & Three.js 3D-Strömungssimulation inkl. Regler-Stellverhalten (`PCV`), ohne die Benchmark-Laufzeit oder Domänen-Scores zu beeinflussen.
-- **Optionaler 3D-Druck ([`prompts/addon_3d_print.md`](prompts/addon_3d_print.md)):** Nur auf expliziten Nutzer-Prompt – DfAM-Aufbereitung & Headless-Slicing per OrcaSlicer CLI (Anycubic Chiron).
+### Verblindete Architektur ab v4.0 (Blind Execution + External Judge)
+- **Verblindete Aufgabenstellung ([`spec.md`](spec.md) – v4.0):** Formuliert als realistisches **Basic-Engineering-Lastenheft / Angebotsgrundlage für einen Anlagenbauer** – vollständig **ohne** Erwähnung von Benchmark, Clean-Room, Scores oder Metriken. Der Dokumentenkernumfang ist ausdrücklich **erweiterbar**, sodass getestet wird, ob der Agent aus Sicht eines Anlagenbauers fehlende angebotsrelevante Unterlagen (z. B. Lieferabgrenzungsmatrix, Tie-in-/Schnittstellenliste, Rohrklassen, Fundamentlasten, EMSR-/FAT-Anforderungen) eigenständig erkennt und ergänzt.
+- **Unabhängige Bewertung ([`eval/`](eval/) – nur auf `main`):** Deterministisches Prüfskript ([`eval/verify_run.py`](eval/verify_run.py)) + externer **Blind-Judge-Prompt ([`eval/judge_prompt.md`](eval/judge_prompt.md))**, der erst nach Abschluss eines Laufs in einer separaten Session die 12 Gate-Constraints (`C01`–`C12`), Angebotsreife und 100-Punkte-Rubrik objektiv bewertet (`eval_metrics.json`, `"evaluator": "independent_judge"`).
+- **Post-Benchmark Add-ons ([`prompts/`](prompts/) – nur auf `main`):**
+  - [`prompts/addon_visualization_web.md`](prompts/addon_visualization_web.md) – Marketing-Rendering, Ergebnis-Galerie & Three.js 3D-Strömungssimulation inkl. Regler-Stellverhalten (`PCV`).
+  - [`prompts/addon_3d_print.md`](prompts/addon_3d_print.md) – Optionale DfAM-Aufbereitung & Headless-Slicing per OrcaSlicer CLI (Anycubic Chiron).
 
 ---
 
@@ -30,34 +32,38 @@ Dieses Repository vergleicht vollständig autonome End-to-End-KI-Engineering-Dur
 
 ---
 
-## Clean-Room-Workflow für neue Läufe (Option A)
+## Verblindeter Clean-Room-Workflow für neue Läufe
 
-Um sicherzustellen, dass ein neuer Lauf **keine alten Ergebnisse sieht** (Clean Room), nutzt das Repository einen isolierten `template`-Branch (enthält ausschließlich `spec.md`, `.gitignore` und `requirements.txt`):
+Der isolierte `template`-Branch enthält **ausschließlich** `spec.md`, `.gitignore` und `requirements.txt` (keine `eval/`-Dateien, keine `prompts/`, keine alten Läufe). Die Laufzeit wird extern im Temp-Verzeichnis mitgeschnitten:
 
 ```powershell
-# 1. Clean-Room-Branch ab 'template' anlegen (synchronisiert automatisch aktuelle spec.md):
-.\scripts\start_run.ps1 -RunId "run-02-skid-v2"
+# 1. Verblindeten Clean-Room-Branch ab 'template' anlegen & externen Timer starten:
+.\scripts\start_run.ps1 -RunId "run-04-blind-v4"
 
-# 2. Antigravity neu starten (lädt alle 6 MCP-Server & PATH) und NEUE Konversation öffnen:
-#    Prompt: "Lies spec.md und führe den Lauf durch."
+# 2. NEUE KI-Konversation öffnen (Antigravity oder Hermes Agent) mit neutralem Auftrag:
+#    Prompt: "Lies spec.md und erstelle die Basic-Engineering-Unterlagen als Angebotsgrundlage für die GDRA Rinchnach."
 
 # 3. Nach Abschluss auf dem Run-Branch committen, auf 'main' wechseln und archivieren:
 git add -A
-git commit -m "Complete benchmark run run-02-skid-v2"
+git commit -m "Complete run-04-blind-v4"
 git checkout main
-.\scripts\archive_run.ps1 -RunId "run-02-skid-v2"
-git add -A
-git commit -m "Archive benchmark run run-02-skid-v2"
-git push -u origin main
+.\scripts\archive_run.ps1 -RunId "run-04-blind-v4"
+
+# 4. Unabhängigen Judge in neuer Session auf 'main' ausführen:
+#    Prompt: "Führe eval/judge_prompt.md für runs/run-04-blind-v4 aus."
+
+# 5. Leaderboard (docs/runs.json) aus eval_metrics.json aktualisieren:
+.\scripts\archive_run.ps1 -RunId "run-04-blind-v4" -MetricsOnly
 ```
 
 ---
 
 ## Repository-Struktur (`main`)
 
-- [`spec.md`](spec.md) – Fokussierter Core-Engineering-Benchmark (v3.0, Stopp nach `08_report/`)
-- [`prompts/`](prompts/) – Optionale Post-Benchmark-Prompts ([`addon_visualization_web.md`](prompts/addon_visualization_web.md), [`addon_3d_print.md`](prompts/addon_3d_print.md))
-- [`runs/`](runs/) – Archivierte Einzelläufe (`runs/run-01-erstlauf/`, `runs/run-02-skid-v2/`, …)
-- [`docs/`](docs/) – GitHub Pages: Benchmark-Leaderboard ([`docs/index.html`](docs/index.html)) + Detail- & 3D-Simulationsseiten unter [`docs/runs/`](docs/runs/)
+- [`spec.md`](spec.md) – Verblindete Basic-Engineering-Aufgabenstellung (v4.0, Angebotsgrundlage für Anlagenbauer)
+- [`eval/`](eval/) – Externes Evaluations-Framework ([`verify_run.py`](eval/verify_run.py), [`judge_prompt.md`](eval/judge_prompt.md)) – nie im `template`-Branch
+- [`prompts/`](prompts/) – Optionale Post-Run-Prompts ([`addon_visualization_web.md`](prompts/addon_visualization_web.md), [`addon_3d_print.md`](prompts/addon_3d_print.md)) – nie im `template`-Branch
+- [`runs/`](runs/) – Archivierte Einzelläufe (`runs/run-01-erstlauf/`, `runs/run-02-skid-v2/`, `runs/run-03-core-v3/`, …)
+- [`docs/`](docs/) – GitHub Pages: Leaderboard ([`docs/index.html`](docs/index.html)) + Detail- & 3D-Simulationsseiten unter [`docs/runs/`](docs/runs/)
 - [`scripts/`](scripts/) – Automatisierungsskripte [`start_run.ps1`](scripts/start_run.ps1) und [`archive_run.ps1`](scripts/archive_run.ps1)
 - [`requirements.txt`](requirements.txt) – Reproduzierbare Python-3.14-Umgebung (`thermo`, `fluids`, `CoolProp`, `openpyxl`, `ezdxf`, `matplotlib`, `pymupdf`, `trimesh`)
