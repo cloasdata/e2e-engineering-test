@@ -92,8 +92,8 @@
                    },
         "highlights":  "Erster 100 % verblindeter Lauf (v4.0) mit unabhängigem Judge (84/100, 12/12 Gates PASS, ready_with_minor_clarifications): R&I als DWG+PDF (CADCraft, kein SVG), 5 proaktive Angebotsdokumente (09_angebotsunterlagen/), 63/63 3D-Körper (0 Kollisionen), 139 Excel-Formeln (0 Fehler).",
         "tooling":  "SolidCraft, CADCraft, GridCraft",
-        "page_url":  "https://github.com/cloasdata/e2e-engineering-test/tree/main/runs/run-04-blind-v4",
+        "page_url":  "runs/run-04-blind-v4/index.html",
         "repo_path":  "runs/run-04-blind-v4",
-        "thumb":  "runs/run-04-blind-v4/assets/iso.png"
+        "thumb":  "runs/run-04-blind-v4/assets/gdra_marketing_iso.png"
     }
 ]
