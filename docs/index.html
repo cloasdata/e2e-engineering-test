@@ -139,18 +139,21 @@
     </section>
 
     <section>
-      <h2>Workflow für den nächsten Clean-Room-Lauf (Option A)</h2>
+      <h2>Workflow für den nächsten verblindeten Clean-Room-Lauf (v4.0)</h2>
       <div class="workflow-box">
         <p style="color:var(--muted);font-size:0.92rem">
-          Jeder neue Benchmark-Lauf startet isoliert vom <code>template</code>-Branch (enthält ausschließlich <code>spec.md</code> v2.0, <code>.gitignore</code> und <code>requirements.txt</code> – keine alten Ergebnisse) in einer neuen Konversation und wird anschließend per Skript nach <code>runs/&lt;run-id&gt;/</code> und <code>docs/runs/&lt;run-id&gt;/</code> archiviert:
+          Jeder neue Lauf startet 100 % verblindet vom <code>template</code>-Branch (enthält ausschließlich <code>spec.md</code> v4.0, <code>.gitignore</code> und <code>requirements.txt</code> – keine Metriken, keine alten Ergebnisse) in einer neuen Konversation und wird anschließend durch einen unabhängigen Judge (<code>eval/judge_prompt.md</code>) auf <code>main</code> bewertet:
         </p>
-        <pre><code># 1. Sauberen Clean-Room-Branch ab 'template' starten:
-.\scripts\start_run.ps1 -RunId "run-02-skid-v2"
+        <pre><code># 1. Verblindeten Clean-Room-Branch ab 'template' starten:
+.\scripts\start_run.ps1 -RunId "run-04-blind-v4"
 
-# 2. Neue KI-Konversation öffnen -> "Lies spec.md und führe den Lauf durch."
+# 2. Neue KI-Konversation öffnen -> "Lies spec.md und erstelle die Basic-Engineering-Unterlagen als Angebotsgrundlage für die GDRA Rinchnach."
 
-# 3. Nach Abschluss auf main archivieren &amp; Leaderboard aktualisieren:
-.\scripts\archive_run.ps1 -RunId "run-02-skid-v2"</code></pre>
+# 3. Nach Abschluss committen, auf main archivieren &amp; unabhängigen Judge starten:
+git add -A; git commit -m "Complete run-04-blind-v4"; git checkout main
+.\scripts\archive_run.ps1 -RunId "run-04-blind-v4"
+# -> Neue Session: "Führe eval/judge_prompt.md für runs/run-04-blind-v4 aus."
+.\scripts\archive_run.ps1 -RunId "run-04-blind-v4" -MetricsOnly</code></pre>
       </div>
     </section>
   </main>
@@ -190,14 +193,15 @@
             <div class="run-meta">
               <span class="pill mono">${r.run_id}</span>
               <span class="pill">Spec v${r.spec_version}</span>
+              <span class="pill">${r.evaluator === 'independent_judge' ? 'Blind Judge' : 'Self-Scored'}</span>
               <span class="pill">${r.date}</span>
-              <span class="pill">${r.duration_minutes} Min · ${r.clarifications} Rückfr.</span>
+              <span class="pill">${r.duration_minutes ? r.duration_minutes + ' Min' : 'Dauer k. A.'} · ${r.clarifications} Rückfr.</span>
             </div>
             <h3 style="font-size:1.08rem">${r.title}</h3>
             <p style="font-size:0.86rem;color:var(--muted)">${r.highlights}</p>
             <div style="font-size:0.78rem;color:#7dd3fc">Tooling: ${r.tooling}</div>
             <div class="run-actions">
-              <a class="btn btn-primary" href="${r.page_url}">Dashboard &amp; 3D-Sim öffnen</a>
+              <a class="btn btn-primary" href="${r.page_url}">${r.page_url.endsWith('.html') ? 'Dashboard &amp; 3D-Sim öffnen' : 'Ergebnisse öffnen ↗'}</a>
               <a class="btn" href="https://github.com/cloasdata/e2e-engineering-test/tree/main/${r.repo_path}" target="_blank">Dateien ↗</a>
             </div>
           </div>
@@ -218,7 +222,7 @@
           <td class="num">${r.spec_compliance_pct != null ? r.spec_compliance_pct + '%' : '—'}</td>
           <td class="mono" style="font-size:0.78rem">${r.first_pass_yield_pct != null ? r.first_pass_yield_pct + '%' : '—'}${r.tool_calls_total != null ? ' / ' + r.tool_calls_total : ''}</td>
           <td class="num" style="color:var(--green)">${r.total_score} / 100</td>
-          <td class="mono">${r.duration_minutes} m</td>
+          <td class="mono">${r.duration_minutes ? r.duration_minutes + ' m' : '—'}</td>
           <td><a href="${r.page_url}">Öffnen →</a></td>
         </tr>
       `).join('');

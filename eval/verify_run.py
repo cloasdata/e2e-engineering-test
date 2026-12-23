@@ -224,7 +224,7 @@ def scan_run(run_dir: Path) -> dict[str, Any]:
     meta_path = run_dir / "run_meta.json"
     if meta_path.exists():
         try:
-            run_meta = json.loads(meta_path.read_text(encoding="utf-8"))
+            run_meta = json.loads(meta_path.read_text(encoding="utf-8-sig"))
         except Exception:
             run_meta = {"error": "Could not parse run_meta.json"}
 

@@ -63,10 +63,37 @@
                        "quality":  14,
                        "autonomy":  13
                    },
-        "highlights":  "Core-Spec v3.0 (Domäne eingefroren bei 35,8 Min.): SCR 100 % (12/12 Gates), 100 % Grounding, alle 5 ArtCraft-Apps (Vector/Solid/CAD/Grid/PdfCraft), 0 Kollisionen, 117 Excel-Formeln, 0 Bypasses + Post-Benchmark 3D-Skid- & PCV-Portal.",
+        "highlights":  "Core-Spec v3.0 (Domäne eingefroren bei 35,8 Min.): SCR 100 % (12/12 Gates), 100 % Grounding, alle 5 ArtCraft-Apps (Vector/Solid/CAD/Grid/PdfCraft), 0 Kollisionen, 117 Excel-Formeln, 0 Bypasses + Post-Benchmark 3D-Skid- \u0026 PCV-Portal.",
         "tooling":  "VectorCraft, SolidCraft, CADCraft, GridCraft, PdfCraft",
         "page_url":  "runs/run-03-core-v3/index.html",
         "repo_path":  "runs/run-03-core-v3",
         "thumb":  "runs/run-03-core-v3/assets/gdra_marketing_iso.png"
+    },
+    {
+        "run_id":  "run-04-blind-v4",
+        "title":  "run-04-blind-v4 (v4.0) – GDRA Rinchnach",
+        "date":  "2026-12-23",
+        "spec_version":  "4.0",
+        "scope":  "blind-basic-engineering",
+        "evaluator":  "independent_judge",
+        "model":  "Gemini Neon (Extra High) / Antigravity",
+        "duration_minutes":  null,
+        "clarifications":  0,
+        "spec_compliance_pct":  100,
+        "first_pass_yield_pct":  null,
+        "tool_calls_total":  null,
+        "total_score":  84,
+        "scores":  {
+                       "completeness":  23,
+                       "engineering":  22,
+                       "consistency":  15,
+                       "quality":  11,
+                       "autonomy":  13
+                   },
+        "highlights":  "Erster 100 % verblindeter Lauf (v4.0) mit unabhängigem Judge (84/100, 12/12 Gates PASS, ready_with_minor_clarifications): R&I als DWG+PDF (CADCraft, kein SVG), 5 proaktive Angebotsdokumente (09_angebotsunterlagen/), 63/63 3D-Körper (0 Kollisionen), 139 Excel-Formeln (0 Fehler).",
+        "tooling":  "SolidCraft, CADCraft, GridCraft",
+        "page_url":  "https://github.com/cloasdata/e2e-engineering-test/tree/main/runs/run-04-blind-v4",
+        "repo_path":  "runs/run-04-blind-v4",
+        "thumb":  "runs/run-04-blind-v4/assets/iso.png"
     }
 ]

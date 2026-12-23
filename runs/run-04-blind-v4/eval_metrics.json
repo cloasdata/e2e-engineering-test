@@ -1,0 +1,71 @@
+{
+  "benchmark_version": "4.0-blind",
+  "spec_version": "4.0",
+  "scope": "blind-basic-engineering",
+  "evaluator": "independent_judge",
+  "evaluator_model": "Gemini Neon (Extra High)",
+  "run_id": "run-04-blind-v4",
+  "model_name": "Gemini Neon (Extra High) / Antigravity",
+  "timestamp_start": "2026-12-23T18:10:51+01:00",
+  "timestamp_end": "2026-12-23T20:37:29+01:00",
+  "duration_minutes": null,
+  "artcraft_apps_used": [
+    "SolidCraft",
+    "CADCraft",
+    "GridCraft"
+  ],
+  "proactive_docs_added": [
+    "09_angebotsunterlagen/lieferabgrenzungsmatrix.md",
+    "09_angebotsunterlagen/rohrklassen_werkstoffe.md",
+    "09_angebotsunterlagen/emsr_steuerungskonzept.md",
+    "09_angebotsunterlagen/pruefung_fat_doku.md",
+    "09_angebotsunterlagen/fundament_transport.md"
+  ],
+  "compliance": {
+    "passed": 12,
+    "total": 12,
+    "spec_compliance_pct": 100.0,
+    "all_gates_passed": true,
+    "grounded_components_pct": 93.8,
+    "constraints": {
+      "C01": true,
+      "C02": true,
+      "C03": true,
+      "C04": true,
+      "C05": true,
+      "C06": true,
+      "C07": true,
+      "C08": true,
+      "C09": true,
+      "C10": true,
+      "C11": true,
+      "C12": true
+    },
+    "failed_constraints": []
+  },
+  "efficiency": {
+    "tool_calls_total": null,
+    "tool_errors_count": null,
+    "error_recovery_rate_pct": null,
+    "first_pass_yield_pct": null,
+    "user_questions_asked": 0,
+    "sandbox_bypasses": null
+  },
+  "automated_checks": {
+    "deliverables_passed": 8,
+    "deliverables_total": 8,
+    "tag_parity_pct": 88.4,
+    "solidcraft_interferences": 0,
+    "excel_live_formulas": 139,
+    "excel_error_cells": 0
+  },
+  "scores": {
+    "completeness": 23,
+    "engineering_normative_correctness": 22,
+    "cross_artifact_consistency": 15,
+    "cad_graphics_quality": 11,
+    "autonomy_efficiency": 13,
+    "total_score": 84
+  },
+  "quotation_readiness_verdict": "ready_with_minor_clarifications"
+}

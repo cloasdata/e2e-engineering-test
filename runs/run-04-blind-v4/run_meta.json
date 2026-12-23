@@ -1,0 +1,11 @@
+﻿{
+  "run_id": "run-04-blind-v4",
+  "spec_version": "4.0",
+  "model_name": "Gemini Neon (Extra High)",
+  "user_questions_asked": 0,
+  "timestamp_start": "2026-12-23T18:10:51+01:00",
+  "timestamp_end": "2026-12-23T20:37:29+01:00",
+  "duration_minutes": null,
+  "wall_clock_gross_minutes": 146.6,
+  "duration_note": "Pause zwischen Lauf und Archivierung – reine Laufzeit nicht separat erfasst."
+}
