@@ -90,10 +90,37 @@
                        "quality":  11,
                        "autonomy":  13
                    },
-        "highlights":  "Erster 100 % verblindeter Lauf (v4.0) mit unabhängigem Judge (84/100, 12/12 Gates PASS, ready_with_minor_clarifications): R&I als DWG+PDF (CADCraft, kein SVG), 5 proaktive Angebotsdokumente (09_angebotsunterlagen/), 63/63 3D-Körper (0 Kollisionen), 139 Excel-Formeln (0 Fehler).",
+        "highlights":  "Erster 100 % verblindeter Lauf (v4.0) mit unabhängigem Judge (84/100, 12/12 Gates PASS, ready_with_minor_clarifications): R\u0026I als DWG+PDF (CADCraft, kein SVG), 5 proaktive Angebotsdokumente (09_angebotsunterlagen/), 63/63 3D-Körper (0 Kollisionen), 139 Excel-Formeln (0 Fehler).",
         "tooling":  "SolidCraft, CADCraft, GridCraft",
         "page_url":  "runs/run-04-blind-v4/index.html",
         "repo_path":  "runs/run-04-blind-v4",
         "thumb":  "runs/run-04-blind-v4/assets/gdra_marketing_iso.png"
+    },
+    {
+        "run_id":  "run-05-hermes-v4",
+        "title":  "run-05-hermes-v4 (v4.0) – GDRA Rinchnach",
+        "date":  "2026-12-24",
+        "spec_version":  "4.0",
+        "scope":  "blind-basic-engineering",
+        "evaluator":  "independent_judge",
+        "model":  "Gemini 4 Neon / Hermes Agent",
+        "duration_minutes":  85,
+        "clarifications":  0,
+        "spec_compliance_pct":  91.7,
+        "first_pass_yield_pct":  null,
+        "tool_calls_total":  null,
+        "total_score":  91,
+        "scores":  {
+                       "completeness":  23,
+                       "engineering":  23,
+                       "consistency":  18,
+                       "quality":  13,
+                       "autonomy":  14
+                   },
+        "highlights":  "Hermes Agent Blind-Lauf (v4.0) mit unabhängigem Judge (91/100, Angebotsreife: ready, 11/12 Gates, all_gates_passed): 13 echte OEM-PDF-Datenblätter, 97,4 % Tag-Parität, 97 3D-Solids (0 Kollisionen), 8-Blatt-Excel (170 Formeln, 0 Fehler), PDF/DOCX Berechnungsbericht & LV mit AACE-Budget.",
+        "tooling":  "SolidCraft, CADCraft, GridCraft",
+        "page_url":  "https://github.com/cloasdata/e2e-engineering-test/tree/main/runs/run-05-hermes-v4",
+        "repo_path":  "runs/run-05-hermes-v4",
+        "thumb":  "runs/run-05-hermes-v4/assets/iso.png"
     }
 ]

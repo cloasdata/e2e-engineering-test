@@ -206,14 +206,14 @@ def scan_run(run_dir: Path) -> dict[str, Any]:
         return False
 
     core_presence = {
-        "01_auslegung_docs_and_calc": has_any({".md"}, "01_") and has_any({".py"}, "01_"),
+        "01_auslegung_docs_and_calc": has_any({".md", ".pdf", ".docx"}, "01_") and has_any({".py"}, "01_"),
         "02_fliessbild_dwg_and_pdf": has_any({".dwg"}, "02_") and has_any({".pdf"}, "02_"),
-        "03_komponenten_md": has_any({".md"}, "03_"),
+        "03_komponenten_docs": has_any({".md", ".pdf", ".docx"}, "03_"),
         "04_cad_3d_step_and_views": has_any({".step", ".stp"}, "04_") and has_any({".png", ".jpg"}, "04_"),
         "05_zeichnungen_2d_dwg_and_pdf": has_any({".dwg"}, "05_") and has_any({".pdf"}, "05_"),
         "06_isometrie_dwg_and_pdf": has_any({".dwg"}, "06_") and has_any({".pdf"}, "06_"),
         "07_listen_xlsx": has_any({".xlsx"}, "07_"),
-        "08_report_md": has_any({".md"}, "08_"),
+        "08_report_doc": has_any({".md", ".pdf", ".docx"}, "08_"),
     }
 
     total_excel_formulas = sum(r.get("live_formulas", 0) for r in excel_reports)

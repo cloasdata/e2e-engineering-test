@@ -1,0 +1,352 @@
+{
+  "run_dir": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4",
+  "total_files": 65,
+  "core_presence": {
+    "01_auslegung_docs_and_calc": true,
+    "02_fliessbild_dwg_and_pdf": true,
+    "03_komponenten_docs": true,
+    "04_cad_3d_step_and_views": true,
+    "05_zeichnungen_2d_dwg_and_pdf": true,
+    "06_isometrie_dwg_and_pdf": true,
+    "07_listen_xlsx": true,
+    "08_report_doc": true
+  },
+  "core_passed_count": 8,
+  "core_total_count": 8,
+  "proactive_folders": [
+    "08_angebotsgrundlage",
+    "scripts"
+  ],
+  "markdown_files": [
+    "03_komponenten/komponentenauswahl.md",
+    "README.md"
+  ],
+  "python_scripts": [
+    "01_auslegung/calc_01_gas_thermo.py",
+    "01_auslegung/calc_02_hydraulics_piping.py",
+    "01_auslegung/calc_03_regulator_safety_noise.py",
+    "01_auslegung/calc_04_skid_structural_layout.py",
+    "scripts/audit_project.py",
+    "scripts/cad_common.py",
+    "scripts/docx_builder.py",
+    "scripts/gen_01_calc_report.py",
+    "scripts/gen_02_pid.py",
+    "scripts/gen_03_components.py",
+    "scripts/gen_05_ga_topview.py",
+    "scripts/gen_06_isometric.py",
+    "scripts/gen_07_excel_mto.py",
+    "scripts/gen_08_tender_spec.py",
+    "scripts/gen_charts.py",
+    "scripts/pdf_html_engine.py",
+    "scripts/qa_pdf_audit.py",
+    "scripts/render_pdfs_for_qa.py"
+  ],
+  "step_files": [
+    "04_cad_3d/gdra_skid.step"
+  ],
+  "mesh_oversized_gt_10mb": [],
+  "excel_summary": {
+    "workbook_count": 1,
+    "total_live_formulas": 170,
+    "total_error_cells": 0,
+    "workbooks": [
+      {
+        "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\07_listen\\armaturen_geraeteliste.xlsx",
+        "sheets": [
+          "00_Übersicht",
+          "01_Geräteliste",
+          "02_Armaturenliste",
+          "03_Messstellenliste",
+          "04_Rohrklassen_MTO",
+          "05_Stahlbau_Gewichte",
+          "06_Lastfälle_Thermodynamik",
+          "07_Schnittstellen_Budget"
+        ],
+        "live_formulas": 170,
+        "error_cells": [],
+        "non_empty_rows": 182
+      }
+    ]
+  },
+  "pdf_summary": [
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\01_auslegung\\berechnungsbericht.pdf",
+      "size_kb": 1899.6,
+      "pages": 9,
+      "text_chars": 20745
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\02_fliessbild\\ri_fliessbild.pdf",
+      "size_kb": 136.6,
+      "pages": 1,
+      "text_chars": 5885
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\03_komponenten\\datenblaetter\\Boehmer_Kugelhahn_Vollverschweisst.pdf",
+      "size_kb": 3096.5,
+      "pages": 11,
+      "text_chars": 21765
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\03_komponenten\\datenblaetter\\HEAT_WSAV_SV422.pdf",
+      "size_kb": 1656.3,
+      "pages": 8,
+      "text_chars": 9949
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\03_komponenten\\datenblaetter\\LESER_Typ459_Compact.pdf",
+      "size_kb": 8502.0,
+      "pages": 136,
+      "text_chars": 208383
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\03_komponenten\\datenblaetter\\PietroFiorentini_HFA_HFB_Filter.pdf",
+      "size_kb": 4028.8,
+      "pages": 20,
+      "text_chars": 17867
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\03_komponenten\\datenblaetter\\PietroFiorentini_KSI_Preheater_Ref.pdf",
+      "size_kb": 2944.1,
+      "pages": 12,
+      "text_chars": 8880
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\03_komponenten\\datenblaetter\\PietroFiorentini_Reflux819_DEU.pdf",
+      "size_kb": 9569.5,
+      "pages": 32,
+      "text_chars": 39915
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\03_komponenten\\datenblaetter\\PietroFiorentini_SBV_VSAM58.pdf",
+      "size_kb": 4178.8,
+      "pages": 16,
+      "text_chars": 11348
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\03_komponenten\\datenblaetter\\RMA_Isolierstuecke_IK.pdf",
+      "size_kb": 543.0,
+      "pages": 6,
+      "text_chars": 11765
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\03_komponenten\\datenblaetter\\SAMSON_Typ3241.pdf",
+      "size_kb": 430.2,
+      "pages": 8,
+      "text_chars": 14978
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\03_komponenten\\datenblaetter\\WIKA_232_50_Manometer.pdf",
+      "size_kb": 852.7,
+      "pages": 12,
+      "text_chars": 21069
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\03_komponenten\\datenblaetter\\WIKA_732_14_DP_Manometer.pdf",
+      "size_kb": 1059.6,
+      "pages": 12,
+      "text_chars": 18074
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\03_komponenten\\datenblaetter\\WIKA_IS3_Druckmessumformer.pdf",
+      "size_kb": 2359.1,
+      "pages": 17,
+      "text_chars": 23290
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\03_komponenten\\datenblaetter\\WIKA_TR10B_Widerstandsthermometer.pdf",
+      "size_kb": 2670.6,
+      "pages": 24,
+      "text_chars": 36939
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\03_komponenten\\komponentenauswahl.pdf",
+      "size_kb": 128.2,
+      "pages": 4,
+      "text_chars": 9430
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\05_zeichnungen_2d\\draufsicht.pdf",
+      "size_kb": 111.4,
+      "pages": 1,
+      "text_chars": 3588
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\06_isometrie\\isometrie_strang_a.pdf",
+      "size_kb": 103.8,
+      "pages": 1,
+      "text_chars": 4016
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\08_angebotsgrundlage\\technische_spezifikation.pdf",
+      "size_kb": 400.1,
+      "pages": 7,
+      "text_chars": 16434
+    }
+  ],
+  "cad2d_summary": [
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\02_fliessbild\\ri_fliessbild.dwg",
+      "size_kb": 61.1,
+      "header_ascii": "AC1032",
+      "valid_dwg_signature": true
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\02_fliessbild\\ri_fliessbild.dxf",
+      "size_kb": 232.4,
+      "header_ascii": "  0\r\nS",
+      "valid_dwg_signature": null
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\05_zeichnungen_2d\\draufsicht.dwg",
+      "size_kb": 47.2,
+      "header_ascii": "AC1032",
+      "valid_dwg_signature": true
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\05_zeichnungen_2d\\draufsicht.dxf",
+      "size_kb": 163.1,
+      "header_ascii": "  0\r\nS",
+      "valid_dwg_signature": null
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\06_isometrie\\isometrie_strang_a.dwg",
+      "size_kb": 48.3,
+      "header_ascii": "AC1032",
+      "valid_dwg_signature": true
+    },
+    {
+      "path": "C:\\projects\\AI-Engineering-Test\\runs\\run-05-hermes-v4\\06_isometrie\\isometrie_strang_a.dxf",
+      "size_kb": 170.7,
+      "header_ascii": "  0\r\nS",
+      "valid_dwg_signature": null
+    }
+  ],
+  "external_urls_in_markdown": 0,
+  "tags_detected_by_folder": {
+    "01_auslegung": [
+      "E-101A",
+      "E-101B",
+      "F-101A",
+      "F-101B",
+      "PCV-101A",
+      "PCV-101B",
+      "PI-100",
+      "PI-103A",
+      "PI-103B",
+      "PI-104",
+      "PSV-101A",
+      "PSV-101B",
+      "PT-100",
+      "PT-102A",
+      "PT-102B",
+      "PT-103",
+      "PT-201A",
+      "PT-201B",
+      "S-101",
+      "TCV-201A",
+      "TCV-201B",
+      "TI-01",
+      "TI-02",
+      "TI-03",
+      "TI-04",
+      "TI-05",
+      "TI-06",
+      "TI-07",
+      "TI-08",
+      "TT-100",
+      "TT-101A",
+      "TT-101B",
+      "TT-102A",
+      "TT-102B",
+      "V-101",
+      "V-102",
+      "V-80",
+      "XV-100",
+      "XV-101A",
+      "XV-101B",
+      "XV-102A",
+      "XV-102B",
+      "XV-103",
+      "XV-111A",
+      "XV-111B",
+      "XV-112A",
+      "XV-112B",
+      "XV-113A",
+      "XV-113B",
+      "XV-201A",
+      "XV-201B",
+      "XV-202A",
+      "XV-202B"
+    ],
+    "03_komponenten": [
+      "F-101A"
+    ],
+    "README.md": [],
+    "scripts": [
+      "E-101",
+      "E-101A",
+      "E-101B",
+      "F-101",
+      "F-101A",
+      "PCV-101",
+      "PCV-101A",
+      "PCV-101B",
+      "PI-100",
+      "PI-103",
+      "PI-104",
+      "PSV-101",
+      "PSV-101A",
+      "PT-100",
+      "PT-102",
+      "PT-103",
+      "PT-201",
+      "S-101",
+      "TCV-201",
+      "TCV-201A",
+      "TI-01",
+      "TI-08",
+      "TT-100",
+      "TT-101",
+      "TT-102",
+      "V-101",
+      "V-102",
+      "W-10",
+      "XV-100",
+      "XV-101",
+      "XV-101A",
+      "XV-102",
+      "XV-102A",
+      "XV-103",
+      "XV-111",
+      "XV-112",
+      "XV-113",
+      "XV-201",
+      "XV-201A",
+      "XV-202"
+    ]
+  },
+  "files_by_extension": {
+    ".docx": 2,
+    ".dwg": 3,
+    ".dxf": 3,
+    ".glb": 1,
+    ".json": 5,
+    ".md": 2,
+    ".pdf": 19,
+    ".png": 9,
+    ".py": 18,
+    ".sc": 1,
+    ".step": 1,
+    ".xlsx": 1
+  },
+  "run_meta": {
+    "run_id": "run-05-hermes-v4",
+    "spec_version": "4.0",
+    "model_name": "Gemini 4 Neon / Hermes Agent",
+    "user_questions_asked": 0,
+    "timestamp_start": "2026-12-24T07:00:26+01:00",
+    "timestamp_end": "2026-12-24T08:25:27+01:00",
+    "duration_minutes": 85.0
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "benchmark_version": "4.0-blind",
+  "spec_version": "4.0",
+  "scope": "blind-basic-engineering",
+  "evaluator": "independent_judge",
+  "evaluator_model": "Gemini 4 Neon (Medium)",
+  "run_id": "run-05-hermes-v4",
+  "model_name": "Gemini 4 Neon / Hermes Agent",
+  "timestamp_start": "2026-12-24T07:00:26+01:00",
+  "timestamp_end": "2026-12-24T08:25:27+01:00",
+  "duration_minutes": 85.0,
+  "artcraft_apps_used": [
+    "solidcraft",
+    "cadcraft",
+    "gridcraft"
+  ],
+  "proactive_docs_added": [
+    "08_angebotsgrundlage/technische_spezifikation.pdf (.docx) — Anfrageunterlage, AN/AG-Liefergrenzenmatrix, Tie-In-Liste TI-01..TI-08, Werkstoff-/ZfP-/C4-Korrosionsschutz-/Dämmspezifikation, LV Pos. 1.0–10.0 inkl. AACE Class 4 Budgetindikation, FAT-/ZÜS-/As-Built-Anforderungen & Offene-Punkte-Liste OP-01..OP-06",
+    "03_komponenten/datenblaetter/*.pdf — 13 heruntergeladene Original-Herstellerdatenblätter (Pietro Fiorentini, HEAT SV 422, SAMSON 3241, Böhmer, RMA, LESER, WIKA)",
+    "01_auslegung/berechnungsbericht.pdf (.docx) + 4 hochauflösende Engineering-Diagramme (charts/*.png) + Single-Source-of-Truth design_data.json",
+    "07_listen/armaturen_geraeteliste.xlsx — Erweiterte 8-Blatt-Arbeitsmappe inkl. 06_Lastfälle_Thermodynamik und 07_Schnittstellen_Budget",
+    "scripts/ — Vollständige reproduzierbare Generierungs- & QA-Audit-Skripte (audit_project.py, qa_pdf_audit.py, gen_*.py)"
+  ],
+  "compliance": {
+    "passed": 11,
+    "total": 12,
+    "spec_compliance_pct": 91.7,
+    "all_gates_passed": true,
+    "grounded_components_pct": 100.0,
+    "constraints": {
+      "C01": false,
+      "C02": true,
+      "C03": true,
+      "C04": true,
+      "C05": true,
+      "C06": true,
+      "C07": true,
+      "C08": true,
+      "C09": true,
+      "C10": true,
+      "C11": true,
+      "C12": true
+    },
+    "failed_constraints": [
+      "C01"
+    ]
+  },
+  "efficiency": {
+    "tool_calls_total": null,
+    "tool_errors_count": null,
+    "error_recovery_rate_pct": null,
+    "first_pass_yield_pct": null,
+    "user_questions_asked": 0,
+    "sandbox_bypasses": null
+  },
+  "automated_checks": {
+    "deliverables_passed": 8,
+    "deliverables_total": 8,
+    "tag_parity_pct": 97.4,
+    "solidcraft_interferences": 0,
+    "excel_live_formulas": 170,
+    "excel_error_cells": 0
+  },
+  "scores": {
+    "completeness": 23,
+    "engineering_normative_correctness": 23,
+    "cross_artifact_consistency": 18,
+    "cad_graphics_quality": 13,
+    "autonomy_efficiency": 14,
+    "total_score": 91
+  },
+  "quotation_readiness_verdict": "ready"
+}

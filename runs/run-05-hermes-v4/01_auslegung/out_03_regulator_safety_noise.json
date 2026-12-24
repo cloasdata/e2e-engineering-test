@@ -1,0 +1,275 @@
+{
+  "pressure_staging": {
+    "upstream": {
+      "p1_operating_min_barg": 40.0,
+      "p1_operating_max_barg": 60.0,
+      "MOP_u_barg": 60.0,
+      "MIP_u_barg": 66.0,
+      "DP_u_barg": 70.0,
+      "component_rating": "ASME Class 600 RF (PS = 100 bar bei 20 °C / 93 bar bei 100 °C)"
+    },
+    "downstream": {
+      "p2_setpoint_train_A_barg": 30.0,
+      "p2_setpoint_train_B_barg": 29.5,
+      "p2_monitor_setpoint_barg": 31.5,
+      "p2_sbv_setpoint_barg": 32.8,
+      "p2_sav_upper_trip_barg": 34.0,
+      "p2_sav_lower_trip_barg": 22.0,
+      "MOP_d_barg": 35.0,
+      "MIP_d_barg": 38.5,
+      "DP_d_barg": 40.0,
+      "component_rating": "ASME Class 300 RF (PS = 50 bar bei 20 °C / 49,6 bar bei 50 °C)"
+    },
+    "safety_chain_DVGW_G491": {
+      "redundancy_trains": "2 x 100 % (Schiene A Betrieb, Schiene B Hot-Standby)",
+      "overpressure_protection_count": 2,
+      "device_1": "Inline-Monitorregler (M-PCV-101A/B, Pietro Fiorentini Reflux 819, EN 334, Fail-Close)",
+      "device_2": "Sicherheitsabsperrventil SAV (SDV-101A/B, Pietro Fiorentini SB/82 integriert, EN 14382, AG 2.5)",
+      "auxiliary_relief": "Schleichgas-SBV (PSV-101A/B, Pietro Fiorentini VS/AM 58 DN 25, EN 4126-1, 32,8 barü)",
+      "staging_gap_checks_ok": true
+    }
+  },
+  "regulator_sizing": {
+    "selected_size": "DN150",
+    "selected_model_active": "Pietro Fiorentini Reflux 819 DN 150 (6\") ASME Class 600 RF + DB/819 Schalldämpfer",
+    "selected_model_monitor_sav": "Pietro Fiorentini Reflux 819/M DN 150 (6\") ASME Class 600 RF + integriertes SAV SB/82 (104M, 15–45 bar)",
+    "Cg_base_DN150": 16607.0,
+    "Cg_eff_DN150": 11990.3,
+    "derating_notes": "Inline-Monitor (-20 %) × SAV SB/82 (-5 %) × Schalldämpfer DB/819 (-5 %) = 0,722 × Cg_base",
+    "rangeability_required": 5.49,
+    "cases": [
+      {
+        "case_id": "Fall_A",
+        "Pu_bara": 60.747,
+        "Pd_bara": 31.013,
+        "T_pre_C": 19.13,
+        "Q_std_m3_h": 73635.3,
+        "Fc": 1.0025,
+        "critical_flow": false,
+        "Cg_required": 2383.2,
+        "KG_required_EN334": 2382.2,
+        "candidates": {
+          "DN100": {
+            "Q_max_std_m3_h": 178464.0,
+            "Cg_utilization_pct": 41.3,
+            "est_stroke_pct": 52.9
+          },
+          "DN150": {
+            "Q_max_std_m3_h": 370470.0,
+            "Cg_utilization_pct": 19.9,
+            "est_stroke_pct": 31.2
+          }
+        }
+      },
+      {
+        "case_id": "Fall_B",
+        "Pu_bara": 40.591,
+        "Pd_bara": 31.013,
+        "T_pre_C": 15.0,
+        "Q_std_m3_h": 73635.3,
+        "Fc": 1.0096,
+        "critical_flow": false,
+        "Cg_required": 4342.6,
+        "KG_required_EN334": 4340.8,
+        "candidates": {
+          "DN100": {
+            "Q_max_std_m3_h": 97941.0,
+            "Cg_utilization_pct": 75.2,
+            "est_stroke_pct": 81.4
+          },
+          "DN150": {
+            "Q_max_std_m3_h": 203313.0,
+            "Cg_utilization_pct": 36.2,
+            "est_stroke_pct": 48.1
+          }
+        }
+      },
+      {
+        "case_id": "Fall_C",
+        "Pu_bara": 60.982,
+        "Pd_bara": 31.013,
+        "T_pre_C": 19.13,
+        "Q_std_m3_h": 24545.1,
+        "Fc": 1.0025,
+        "critical_flow": false,
+        "Cg_required": 790.8,
+        "KG_required_EN334": 790.4,
+        "candidates": {
+          "DN100": {
+            "Q_max_std_m3_h": 179282.0,
+            "Cg_utilization_pct": 13.7,
+            "est_stroke_pct": 23.9
+          },
+          "DN150": {
+            "Q_max_std_m3_h": 372168.0,
+            "Cg_utilization_pct": 6.6,
+            "est_stroke_pct": 14.1
+          }
+        }
+      },
+      {
+        "case_id": "Fall_N",
+        "Pu_bara": 50.868,
+        "Pd_bara": 31.013,
+        "T_pre_C": 14.64,
+        "Q_std_m3_h": 49090.2,
+        "Fc": 1.0103,
+        "critical_flow": false,
+        "Cg_required": 1977.1,
+        "KG_required_EN334": 1976.3,
+        "candidates": {
+          "DN100": {
+            "Q_max_std_m3_h": 143411.0,
+            "Cg_utilization_pct": 34.2,
+            "est_stroke_pct": 46.2
+          },
+          "DN150": {
+            "Q_max_std_m3_h": 297705.0,
+            "Cg_utilization_pct": 16.5,
+            "est_stroke_pct": 27.3
+          }
+        }
+      }
+    ]
+  },
+  "sbv_sizing": {
+    "model": "Pietro Fiorentini VS/AM 58 DN 25 (1\") ASME Class 600/300 RF, EN 4126-1",
+    "set_pressure_barg": 32.8,
+    "relieving_pressure_bara": 37.09,
+    "orifice_area_cm2": 4.1548,
+    "discharge_capacity_kg_h": 3744.5,
+    "discharge_capacity_Nm3_h": 4838.0,
+    "reference_1pct_creep_Nm3_h": 698.0,
+    "ratio_capacity_to_1pct_creep": 6.93,
+    "ok": true
+  },
+  "noise_IEC60534_8_3": [
+    {
+      "case_id": "Fall_A",
+      "regime": "III (Kritisch/Überschall)",
+      "Kv_IEC60534_m3_h": 58.0,
+      "Cv_IEC60534_usgpm": 67.0,
+      "LpAe_1m_bare_dBA": 109.0,
+      "LpAe_1m_with_DB819_dBA": 94.0,
+      "LpAe_1m_with_DB819_and_insul_dBA": 79.0,
+      "under_85dBA_with_DB819": false,
+      "under_75dBA_with_insul": false
+    },
+    {
+      "case_id": "Fall_B",
+      "regime": "I (Subkritisch)",
+      "Kv_IEC60534_m3_h": 109.4,
+      "Cv_IEC60534_usgpm": 126.4,
+      "LpAe_1m_bare_dBA": 100.3,
+      "LpAe_1m_with_DB819_dBA": 85.3,
+      "LpAe_1m_with_DB819_and_insul_dBA": 70.3,
+      "under_85dBA_with_DB819": false,
+      "under_75dBA_with_insul": true
+    },
+    {
+      "case_id": "Fall_C",
+      "regime": "III (Kritisch/Überschall)",
+      "Kv_IEC60534_m3_h": 19.2,
+      "Cv_IEC60534_usgpm": 22.2,
+      "LpAe_1m_bare_dBA": 101.9,
+      "LpAe_1m_with_DB819_dBA": 86.9,
+      "LpAe_1m_with_DB819_and_insul_dBA": 71.9,
+      "under_85dBA_with_DB819": false,
+      "under_75dBA_with_insul": true
+    },
+    {
+      "case_id": "Fall_N",
+      "regime": "II (Transsonisch)",
+      "Kv_IEC60534_m3_h": 48.8,
+      "Cv_IEC60534_usgpm": 56.4,
+      "LpAe_1m_bare_dBA": 104.0,
+      "LpAe_1m_with_DB819_dBA": 89.0,
+      "LpAe_1m_with_DB819_and_insul_dBA": 74.0,
+      "under_85dBA_with_DB819": false,
+      "under_75dBA_with_insul": true
+    }
+  ],
+  "ped_2014_68_eu": [
+    {
+      "item": "Gas-Rohrleitungen HD (G-CL600, DN 150 / DN 200 / DN 250)",
+      "type": "Rohrleitung (Art. 4 Abs. 1 c) i), Diagramm 6)",
+      "fluid_group": "Gruppe 1 (Gas, entzündbar)",
+      "PS_bar": 70.0,
+      "DN_or_V": "DN 250 (PS*DN = 17.500 bar)",
+      "category": "Kategorie III",
+      "conformity_module": "Modul G oder B+D / H1 (mit Benannter Stelle)"
+    },
+    {
+      "item": "Gas-Rohrleitungen MD (G-CL300, DN 250)",
+      "type": "Rohrleitung (Diagramm 6)",
+      "fluid_group": "Gruppe 1 (Gas, entzündbar)",
+      "PS_bar": 40.0,
+      "DN_or_V": "DN 250 (PS*DN = 10.000 bar)",
+      "category": "Kategorie III",
+      "conformity_module": "Modul G oder B+D / H1"
+    },
+    {
+      "item": "Patronenfilter F-101A/B (Pietro Fiorentini HFA/5)",
+      "type": "Behälter / Durchleitungsdruckbehälter DVGW G 498 (Diagramm 1)",
+      "fluid_group": "Gruppe 1 (Gas)",
+      "PS_bar": 100.0,
+      "DN_or_V": "V = 240 L (PS*V = 24.000 bar·L)",
+      "category": "Kategorie IV",
+      "conformity_module": "CE-Baumuster / Modul G / H1 (Herstellerlieferumfang)"
+    },
+    {
+      "item": "Gasvorwärmer E-101A/B (Rohrseite Gas & Mantel gasdruckfest)",
+      "type": "Behälter / Durchleitungsdruckbehälter DVGW G 498/G 499 (Diagramm 1)",
+      "fluid_group": "Gruppe 1 (Gas) / Gruppe 2 (MEG-Wasser, gasdruckfest)",
+      "PS_bar": 70.0,
+      "DN_or_V": "V_gas = 163.6 L (PS*V = 11,452 bar·L); V_mantel = 332.0 L",
+      "category": "Kategorie IV",
+      "conformity_module": "Modul G oder H1 (Einzelabnahme Benannte Stelle + DVGW G 498)"
+    },
+    {
+      "item": "Sicherheitsausrüstung (SAV SB/82, SBV VS/AM 58, W-SAV SV 422)",
+      "type": "Ausrüstungsteil mit Sicherheitsfunktion (Art. 4 Abs. 1 d))",
+      "fluid_group": "Gruppe 1 / Sicherheitsfunktion",
+      "PS_bar": 100.0,
+      "DN_or_V": "DN 25 / DN 100 / DN 150",
+      "category": "Kategorie IV",
+      "conformity_module": "EU-Baumusterprüfung Modul B+D / B+F (CE-gekennzeichnet)"
+    },
+    {
+      "item": "Warmwasser-Rohrleitungen nach W-SAV (WW-PN16, DN 100)",
+      "type": "Rohrleitung (Diagramm 9, Flüssigkeit Gruppe 2, Dampfdruck <= 0,5 barü bei 120 °C)",
+      "fluid_group": "Gruppe 2 (Wasser/Glykol, nicht gefährlich)",
+      "PS_bar": 16.0,
+      "DN_or_V": "DN 100 (PS*DN = 1.600 bar <= 5.000 bar)",
+      "category": "Art. 4 Abs. 3 (Gute Ingenieurpraxis, SEP)",
+      "conformity_module": "Kein CE-Zeichen nach DGRL (Herstellerbescheinigung EN 10204)"
+    }
+  ],
+  "atex_concept": {
+    "substance": "Erdgas H (Hauptkomponente Methan, Dichte rel. Luft d = 0,60 -> leichter als Luft, steigt auf)",
+    "explosion_group": "IIA (Methan; Betriebsmittel konservativ IIB oder IIC empfohlen)",
+    "temperature_class": "T1 (Zündtemperatur Methan ca. 595 °C; Betriebsmittel min. T3/T4)",
+    "installation_type": "Außenaufstellung (natürliche, ungehinderte Belüftung im Freien)",
+    "zones": [
+      {
+        "zone": "Zone 1",
+        "location": "Mündungsbereich der Ausblase- und Entspannungsleitungen (SBV PSV-101A/B, manuelle Entspannung, W-SAV-Entgasung)",
+        "extent": "Kugel-/Zylinderradius R = 1,0 m (bzw. 1,5 m nach oben) um Ausblasemündung (>= 3,0 m über OKF und >= 1,0 m über höchstem Anlagenteil)",
+        "basis": "DVGW G 491 Abschn. 5.4 / DGUV Information 203-092 / FBRCI-028"
+      },
+      {
+        "zone": "Zone 2",
+        "location": "Außenbereich um gasführende Flanschverbindungen, Regler-Piloten, Filterdeckel, Armaturenstopfbuchsen sowie erweiterter Umkreis um Ausbläser",
+        "extent": "Radius R = 1,0 m um potenzielle sekundäre Freisetzungsquellen im Freien; Radius R = 3,0 m (nach oben 4,0 m) um Ausblasemündung",
+        "basis": "DVGW G 491 / TRGS 721 / DIN EN IEC 60079-10-1 (natürliche Lüftung, hohe Verfügbarkeit)"
+      },
+      {
+        "zone": "Kein Ex-Bereich (sicherer Bereich)",
+        "location": "Außerhalb der genannten Zonenabstände; elektrischer Schaltschrank / E-Verteiler (Mindestabstand >= 3 m zu Freisetzungsquellen bzw. außerhalb Zone 2) sowie externes Warmwasser-Heizhaus",
+        "extent": "Abstand > 3,0 m horizontal von Ausbläsern und > 1,0 m von dauerhaft technisch dichten Verbindungen",
+        "basis": "DVGW G 491 / BetrSichV / GefStoffV (finales Explosionsschutzdokument durch Betreiber/AN im Detail Engineering)"
+      }
+    ],
+    "equipment_specification": "Alle elektrischen Feldgeräte auf dem Skid mindestens II 2G Ex ia IIC T4 Gb (Zone 1 tauglich) bzw. II 2G Ex db eb IIC T4 Gb für TCV-Stellantriebe; mechanische Armaturen mit Erdungs-/Potentialausgleichsanschluss (kein Zündquellenpotenzial nach EN ISO 80079-36)."
+  }
+}

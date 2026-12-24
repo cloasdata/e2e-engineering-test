@@ -1,0 +1,9 @@
+﻿{
+  "run_id": "run-05-hermes-v4",
+  "spec_version": "4.0",
+  "model_name": "Gemini 4 Neon / Hermes Agent",
+  "user_questions_asked": 0,
+  "timestamp_start": "2026-12-24T07:00:26+01:00",
+  "timestamp_end": "2026-12-24T08:25:27+01:00",
+  "duration_minutes": 85.0
+}
