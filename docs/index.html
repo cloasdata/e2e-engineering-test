@@ -85,9 +85,10 @@
     <div class="nav-in">
       <div class="brand"><span class="dot"></span> E2E AI-Engineering Benchmark</div>
       <div style="display:flex;gap:0.7rem;flex-wrap:wrap">
-        <a class="btn" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/spec.md" target="_blank">Core-Spec (v3.0)</a>
-        <a class="btn" href="https://github.com/cloasdata/e2e-engineering-test/tree/main/prompts" target="_blank">Add-on-Prompts</a>
-        <a class="btn btn-primary" href="https://github.com/cloasdata/e2e-engineering-test" target="_blank">GitHub Repo ↗</a>
+        <a class="btn" href="agent-guide.html">Agent- &amp; Skill-Anleitung</a>
+        <a class="btn" href="https://github.com/cloasdata/e2e-engineering-test/blob/main/spec.md" target="_blank" rel="noopener">Spec (v4.0 Blind)</a>
+        <a class="btn" href="https://github.com/cloasdata/e2e-engineering-test/tree/main/prompts" target="_blank" rel="noopener">Add-on-Prompts</a>
+        <a class="btn btn-primary" href="https://github.com/cloasdata/e2e-engineering-test" target="_blank" rel="noopener">GitHub Repo ↗</a>
       </div>
     </div>
   </nav>
@@ -95,15 +96,10 @@
   <header>
     <div class="container">
       <h1>End-to-End KI-Anlagenplanung · <span>Benchmark-Leaderboard</span></h1>
-      <p class="sub">
+      <p class="sub" style="margin-bottom:0">
         Vergleich autonomer KI-Engineering-Durchläufe für eine Gasdruckregelanlage (GDRA Rinchnach, 2 × 100 %, 40–60 bar → 30 bar, 5–15 kg/s).
         Jeder Lauf startet im sauberen Clean-Room-Branch (<code>template</code>) und wird nach derselben 100-Punkte-Metrik bewertet.
       </p>
-      <div style="display:flex;gap:0.7rem;flex-wrap:wrap">
-        <a class="btn btn-primary" href="runs/run-03-core-v3/index.html">▶ Lauf 3 (v3.0 · 96/100 · SCR 100 %): Skid + PCV 3D-Portal</a>
-        <a class="btn" href="runs/run-02-skid-v2/index.html">Lauf 2 (v2.0 · 98/100)</a>
-        <a class="btn" href="runs/run-01-erstlauf/index.html#digital-twin">Lauf 1 (v1.0 · 93/100)</a>
-      </div>
     </div>
   </header>
 
@@ -159,7 +155,11 @@ git add -A; git commit -m "Complete run-04-blind-v4"; git checkout main
   </main>
 
   <footer>
-    E2E AI-Engineering Benchmark · <a href="https://github.com/cloasdata/e2e-engineering-test" target="_blank">github.com/cloasdata/e2e-engineering-test</a>
+    <div class="container">
+      © 2026 Simon Bauer · <a href="https://cloasdata.de" target="_blank" rel="noopener">cloasdata.de</a> ·
+      Lizenz: <a href="https://github.com/cloasdata/e2e-engineering-test/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a> ·
+      <a href="https://github.com/cloasdata/e2e-engineering-test" target="_blank" rel="noopener">github.com/cloasdata/e2e-engineering-test</a>
+    </div>
   </footer>
 
   <script>
@@ -183,7 +183,8 @@ git add -A; git commit -m "Complete run-04-blind-v4"; git checkout main
     ];
 
     function render(runs) {
-      document.getElementById('runCards').innerHTML = runs.map(r => `
+      const ordered = [...runs].reverse();
+      document.getElementById('runCards').innerHTML = ordered.map(r => `
         <article class="run-card">
           <div class="run-thumb">
             <img src="${r.thumb}" alt="${r.title}" />
@@ -208,7 +209,7 @@ git add -A; git commit -m "Complete run-04-blind-v4"; git checkout main
         </article>
       `).join('');
 
-      document.getElementById('leaderBody').innerHTML = runs.map(r => `
+      document.getElementById('leaderBody').innerHTML = ordered.map(r => `
         <tr>
           <td class="mono">${r.run_id}</td>
           <td>${r.date}</td>
