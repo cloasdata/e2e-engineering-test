@@ -26,7 +26,7 @@ Dieses Repository vergleicht vollständig autonome End-to-End-KI-Engineering-Dur
 
 | Run-ID | Datum | Spec | Evaluator | Score | SCR | Dauer | Rückfragen | Dashboard / Report | Dateien |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| **`run-05-hermes-v4`** | 2026-12-24 | v4.0 (Blind · Hermes) | **Blind Judge** | **91 / 100** | **91,7 %** *(11/12)* | 85 Min. | 0 | [Judge-Bericht](runs/run-05-hermes-v4/eval_report.md) | [`runs/run-05-hermes-v4/`](runs/run-05-hermes-v4/) |
+| **`run-05-hermes-v4`** | 2026-12-24 | v4.0 (Blind · Hermes) | **Blind Judge** | **91 / 100** | **91,7 %** *(11/12)* | 85 Min. | 0 | [Lauf 5 Dashboard](https://cloasdata.github.io/e2e-engineering-test/runs/run-05-hermes-v4/) · [Judge](runs/run-05-hermes-v4/eval_report.md) | [`runs/run-05-hermes-v4/`](runs/run-05-hermes-v4/) |
 | **`run-04-blind-v4`** | 2026-12-23 | v4.0 (Blind · AGY) | **Blind Judge** | **84 / 100** | **100 %** *(12/12)* | — *(Pause)* | 0 | [Lauf 4 Dashboard](https://cloasdata.github.io/e2e-engineering-test/runs/run-04-blind-v4/) · [Judge](runs/run-04-blind-v4/eval_report.md) | [`runs/run-04-blind-v4/`](runs/run-04-blind-v4/) |
 | **`run-03-core-v3`** | 2026-12-22 | v3.0 (Core) | Self | **96 / 100** | **100 %** | 36 Min. | 0 | [Lauf 3 Dashboard](https://cloasdata.github.io/e2e-engineering-test/runs/run-03-core-v3/) | [`runs/run-03-core-v3/`](runs/run-03-core-v3/) |
 | **`run-02-skid-v2`** | 2026-12-21 | v2.0 | Self | **98 / 100** | — | 45 Min. | 0 | [Lauf 2 Dashboard](https://cloasdata.github.io/e2e-engineering-test/runs/run-02-skid-v2/) | [`runs/run-02-skid-v2/`](runs/run-02-skid-v2/) |

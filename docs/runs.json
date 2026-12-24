@@ -119,8 +119,8 @@
                    },
         "highlights":  "Hermes Agent Blind-Lauf (v4.0) mit unabhängigem Judge (91/100, Angebotsreife: ready, 11/12 Gates, all_gates_passed): 13 echte OEM-PDF-Datenblätter, 97,4 % Tag-Parität, 97 3D-Solids (0 Kollisionen), 8-Blatt-Excel (170 Formeln, 0 Fehler), PDF/DOCX Berechnungsbericht & LV mit AACE-Budget.",
         "tooling":  "SolidCraft, CADCraft, GridCraft",
-        "page_url":  "https://github.com/cloasdata/e2e-engineering-test/tree/main/runs/run-05-hermes-v4",
+        "page_url":  "runs/run-05-hermes-v4/index.html",
         "repo_path":  "runs/run-05-hermes-v4",
-        "thumb":  "runs/run-05-hermes-v4/assets/iso.png"
+        "thumb":  "runs/run-05-hermes-v4/assets/gdra_marketing_iso.png"
     }
 ]
